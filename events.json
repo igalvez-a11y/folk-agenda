@@ -2,6 +2,35 @@
   "updated": "2026-12-10",
   "events": [
     {
+      "date": "2026-12-10",
+      "title": "DIJOUS a la CARTA",
+      "city": "Espai Cívic Centre",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/dijous-a-la-carta-13"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Qrambla Dijous - Taller / Ballada / Sarau - Girona",
+      "city": "Punt de Trobada de La Rambla",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/qrambla-dijous-taller-ballada-sarau-girona-9"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "CURS DANSES DEL MÓN",
+      "city": "ESCOLA PUIGGRACIOS",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/curs-danses-del-mon-194",
+      "lat": 41.6844348,
+      "lon": 2.2912073
+    },
+    {
       "date": "2026-12-11",
       "title": "Korrontzi Dantzan",
       "city": "Toledo",
@@ -24,6 +53,248 @@
       "lon": 2.17
     },
     {
+      "date": "2026-12-11",
+      "title": "Taller de dansa catalana",
+      "city": "Casinet d'Hostafrancs",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/taller-de-dansa-catalana-11",
+      "lat": 41.3778285,
+      "lon": 2.1432192
+    },
+    {
+      "date": "2026-12-11",
+      "title": "CAOC & MIRABÈL: Talhièr d'introduccion a las danças occitanas (en occitan!)",
+      "city": "Casal Cívic i Comunitari Barcelona-Gràcia",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/caoc-and-mirabel-talhier-dintroduccion-a-las-dancas-occitanas-en-occitan",
+      "lat": 41.4065013,
+      "lon": 2.1568164
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Ballada amb La Puntual folk",
+      "city": "Plaça de Santa Llúcia de Taradell",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/ballada-amb-la-puntual-folk-3"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Divendres a la Plaça del Rei - Hedehe",
+      "city": "a la Plaça del Rei",
+      "region": "Cataluña",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/divendres-a-la-placa-del-rei-hedehe",
+      "lat": 41.3841563,
+      "lon": 2.1773945332046045
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Saraus al Tallaret",
+      "city": "Casal Popular El Tallaret",
+      "region": "Cataluña",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/saraus-al-tallaret",
+      "lat": 41.5558021,
+      "lon": 2.1023369
+    },
+    {
+      "date": "2026-12-12",
+      "title": "TALLER DE DANSES D'ARREU DEL MÓN A MANRESA",
+      "city": "Casa Caritat de Manresa",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/taller-de-danses-darreu-del-mon-a-manresa-69",
+      "lat": 41.7269244,
+      "lon": 1.8291842
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Curs de Ball de Bot a Osona",
+      "city": "Centre cívic de la Guixa, Vic",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-2"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "CENTRE CULTURAL ALBAREDA: Curs \"Balls de Plaça: Folk i Festes d'Arreu\"",
+      "city": "Centre Cultural Albareda, de Barcelona",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/centre-cultural-albareda-curs-balls-de-placa-folk-i-festes-darreu-4",
+      "lat": 41.3739938,
+      "lon": 2.17325
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Qrambla - Vermut Folk - Girona",
+      "city": "Espai Cívic La Rosaleda",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/qrambla-vermut-folk-girona-2"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Ballada amb en Joan Codina Vila al Centre Català de Luxemburg",
+      "city": "Centre Sociétaire Cents",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/ballada-amb-en-joan-codina-vila-al-centre-catala-de-luxemburg",
+      "lat": 49.6169751,
+      "lon": 6.1649391
+    },
+    {
+      "date": "2026-12-13",
+      "title": "TREUREBALL DESEMBRE - Ball Folk amb el grup AURÓ",
+      "city": "Parc de Sant Jordi - TERRASSA",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-novembre-ball-folk-amb"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-56",
+      "lat": 41.9750448,
+      "lon": 2.8115403
+    },
+    {
+      "date": "2026-12-14",
+      "title": "ATENEU SANTCUGATENC: Taller \"Balls folk - Balls de plaça\"",
+      "city": "Ateneu Santcugatenc",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/ateneu-santcugatenc-taller-balls-folk-balls-de-placa-4",
+      "lat": 41.4676998,
+      "lon": 2.083941694727744
+    },
+    {
+      "date": "2026-12-15",
+      "title": "La Relliscada - balls folk/tradi a Reus",
+      "city": "La Palma - Reus",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/la-relliscada-balls-folktradi-a-reus-162",
+      "lat": 41.1610314,
+      "lon": 1.1035919
+    },
+    {
+      "date": "2026-12-16",
+      "title": "TALLERS Ball de bot BARCELONA 2026-27 - A.C. Va de bot!",
+      "city": "Casa de Menorca de Barcelona",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/tallers-ball-de-bot-barcelona-2026-27-ac-va-de-bot-12",
+      "lat": 41.386918,
+      "lon": 2.1622324
+    },
+    {
+      "date": "2026-12-16",
+      "title": "TALLER DE DANSES D'ARREU DEL MÓN A MANRESA",
+      "city": "Casal Cívic MANRESA-MION PUIGBERENGUER",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/taller-de-danses-darreu-del-mon-a-manresa-73"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "TREUREBALL - TERRASSA - Taller de danses del món",
+      "city": "Local Acondicionament - Sala Gran",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-102"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "CURS DE DANSES DEL MÓN",
+      "city": "La troca Granollers",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/curs-de-danses-del-mon-11"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Vols venir a tocar folk?",
+      "city": "Centre Cívic Barri Vell Girona",
+      "region": "Cataluña",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/vols-venir-a-tocar-folk-4"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Qrambla Dijous - Taller / Ballada / Sarau - Girona",
+      "city": "Rambla cantonada C/ Abeuradors",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/qrambla-dijous-taller-ballada-sarau-girona-10"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "ATENEU SANTCUGATENC: Taller monogràfic de Danses d'Euskal Herria",
+      "city": "Ateneu Santcugatenc",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/ateneu-santcugatenc-taller-monografic-de-danses-deuskal-herria",
+      "lat": 41.4676998,
+      "lon": 2.083941694727744
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Sarauet, Folk Cerdanya",
+      "city": "plaça de la font, Prats i Sansor",
+      "region": "Cataluña",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/sarauet-folk-cerdanya-35",
+      "lat": 42.3650331,
+      "lon": 1.8367303
+    },
+    {
+      "date": "2026-12-19",
+      "title": "La Sonsoni",
+      "city": "Lleida.",
+      "region": "Cataluña",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/la-sonsoni"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "TALLER DANSES D'ARREU DEL MÓN A CASTELLGALÍ",
+      "city": "Castellgalí",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/taller-danses-darreu-del-mon-a-castellgali"
+    },
+    {
       "date": "2026-12-20",
       "title": "Folqué y DOS",
       "city": "Madrid",
@@ -33,6 +304,145 @@
       "url": "https://salavillanos.es/evento/folque-y-dos/",
       "lat": 40.42,
       "lon": -3.7
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Vilafolk",
+      "city": "Vilanova i la Geltrú",
+      "region": "Cataluña",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/vilafolk-16"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Ball amb Bauma",
+      "city": "Plaça de la Vila (Santa Coloma de Gramenet)",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/ball-amb-bauma"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "TREUREBALL - TERRASSA - Taller de danses del món",
+      "city": "Local Acondicionament - Sala Gran",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-103"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Punt de Trobada - Oca Rosa",
+      "city": "Plaça de l'estudiant - Vic",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-1"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Ball dels innocents Qrambla - Hartwin Dhoore - Taller i concert - Girona",
+      "city": "Centre Cívic Barri Vell Girona",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": true,
+      "url": "https://calendari.femudatraca.cat/event/ball-dels-innocents-qrambla-hartwin-dhoore-taller-i-concert-girona"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Sarau folk de muntanya",
+      "city": "Espai Cultural Mercat dels Barris de Muntanya (El Mercat)",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/sarau-folk-de-muntanya-4"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "TREUREBALL - TERRASSA - Taller de danses del món",
+      "city": "Local Acondicionament - Sala Gran",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-104"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Gasta-soles a TERRASSA - Ball Folk d'hivern amb TREURE FOLK i SEMPRONIANA",
+      "city": "TERRASSA - Casal Cívic de Sant Pere",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/gasta-soles-terrassa-ball-folk-dhivern-2"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "DANSETES: Curs de danses tradicionals i de ball de plaça a El Tallaret. Curs 2026/2027 - 2n trimestre",
+      "city": "Casal Popular El Tallaret",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/dansetes-curs-de-danses-tradicionals-i-de-ball-de-placa-a-el-tallaret-curs-20262027-2n-trimestre",
+      "lat": 41.5558021,
+      "lon": 2.1023369
+    },
+    {
+      "date": "2027-01-13",
+      "title": "TREUREBALL - TERRASSA - Taller de danses del món",
+      "city": "Local Acondicionament - Sala Gran",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-105"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "TALLER DANSES D'ARREU DEL MÓN AMB EL GRUP AIXOPLUC",
+      "city": "Castellgalí",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/taller-danses-darreu-del-mon-amb-el-grup-aixopluc"
+    },
+    {
+      "date": "2027-01-20",
+      "title": "TREUREBALL - TERRASSA - Taller de danses del món",
+      "city": "Local Acondicionament - Sala Gran",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-106"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "Curs de Ball de Bot a Osona",
+      "city": "Centre cívic de la Guixa, Vic",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-3"
+    },
+    {
+      "date": "2027-01-25",
+      "title": "DANSETES: Curs de danses tradicionals i de ball de plaça a El Tallaret. Curs 2026/2027 - 2n trimestre",
+      "city": "Casal Popular El Tallaret",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/dansetes-curs-de-danses-tradicionals-i-de-ball-de-placa-a-el-tallaret-curs-20262027-2n-trimestre-1",
+      "lat": 41.5558021,
+      "lon": 2.1023369
+    },
+    {
+      "date": "2027-01-31",
+      "title": "Punt de Trobada - Oca Rosa",
+      "city": "Plaça de l'estudiant - Vic",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-2"
     },
     {
       "date": "2027-02-05",
@@ -46,6 +456,113 @@
       "lon": -4.06
     },
     {
+      "date": "2027-02-08",
+      "title": "DANSETES: Curs de danses tradicionals i de ball de plaça a El Tallaret. Curs 2026/2027 - 2n trimestre",
+      "city": "Casal Popular El Tallaret",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/dansetes-curs-de-danses-tradicionals-i-de-ball-de-placa-a-el-tallaret-curs-20262027-2n-trimestre-2",
+      "lat": 41.5558021,
+      "lon": 2.1023369
+    },
+    {
+      "date": "2027-02-20",
+      "title": "Curs de Ball de Bot a Osona",
+      "city": "Centre cívic de la Guixa, Vic",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-4"
+    },
+    {
+      "date": "2027-02-22",
+      "title": "DANSETES: Curs de danses tradicionals i de ball de plaça a El Tallaret. Curs 2026/2027 - 2n trimestre",
+      "city": "Casal Popular El Tallaret",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/dansetes-curs-de-danses-tradicionals-i-de-ball-de-placa-a-el-tallaret-curs-20262027-2n-trimestre-3",
+      "lat": 41.5558021,
+      "lon": 2.1023369
+    },
+    {
+      "date": "2027-02-28",
+      "title": "Punt de Trobada - Oca Rosa",
+      "city": "Plaça de l'estudiant - Vic",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-3"
+    },
+    {
+      "date": "2027-03-05",
+      "title": "Folkestoltes 2027 - Qrambla - Girona",
+      "city": "Factoria Cultural Coma Cros, Salt",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/folkestoltes-2027-qrambla-girona"
+    },
+    {
+      "date": "2027-03-05",
+      "title": "Tens un grup de música folk ballable? - MOSTRA ROBERT PELLICER",
+      "city": "Factoria Cultural Coma Cros, Salt",
+      "region": "Cataluña",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/tens-un-grup-de-musica-folk-ballable-mostra-robert-pellicer"
+    },
+    {
+      "date": "2027-03-06",
+      "title": "Curs de Ball de Bot a Osona",
+      "city": "Centre cívic de la Guixa, Vic",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-5"
+    },
+    {
+      "date": "2027-03-08",
+      "title": "DANSETES: Curs de danses tradicionals i de ball de plaça a El Tallaret. Curs 2026/2027 - 2n trimestre",
+      "city": "Casal Popular El Tallaret",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/dansetes-curs-de-danses-tradicionals-i-de-ball-de-placa-a-el-tallaret-curs-20262027-2n-trimestre-4",
+      "lat": 41.5558021,
+      "lon": 2.1023369
+    },
+    {
+      "date": "2027-04-25",
+      "title": "Punt de Trobada - Oca Rosa",
+      "city": "Plaça de l'estudiant - Vic",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-4"
+    },
+    {
+      "date": "2027-05-07",
+      "title": "IV TARTAREU A SAU",
+      "city": "Vilanova de Sau",
+      "region": "Cataluña",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/iv-tartareu-a-sau",
+      "lat": 41.94843,
+      "lon": 2.38804
+    },
+    {
+      "date": "2027-07-02",
+      "title": "UNDÀRIUS 2027 - Festival de cultura popular i tradicional de Girona",
+      "city": "Girona",
+      "region": "Cataluña",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/undarius-2027-festival-de-cultura-popular-i-tradicional-de-girona"
+    },
+    {
       "date": "2027-07-07",
       "title": "Festival Internacional do Mundo Celta",
       "city": "Ortigueira",
@@ -55,6 +572,15 @@
       "url": "https://festivaldeortigueira.com/2026/10/09/o-festival-internacional-do-mundo-celta-de-ortigueira-celebrara-a-sua-edicion-de-2027-do-7-ao-11-de-xullo/",
       "lat": 43.68,
       "lon": -7.85
+    },
+    {
+      "date": "2027-10-16",
+      "title": "EL BALL DEL LLÉMENA 2027",
+      "city": "Cartellà",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/el-ball-del-llemena-2027"
     }
   ]
 }
