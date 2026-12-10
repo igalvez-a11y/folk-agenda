@@ -117,6 +117,17 @@
       "type": "Concierto"
     },
     {
+      "date": "2026-12-11",
+      "title": "Korrontzi presenta en Toledo su nuevo espectáculo de música y danza popular vasca",
+      "city": "Toledo",
+      "region": "País Vasco",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://kehay.es/event/korrontzi-presenta-en-toledo-su-nuevo-espectaculo-de-musica-6b1384aa4c74d6cd6aa7bc4a",
+      "lat": 39.866666666,
+      "lon": -4.033333333
+    },
+    {
       "date": "2026-12-12",
       "title": "TALLER DE DANSES D'ARREU DEL MÓN A MANRESA",
       "city": "Casa Caritat de Manresa",
@@ -152,11 +163,11 @@
       "title": "Korrontzi",
       "city": "Ataun",
       "region": "País Vasco",
-      "url": "https://kehay.es/artista/korrontzi",
-      "lat": 43,
-      "lon": -2.18,
-      "diatonic": true,
-      "type": "Concierto"
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://kehay.es/event/korrontzi-6ac765fa21813ce08de6d4a6",
+      "lat": 43.00714,
+      "lon": -2.173115
     },
     {
       "date": "2026-12-13",
@@ -350,11 +361,11 @@
       "title": "Korrontzi",
       "city": "Ugao-Miraballes",
       "region": "País Vasco",
-      "url": "https://kehay.es/artista/korrontzi",
-      "lat": 43.18,
-      "lon": -2.9,
-      "diatonic": true,
-      "type": "Concierto"
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://kehay.es/event/korrontzi-6ac7661721813ce08de6d4be",
+      "lat": 43.179989,
+      "lon": -2.902508
     },
     {
       "date": "2026-12-23",
@@ -550,6 +561,17 @@
       "lon": -1.13,
       "diatonic": false,
       "type": "Concierto"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "Korrontzi: \"Mundua dantzan\"",
+      "city": "Mungia",
+      "region": "País Vasco",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b1137774c74d6cd6aa7972c",
+      "lat": 43.35441,
+      "lon": -2.846714
     },
     {
       "date": "2027-01-16",
@@ -762,6 +784,17 @@
       "lon": -2.99,
       "diatonic": true,
       "type": "Concierto"
+    },
+    {
+      "date": "2027-02-13",
+      "title": "KORRONTZI: \"Mundua Dantzan\" (13 de febrero 2027 - BEC)",
+      "city": "Barakaldo",
+      "region": "País Vasco",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://kehay.es/event/korrontzi-mundua-dantzan-13-de-febrero-2027-bec-6a460ce3511090d08ca79501",
+      "lat": 43.296826,
+      "lon": -2.985259
     },
     {
       "date": "2027-02-20",
