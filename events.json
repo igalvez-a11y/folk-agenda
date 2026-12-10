@@ -106,6 +106,17 @@
       "lon": 2.1023369
     },
     {
+      "date": "2026-12-11",
+      "title": "Luar na Lubre",
+      "city": "Ávila",
+      "region": "Castilla y León",
+      "url": "https://luarnalubre.com/es/",
+      "lat": 40.66,
+      "lon": -4.7,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
       "date": "2026-12-12",
       "title": "TALLER DE DANSES D'ARREU DEL MÓN A MANRESA",
       "city": "Casa Caritat de Manresa",
@@ -135,6 +146,17 @@
       "url": "https://calendari.femudatraca.cat/event/centre-cultural-albareda-curs-balls-de-placa-folk-i-festes-darreu-4",
       "lat": 41.3739938,
       "lon": 2.17325
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Korrontzi",
+      "city": "Ataun",
+      "region": "País Vasco",
+      "url": "https://kehay.es/artista/korrontzi",
+      "lat": 43,
+      "lon": -2.18,
+      "diatonic": true,
+      "type": "Concierto"
     },
     {
       "date": "2026-12-13",
@@ -324,6 +346,17 @@
       "url": "https://calendari.femudatraca.cat/event/ball-amb-bauma"
     },
     {
+      "date": "2026-12-20",
+      "title": "Korrontzi",
+      "city": "Ugao-Miraballes",
+      "region": "País Vasco",
+      "url": "https://kehay.es/artista/korrontzi",
+      "lat": 43.18,
+      "lon": -2.9,
+      "diatonic": true,
+      "type": "Concierto"
+    },
+    {
       "date": "2026-12-23",
       "title": "TREUREBALL - TERRASSA - Taller de danses del món",
       "city": "Local Acondicionament - Sala Gran",
@@ -360,6 +393,17 @@
       "url": "https://calendari.femudatraca.cat/event/sarau-folk-de-muntanya-4"
     },
     {
+      "date": "2026-12-28",
+      "title": "Abraham Cupeiro",
+      "city": "Vigo",
+      "region": "Galicia",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 42.24,
+      "lon": -8.72,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
       "date": "2026-12-30",
       "title": "TREUREBALL - TERRASSA - Taller de danses del món",
       "city": "Local Acondicionament - Sala Gran",
@@ -369,6 +413,61 @@
       "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-104"
     },
     {
+      "date": "2027-01-02",
+      "title": "Abraham Cupeiro",
+      "city": "Gijón",
+      "region": "Asturias",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 43.53,
+      "lon": -5.66,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
+      "date": "2027-01-07",
+      "title": "Luar na Lubre",
+      "city": "Madrid",
+      "region": "Madrid",
+      "url": "https://luarnalubre.com/es/",
+      "lat": 40.42,
+      "lon": -3.7,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "Luar na Lubre",
+      "city": "Barañáin",
+      "region": "Navarra",
+      "url": "https://luarnalubre.com/es/",
+      "lat": 42.8,
+      "lon": -1.69,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "Abraham Cupeiro",
+      "city": "Alicante",
+      "region": "Comunidad Valenciana",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 38.35,
+      "lon": -0.48,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "Camina Cantabria: Tanxugueiras, La Solana y The Gift",
+      "city": "Santander",
+      "region": "Cantabria",
+      "url": "https://tickelius.com/event/camina-cantabria/",
+      "lat": 43.46,
+      "lon": -3.81,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
       "date": "2027-01-09",
       "title": "Gasta-soles a TERRASSA - Ball Folk d'hivern amb TREURE FOLK i SEMPRONIANA",
       "city": "TERRASSA - Casal Cívic de Sant Pere",
@@ -376,6 +475,39 @@
       "type": "Baile",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/gasta-soles-terrassa-ball-folk-dhivern-2"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "El Nido",
+      "city": "Barcelona",
+      "region": "Cataluña",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 41.39,
+      "lon": 2.17,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Tanxugueiras",
+      "city": "Madrid",
+      "region": "Madrid",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 40.42,
+      "lon": -3.7,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Camina Cantabria: Casapalma, Dulzaro y otros",
+      "city": "Santander",
+      "region": "Cantabria",
+      "url": "https://tickelius.com/event/camina-cantabria/",
+      "lat": 43.46,
+      "lon": -3.81,
+      "diatonic": false,
+      "type": "Concierto"
     },
     {
       "date": "2027-01-11",
@@ -398,6 +530,28 @@
       "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-105"
     },
     {
+      "date": "2027-01-15",
+      "title": "Korrontzi",
+      "city": "Mungia",
+      "region": "País Vasco",
+      "url": "https://www.conciertosbilbao.com/bizkaia/mungia/event/korrontzi-mundua-dantzan-m53hwau4",
+      "lat": 43.35,
+      "lon": -2.85,
+      "diatonic": true,
+      "type": "Concierto"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "Tanxugueiras",
+      "city": "Murcia",
+      "region": "Murcia",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 37.99,
+      "lon": -1.13,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
       "date": "2027-01-16",
       "title": "TALLER DANSES D'ARREU DEL MÓN AMB EL GRUP AIXOPLUC",
       "city": "Castellgalí",
@@ -405,6 +559,39 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/taller-danses-darreu-del-mon-amb-el-grup-aixopluc"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "El Nido",
+      "city": "Valencia",
+      "region": "Comunidad Valenciana",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 39.47,
+      "lon": -0.38,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "Tanxugueiras",
+      "city": "Valencia",
+      "region": "Comunidad Valenciana",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 39.47,
+      "lon": -0.38,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "Carlos Núñez",
+      "city": "Murcia",
+      "region": "Murcia",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 37.99,
+      "lon": -1.13,
+      "diatonic": false,
+      "type": "Concierto"
     },
     {
       "date": "2027-01-20",
@@ -425,6 +612,39 @@
       "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-3"
     },
     {
+      "date": "2027-01-23",
+      "title": "El Naán Trío",
+      "city": "Alhama de Murcia",
+      "region": "Murcia",
+      "url": "https://www.diariofolk.com/festival/",
+      "lat": 37.85,
+      "lon": -1.42,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "Carlos Núñez",
+      "city": "Madrid",
+      "region": "Madrid",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 40.42,
+      "lon": -3.7,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
+      "date": "2027-01-24",
+      "title": "Korrontzi",
+      "city": "Cieza",
+      "region": "Murcia",
+      "url": "https://www.diariofolk.com/festival/",
+      "lat": 38.24,
+      "lon": -1.42,
+      "diatonic": true,
+      "type": "Concierto"
+    },
+    {
       "date": "2027-01-25",
       "title": "DANSETES: Curs de danses tradicionals i de ball de plaça a El Tallaret. Curs 2026/2027 - 2n trimestre",
       "city": "Casal Popular El Tallaret",
@@ -436,6 +656,17 @@
       "lon": 2.1023369
     },
     {
+      "date": "2027-01-29",
+      "title": "Abraham Cupeiro",
+      "city": "A Coruña",
+      "region": "Galicia",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 43.36,
+      "lon": -8.41,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
       "date": "2027-01-31",
       "title": "Punt de Trobada - Oca Rosa",
       "city": "Plaça de l'estudiant - Vic",
@@ -443,6 +674,17 @@
       "type": "Baile",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-2"
+    },
+    {
+      "date": "2027-02-04",
+      "title": "Luar na Lubre",
+      "city": "Valladolid",
+      "region": "Castilla y León",
+      "url": "https://luarnalubre.com/es/",
+      "lat": 41.65,
+      "lon": -4.72,
+      "diatonic": false,
+      "type": "Concierto"
     },
     {
       "date": "2027-02-05",
@@ -456,6 +698,50 @@
       "lon": -4.06
     },
     {
+      "date": "2027-02-05",
+      "title": "Tanxugueiras",
+      "city": "Zaragoza",
+      "region": "Aragón",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 41.65,
+      "lon": -0.88,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
+      "date": "2027-02-05",
+      "title": "Delameseta",
+      "city": "Burgos",
+      "region": "Castilla y León",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 42.34,
+      "lon": -3.7,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
+      "date": "2027-02-06",
+      "title": "El Nido",
+      "city": "Burgos",
+      "region": "Castilla y León",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 42.34,
+      "lon": -3.7,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
+      "date": "2027-02-06",
+      "title": "Tanxugueiras",
+      "city": "Vitoria-Gasteiz",
+      "region": "País Vasco",
+      "url": "https://conciertos.club/conciertos/estilos/folk",
+      "lat": 42.85,
+      "lon": -2.67,
+      "diatonic": false,
+      "type": "Concierto"
+    },
+    {
       "date": "2027-02-08",
       "title": "DANSETES: Curs de danses tradicionals i de ball de plaça a El Tallaret. Curs 2026/2027 - 2n trimestre",
       "city": "Casal Popular El Tallaret",
@@ -465,6 +751,17 @@
       "url": "https://calendari.femudatraca.cat/event/dansetes-curs-de-danses-tradicionals-i-de-ball-de-placa-a-el-tallaret-curs-20262027-2n-trimestre-2",
       "lat": 41.5558021,
       "lon": 2.1023369
+    },
+    {
+      "date": "2027-02-13",
+      "title": "Korrontzi",
+      "city": "Barakaldo",
+      "region": "País Vasco",
+      "url": "https://kehay.es/artista/korrontzi",
+      "lat": 43.29,
+      "lon": -2.99,
+      "diatonic": true,
+      "type": "Concierto"
     },
     {
       "date": "2027-02-20",
@@ -485,6 +782,17 @@
       "url": "https://calendari.femudatraca.cat/event/dansetes-curs-de-danses-tradicionals-i-de-ball-de-placa-a-el-tallaret-curs-20262027-2n-trimestre-3",
       "lat": 41.5558021,
       "lon": 2.1023369
+    },
+    {
+      "date": "2027-02-27",
+      "title": "Fetén Fetén",
+      "city": "Madrid",
+      "region": "Madrid",
+      "url": "https://inverfest.com/events/feten-feten-3/",
+      "lat": 40.42,
+      "lon": -3.7,
+      "diatonic": false,
+      "type": "Concierto"
     },
     {
       "date": "2027-02-28",
