@@ -3,6 +3,7 @@ from pathlib import Path
 p=Path("events.json")
 data=json.loads(p.read_text())
 sources=[("https://calendari.femudatraca.cat/","Cataluña"),("https://folquemadrid.es/","Madrid"),("https://trikitixa.eus/","País Vasco")]
+sources += [["https://www.diariofolk.com/festival/","España"],["https://21boutons.wordpress.com/agenda/","Cataluña"],["https://baladans.com/","Cantabria"],["https://folkirrika.eus/index.php/es/","País Vasco"],["https://bufanuvols.net/agenda","Cataluña"],["https://getxo-kultura.eus/","País Vasco"]]
 today=datetime.date.today().isoformat()
 events={(e["date"],e["title"].casefold()):e for e in data["events"] if e["date"]>=today}
 def walk(x):
