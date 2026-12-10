@@ -1,0 +1,60 @@
+{
+  "updated": "2026-12-10",
+  "events": [
+    {
+      "date": "2026-12-11",
+      "title": "Korrontzi Dantzan",
+      "city": "Toledo",
+      "region": "Castilla-La Mancha",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.toledo.es/agenda/korrontzi-presenta-en-toledo-su-nuevo-el-espectaculo-de-musica-y-danza-popular-vasca/",
+      "lat": 39.86,
+      "lon": -4.03
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Taller de danzas occitanas",
+      "city": "Barcelona",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/caoc-and-mirabel-talhier-dintroduccion-a-las-dancas-occitanas-en-occitan",
+      "lat": 41.39,
+      "lon": 2.17
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Folqué y DOS",
+      "city": "Madrid",
+      "region": "Madrid",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://salavillanos.es/evento/folque-y-dos/",
+      "lat": 40.42,
+      "lon": -3.7
+    },
+    {
+      "date": "2027-02-05",
+      "title": "Bailando entre Montañas",
+      "city": "Cercedilla",
+      "region": "Madrid",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://folquemadrid.es/festivales-bailando-entre-montanas/",
+      "lat": 40.74,
+      "lon": -4.06
+    },
+    {
+      "date": "2027-07-07",
+      "title": "Festival Internacional do Mundo Celta",
+      "city": "Ortigueira",
+      "region": "Galicia",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://festivaldeortigueira.com/2026/10/09/o-festival-internacional-do-mundo-celta-de-ortigueira-celebrara-a-sua-edicion-de-2027-do-7-ao-11-de-xullo/",
+      "lat": 43.68,
+      "lon": -7.85
+    }
+  ]
+}
