@@ -397,21 +397,6 @@
     },
     {
       "date": "2026-12-17",
-      "title": "ZUBIZARRETA AHIZPAK – LIBURU AURKEZPENA ELGOIBAR",
-      "city": "Elgoibar",
-      "locality": "Elgoibar",
-      "province": "Gipuzkoa",
-      "region": "País Vasco",
-      "lat": 43.2143,
-      "lon": -2.4172,
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://trikitixa.eus/events/zubizarreta-ahizpak-liburu-aurkezpena-elgoibar/",
-      "feed": "triki",
-      "source": "Trikitixa Elkartea"
-    },
-    {
-      "date": "2026-12-17",
       "title": "Carlos Núñez",
       "city": "Ponferrada",
       "venue": "Teatro Municipal Bergidum",
@@ -486,21 +471,6 @@
       "region": "Cantabria",
       "lat": 43.3292,
       "lon": -4.3502
-    },
-    {
-      "date": "2026-12-19",
-      "title": "ZUBIZARRETA AHIZPAK – LIBURU AURKEZPENA ZESTOA",
-      "city": "Zestoa",
-      "locality": "Zestoa",
-      "province": "Gipuzkoa",
-      "region": "País Vasco",
-      "lat": 43.24,
-      "lon": -2.2587,
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://trikitixa.eus/events/zubizarreta-ahizpak-liburu-aurkezpena-zestoa/",
-      "feed": "triki",
-      "source": "Trikitixa Elkartea"
     },
     {
       "date": "2026-12-19",
