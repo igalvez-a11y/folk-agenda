@@ -69,4 +69,123 @@
     <h1>La agenda del <em>folk.</em></h1>
     <p>Conciertos, bailes y encuentros de música tradicional, con especial atención al acordeón diatónico.</p>
   </div>
-</header><nav class="tabs" aria-label="Vistas de la agenda"><button class="active" data-view="agenda" onclick="view('agenda')">☰ Agenda</button><button data-view="cal" onclick="view('cal')">▦ Calendario</button><button data-view="geo" onclick="view('geo')">⌖ Mapa</button></nav><p id="status">Cargando agenda…</p><div class="filters"><input aria-label="Buscar eventos" id="q" placeholder="Buscar evento o localidad"><select aria-label="Comunidad autónoma" id="region"><option value="">Toda España</option></select><select aria-label="Tipo de evento" id="type"><option value="">Todos los tipos</option></select><label><input type="checkbox" id="dia"> Solo diatónico</label></div><details class="social-sources" id="fuentes-sociales"><summary>Descubrir más eventos en redes sociales</summary><p>Explora anuncios recientes de grupos, festivales y asociaciones. Las búsquedas abren cada plataforma; pueden requerir iniciar sesión. Solo los eventos con fecha, localidad y fuente verificadas se incorporan a la agenda.</p><div class="social-grid"><div><h3>X · búsquedas recientes</h3><div class="social-links"><a href="https://x.com/search?q=folk%20(concierto%20OR%20concert%20OR%20festival)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Conciertos folk ↗</a><a href="https://x.com/search?q=(%22acorde%C3%B3n%20diat%C3%B3nico%22%20OR%20%22acordi%C3%B3%20diat%C3%B2nic%22%20OR%20trikitixa)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Acordeón diatónico ↗</a><a href="https://x.com/search?q=(%22m%C3%BAsica%20tradicional%22%20OR%20%22m%C3%BAsica%20d%E2%80%99arrel%22%20OR%20%22m%C3%BAsica%20de%20ra%C3%ADz%22)%20(concierto%20OR%20festival%20OR%20taller%20OR%20concert)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Música tradicional ↗</a><a href="https://x.com/search?q=(%22ball%20folk%22%20OR%20%22bal%20folk%22%20OR%20%22baile%20folk%22%20OR%20%22trobada%20d%E2%80%99acordions%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Bailes y encuentros ↗</a><a href="https://x.com/search?q=(%22festival%20folk%22%20OR%20%22festival%20de%20m%C3%BAsica%20tradicional%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Festivales folk ↗</a></div></div><div><h3>Instagram · etiquetas</h3><div class="social-links"><a href="https://www.instagram.com/explore/tags/folk/" target="_blank" rel="noopener noreferrer">#folk ↗</a><a href="https://www.instagram.com/explore/tags/musicafolk/" target="_blank" rel="noopener noreferrer">#musicafolk ↗</a><a href="https://www.instagram.com/explore/tags/musicatradicional/" target="_blank" rel="noopener noreferrer">#musicatradicional ↗</a><a href="https://www.instagram.com/explore/tags/acordeondiatonico/" target="_blank" rel="noopener noreferrer">#acordeondiatonico ↗</a><a href="https://www.instagram.com/explore/tags/acordiodiatonic/" target="_blank" rel="noopener noreferrer">#acordiodiatonic ↗</a><a href="https://www.instagram.com/explore/tags/trikitixa/" target="_blank" rel="noopener noreferrer">#trikitixa ↗</a><a href="https://www.instagram.com/explore/tags/ballfolk/" target="_blank" rel="noopener noreferrer">#ballfolk ↗</a><a href="https://www.instagram.com/explore/tags/festivalfolk/" target="_blank" rel="noopener noreferrer">#festivalfolk ↗</a></div></div></div><p class="social-note">Estas búsquedas son accesos directos, no un acceso en tiempo real a todos los contenidos de X o Instagram.</p></details><section id="agenda"></section><section id="cal" hidden><input type="month" id="month"><div id="calendar"></div><div id="day"></div></section><section id="geo" hidden><div id="map"></div><p>Los marcadores pueden representar el municipio, no el recinto.</p></section><script>let events=[],map,layer;const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function filtered(){return events.filter(e=>(!$('region').value||e.region===$('region').value)&&(!$('type').value||e.type===$('type').value)&&(!$('dia').checked||e.diatonic)&&JSON.stringify(e).toLowerCase().includes($('q').value.toLowerCase()))}function card(e){return '<article><small>'+esc(e.date)+' · '+esc(e.city)+' · '+esc(e.region)+'</small><h3>'+esc(e.title)+'</h3>'+esc(e.type)+(e.diatonic?' · 🪗 Diatónico':'')+'<p><a target="_blank" rel="noopener" href="'+esc(e.url)+'">Página de referencia</a></p></article>'}function render(){let es=filtered();$('agenda').innerHTML=es.map(card).join('')||'No hay eventos con estos filtros.';let m=$('month').value;if(m){let [y,n]=m.split('-').map(Number);$('calendar').innerHTML='<div>L</div><div>M</div><div>X</div><div>J</div><div>V</div><div>S</div><div>D</div>'+'<div></div>'.repeat((new Date(y,n-1,1).getDay()+6)%7);for(let i=1;i<=new Date(y,n,0).getDate();i++){let d=m+'-'+String(i).padStart(2,'0'),a=es.filter(e=>e.date===d),b=document.createElement('button');b.textContent=i+(a.length?' · '+a.length:'');if(a.length)b.className='has-events';b.onclick=()=>$('day').innerHTML=a.map(card).join('')||'Sin eventos';$('calendar').append(b)}}if(layer){layer.clearLayers();es.filter(e=>Number.isFinite(e.lat)&&Number.isFinite(e.lon)).forEach(e=>L.marker([e.lat,e.lon]).bindPopup(card(e)).addTo(layer))}}function view(v){document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("active",b.dataset.view===v));for(let id of ['agenda','cal','geo'])$(id).hidden=id!==v;if(v==='geo'){if(!map){map=L.map('map').setView([40,-3],5);L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors'}).addTo(map);layer=L.layerGroup().addTo(map)}map.invalidateSize()}render()}$('month').value=new Date().toISOString().slice(0,7);for(let id of ['q','region','type','dia','month'])$(id).oninput=render;fetch('events.json').then(r=>r.json()).then(d=>{events=d.events.sort((a,b)=>a.date.localeCompare(b.date));$('status').textContent=events.length+' eventos registrados · '+d.updated;for(let k of ['region','type'])for(let v of [...new Set(events.map(e=>e[k]))].sort())$(k).add(new Option(v,v));render()}).catch(()=>{$('status').textContent='No se ha podido cargar la agenda.'});</script><footer>Folk Agenda España · Consulta siempre los detalles en la fuente original. · Imagen de portada generada para la agenda</footer></html>
+</header><nav class="tabs" aria-label="Vistas de la agenda"><button class="active" data-view="agenda" onclick="view('agenda')">☰ Agenda</button><button data-view="cal" onclick="view('cal')">▦ Calendario</button><button data-view="geo" onclick="view('geo')">⌖ Mapa</button></nav><p id="status">Cargando agenda…</p><div class="filters"><input aria-label="Buscar eventos" id="q" placeholder="Buscar evento o localidad"><select aria-label="Comunidad autónoma" id="region"><option value="">Toda España</option></select><select aria-label="Tipo de evento" id="type"><option value="">Todos los tipos</option></select><label><input type="checkbox" id="dia"> Solo diatónico</label></div><details class="social-sources" id="fuentes-sociales"><summary>Descubrir más eventos en redes sociales</summary><p>Explora anuncios recientes de grupos, festivales y asociaciones. Las búsquedas abren cada plataforma; pueden requerir iniciar sesión. Solo los eventos con fecha, localidad y fuente verificadas se incorporan a la agenda.</p><div class="social-grid"><div><h3>X · búsquedas recientes</h3><div class="social-links"><a href="https://x.com/search?q=folk%20(concierto%20OR%20concert%20OR%20festival)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Conciertos folk ↗</a><a href="https://x.com/search?q=(%22acorde%C3%B3n%20diat%C3%B3nico%22%20OR%20%22acordi%C3%B3%20diat%C3%B2nic%22%20OR%20trikitixa)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Acordeón diatónico ↗</a><a href="https://x.com/search?q=(%22m%C3%BAsica%20tradicional%22%20OR%20%22m%C3%BAsica%20d%E2%80%99arrel%22%20OR%20%22m%C3%BAsica%20de%20ra%C3%ADz%22)%20(concierto%20OR%20festival%20OR%20taller%20OR%20concert)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Música tradicional ↗</a><a href="https://x.com/search?q=(%22ball%20folk%22%20OR%20%22bal%20folk%22%20OR%20%22baile%20folk%22%20OR%20%22trobada%20d%E2%80%99acordions%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Bailes y encuentros ↗</a><a href="https://x.com/search?q=(%22festival%20folk%22%20OR%20%22festival%20de%20m%C3%BAsica%20tradicional%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Festivales folk ↗</a></div></div><div><h3>Instagram · etiquetas</h3><div class="social-links"><a href="https://www.instagram.com/explore/tags/folk/" target="_blank" rel="noopener noreferrer">#folk ↗</a><a href="https://www.instagram.com/explore/tags/musicafolk/" target="_blank" rel="noopener noreferrer">#musicafolk ↗</a><a href="https://www.instagram.com/explore/tags/musicatradicional/" target="_blank" rel="noopener noreferrer">#musicatradicional ↗</a><a href="https://www.instagram.com/explore/tags/acordeondiatonico/" target="_blank" rel="noopener noreferrer">#acordeondiatonico ↗</a><a href="https://www.instagram.com/explore/tags/acordiodiatonic/" target="_blank" rel="noopener noreferrer">#acordiodiatonic ↗</a><a href="https://www.instagram.com/explore/tags/trikitixa/" target="_blank" rel="noopener noreferrer">#trikitixa ↗</a><a href="https://www.instagram.com/explore/tags/ballfolk/" target="_blank" rel="noopener noreferrer">#ballfolk ↗</a><a href="https://www.instagram.com/explore/tags/festivalfolk/" target="_blank" rel="noopener noreferrer">#festivalfolk ↗</a></div></div></div><p class="social-note">Estas búsquedas son accesos directos, no un acceso en tiempo real a todos los contenidos de X o Instagram.</p></details><section id="agenda"></section><style>
+.calendar-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+.calendar-month-nav {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 10px;
+}
+.calendar-month-nav button {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding: 0;
+  font-size: 30px;
+  line-height: 1;
+}
+.calendar-month-nav button:disabled { opacity: .46; cursor: default; }
+.calendar-month-nav h2 {
+  min-width: 13ch;
+  margin: 0;
+  text-align: center;
+  font: 700 clamp(19px, 3.2vw, 26px)/1.15 Georgia, serif;
+  text-transform: capitalize;
+}
+.calendar-jump { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.calendar-jump input { min-width: 0; min-height: 44px; padding: 6px 9px; }
+#calendar button[aria-pressed="true"] { border-color: #285640; box-shadow: inset 0 0 0 1px #285640; }
+@media (max-width: 600px) {
+  .calendar-month-nav { width: 100%; }
+  .calendar-jump { margin-left: auto; }
+}
+</style>
+<section id="cal" hidden aria-label="Calendario de eventos">
+  <div class="calendar-toolbar">
+    <div class="calendar-month-nav" role="group" aria-label="Navegar por los meses">
+      <button type="button" id="prev-month" aria-label="Mes anterior" title="Mes anterior"><span aria-hidden="true">‹</span></button>
+      <h2 id="month-label" aria-live="polite" aria-atomic="true"></h2>
+      <button type="button" id="next-month" aria-label="Mes siguiente" title="Mes siguiente"><span aria-hidden="true">›</span></button>
+    </div>
+    <label class="calendar-jump" for="month">Ir a un mes <input type="month" id="month" min="0001-01" max="9999-12" required></label>
+  </div>
+  <div id="calendar"></div>
+  <div id="day"></div>
+</section><section id="geo" hidden><div id="map"></div><p>Los marcadores pueden representar el municipio, no el recinto.</p></section><script>let events=[],map,layer;const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function filtered(){return events.filter(e=>(!$('region').value||e.region===$('region').value)&&(!$('type').value||e.type===$('type').value)&&(!$('dia').checked||e.diatonic)&&JSON.stringify(e).toLowerCase().includes($('q').value.toLowerCase()))}function card(e){return '<article><small>'+esc(e.date)+' · '+esc(e.city)+' · '+esc(e.region)+'</small><h3>'+esc(e.title)+'</h3>'+esc(e.type)+(e.diatonic?' · 🪗 Diatónico':'')+'<p><a target="_blank" rel="noopener" href="'+esc(e.url)+'">Página de referencia</a></p></article>'} 
+const monthFormatter = new Intl.DateTimeFormat('es-ES', { month: 'long', year: 'numeric' });
+const dayFormatter = new Intl.DateTimeFormat('es-ES', { dateStyle: 'full' });
+let calendarMonth;
+let selectedCalendarDate;
+
+function monthKey(date) {
+  return String(date.getFullYear()).padStart(4, '0') + '-' + String(date.getMonth() + 1).padStart(2, '0');
+}
+
+function changeCalendarMonth(offset) {
+  const date = new Date(calendarMonth + '-01T12:00:00');
+  date.setMonth(date.getMonth() + offset);
+  setCalendarMonth(monthKey(date));
+}
+
+function setCalendarMonth(value) {
+  if (!/^(?!0000)\d{4}-(0[1-9]|1[0-2])$/.test(value)) return;
+  if (value !== calendarMonth) selectedCalendarDate = undefined;
+  calendarMonth = value;
+  $('month').value = value;
+  render();
+}
+
+function renderCalendar(visibleEvents) {
+  const firstDay = new Date(calendarMonth + '-01T12:00:00');
+  const lastDay = new Date(firstDay);
+  lastDay.setMonth(lastDay.getMonth() + 1, 0);
+  $('month-label').textContent = monthFormatter.format(firstDay);
+  $('prev-month').disabled = calendarMonth === '0001-01';
+  $('next-month').disabled = calendarMonth === '9999-12';
+
+  const calendar = $('calendar');
+  calendar.innerHTML = '<div>L</div><div>M</div><div>X</div><div>J</div><div>V</div><div>S</div><div>D</div>'
+    + '<div aria-hidden="true"></div>'.repeat((firstDay.getDay() + 6) % 7);
+
+  for (let day = 1; day <= lastDay.getDate(); day++) {
+    const date = calendarMonth + '-' + String(day).padStart(2, '0');
+    const dayEvents = visibleEvents.filter(event => event.date === date);
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = day + (dayEvents.length ? ' · ' + dayEvents.length : '');
+    if (dayEvents.length) button.className = 'has-events';
+    const count = dayEvents.length === 1 ? '1 evento' : dayEvents.length + ' eventos';
+    button.setAttribute('aria-label', dayFormatter.format(new Date(date + 'T12:00:00')) + ', ' + count);
+    button.setAttribute('aria-pressed', String(date === selectedCalendarDate));
+    button.onclick = () => {
+      calendar.querySelector('[aria-pressed="true"]')?.setAttribute('aria-pressed', 'false');
+      selectedCalendarDate = date;
+      button.setAttribute('aria-pressed', 'true');
+      renderSelectedDay(visibleEvents);
+    };
+    calendar.append(button);
+  }
+  renderSelectedDay(visibleEvents);
+}
+
+function renderSelectedDay(visibleEvents) {
+  $('day').innerHTML = selectedCalendarDate
+    ? visibleEvents.filter(event => event.date === selectedCalendarDate).map(card).join('') || 'Sin eventos'
+    : '';
+}
+function render(){let es=filtered();$('agenda').innerHTML=es.map(card).join('')||'No hay eventos con estos filtros.';renderCalendar(es);if(layer){layer.clearLayers();es.filter(e=>Number.isFinite(e.lat)&&Number.isFinite(e.lon)).forEach(e=>L.marker([e.lat,e.lon]).bindPopup(card(e)).addTo(layer))}}function view(v){document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("active",b.dataset.view===v));for(let id of ['agenda','cal','geo'])$(id).hidden=id!==v;if(v==='geo'){if(!map){map=L.map('map').setView([40,-3],5);L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors'}).addTo(map);layer=L.layerGroup().addTo(map)}map.invalidateSize()}render()}
+calendarMonth = monthKey(new Date());
+$('month').value = calendarMonth;
+$('prev-month').onclick = () => changeCalendarMonth(-1);
+$('next-month').onclick = () => changeCalendarMonth(1);
+$('month').oninput = () => setCalendarMonth($('month').value);
+$('month').onchange = () => { $('month').value = calendarMonth; };
+for (const id of ['q', 'region', 'type', 'dia']) $(id).oninput = render;
+fetch('events.json').then(r=>r.json()).then(d=>{events=d.events.sort((a,b)=>a.date.localeCompare(b.date));$('status').textContent=events.length+' eventos registrados · '+d.updated;for(let k of ['region','type'])for(let v of [...new Set(events.map(e=>e[k]))].sort())$(k).add(new Option(v,v));render()}).catch(()=>{$('status').textContent='No se ha podido cargar la agenda.'});</script><footer>Folk Agenda España · Consulta siempre los detalles en la fuente original. · Imagen de portada generada para la agenda</footer></html>
