@@ -170,13 +170,13 @@ body {
   <button type="button" class="active" data-view="agenda" aria-controls="agenda" aria-pressed="true" onclick="view('agenda')"><span class="tab-icon" aria-hidden="true">☰</span> Agenda</button>
   <button type="button" data-view="cal" aria-controls="cal" aria-pressed="false" onclick="view('cal')"><span class="tab-icon" aria-hidden="true">▦</span> Calendario</button>
   <button type="button" data-view="geo" aria-controls="geo" aria-pressed="false" onclick="view('geo')"><span class="tab-icon" aria-hidden="true">⌖</span> Mapa</button>
-  <button type="button" data-view="fuentes-sociales" aria-controls="fuentes-sociales" aria-pressed="false" aria-label="Redes sociales y añadir evento" onclick="view('fuentes-sociales')"><span class="tab-icon" aria-hidden="true">↗</span> <span class="participation-label-full">Redes sociales y añadir evento</span><span class="participation-label-short" aria-hidden="true">Redes y eventos</span></button>
+  <button type="button" data-view="fuentes-sociales" aria-controls="fuentes-sociales" aria-pressed="false" aria-label="Redes sociales // Añadir evento" onclick="view('fuentes-sociales')"><span class="tab-icon" aria-hidden="true">↗</span> <span class="participation-label-full">Redes sociales // Añadir evento</span><span class="participation-label-short" aria-hidden="true">Redes // Añadir evento</span></button>
 </nav>
 <div class="filters" id="event-filters"><input aria-label="Buscar eventos" id="q" placeholder="Buscar evento o localidad"><select aria-label="Comunidad autónoma" id="region"><option value="">Toda España</option></select><select aria-label="Tipo de evento" id="type"><option value="">Todos los tipos</option></select><label><input type="checkbox" id="dia"> Solo diatónico</label></div>
 </div>
 <p id="status" role="status" hidden></p><style>
 .participation-label-short { display: none; }
-.participation { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); align-items: start; gap: 16px; }
+.participation { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); align-items: stretch; gap: 16px; }
 .participation .social-sources, .event-submission { margin: 0; border: 1px solid #c9d4c9; border-radius: 12px; padding: 16px 18px; background: #fff; }
 .event-submission h2 { margin: 0 0 8px; color: #285640; font: 700 22px/1.2 Georgia, serif; }
 .event-submission > p { margin: 0 0 12px; color: #485e51; }
@@ -200,8 +200,46 @@ body {
   .participation-label-short { display: inline; }
 }
 </style>
-<section id="fuentes-sociales" class="participation" aria-label="Redes sociales y añadir evento" hidden>
-<div class="social-sources" aria-labelledby="social-title"><h2 id="social-title">Descubrir más eventos en redes sociales</h2><p>Explora anuncios recientes de grupos, festivales y asociaciones. Las búsquedas abren cada plataforma; pueden requerir iniciar sesión. Solo los eventos con fecha, localidad y fuente verificadas se incorporan a la agenda.</p><div class="social-grid"><div><h3>X · búsquedas recientes</h3><div class="social-links"><a href="https://x.com/search?q=folk%20(concierto%20OR%20concert%20OR%20festival)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Conciertos folk ↗</a><a href="https://x.com/search?q=(%22acorde%C3%B3n%20diat%C3%B3nico%22%20OR%20%22acordi%C3%B3%20diat%C3%B2nic%22%20OR%20trikitixa)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Acordeón diatónico ↗</a><a href="https://x.com/search?q=(%22m%C3%BAsica%20tradicional%22%20OR%20%22m%C3%BAsica%20d%E2%80%99arrel%22%20OR%20%22m%C3%BAsica%20de%20ra%C3%ADz%22)%20(concierto%20OR%20festival%20OR%20taller%20OR%20concert)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Música tradicional ↗</a><a href="https://x.com/search?q=(%22ball%20folk%22%20OR%20%22bal%20folk%22%20OR%20%22baile%20folk%22%20OR%20%22trobada%20d%E2%80%99acordions%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Bailes y encuentros ↗</a><a href="https://x.com/search?q=(%22festival%20folk%22%20OR%20%22festival%20de%20m%C3%BAsica%20tradicional%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Festivales folk ↗</a></div></div><div><h3>Instagram · etiquetas</h3><div class="social-links"><a href="https://www.instagram.com/explore/tags/folk/" target="_blank" rel="noopener noreferrer">#folk ↗</a><a href="https://www.instagram.com/explore/tags/musicafolk/" target="_blank" rel="noopener noreferrer">#musicafolk ↗</a><a href="https://www.instagram.com/explore/tags/musicatradicional/" target="_blank" rel="noopener noreferrer">#musicatradicional ↗</a><a href="https://www.instagram.com/explore/tags/acordeondiatonico/" target="_blank" rel="noopener noreferrer">#acordeondiatonico ↗</a><a href="https://www.instagram.com/explore/tags/acordiodiatonic/" target="_blank" rel="noopener noreferrer">#acordiodiatonic ↗</a><a href="https://www.instagram.com/explore/tags/trikitixa/" target="_blank" rel="noopener noreferrer">#trikitixa ↗</a><a href="https://www.instagram.com/explore/tags/ballfolk/" target="_blank" rel="noopener noreferrer">#ballfolk ↗</a><a href="https://www.instagram.com/explore/tags/festivalfolk/" target="_blank" rel="noopener noreferrer">#festivalfolk ↗</a></div></div></div><p class="social-note">Estas búsquedas son accesos directos, no un acceso en tiempo real a todos los contenidos de X o Instagram.</p></div>
+<section id="fuentes-sociales" class="participation" aria-label="Redes sociales // Añadir evento" hidden>
+<style>
+.social-search-box {
+  margin: 12px 0 16px;
+  padding: 11px 12px;
+  background: #f7f5ee;
+  border: 1px solid #dfe5da;
+  border-radius: 9px;
+}
+.social-search-box h3 { margin: 0 0 8px; font-size: 15px; color: #285640; }
+#social-search { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 10px; align-items: end; }
+#social-search label { display: flex; flex-direction: column; gap: 3px; font-size: 12px; font-weight: 650; }
+#social-search :is(input, select) { width: 100%; min-width: 0; min-height: 34px; padding: 5px 7px; font-size: 13px; font-weight: 400; }
+#social-search button { min-height: 34px; padding: 5px 9px; font-size: 13px; background: #285640; color: white; border-color: #285640; }
+#social-search button:hover { background: #173d2d; }
+.social-grid { gap: 12px 16px; }
+.social-links { gap: 6px; }
+.social-links a { padding: 4px 8px; overflow-wrap: anywhere; }
+@media (max-width: 440px) {
+  #social-search { grid-template-columns: 1fr; }
+}
+</style>
+<div class="social-sources" aria-labelledby="social-title">
+  <h2 id="social-title">Descubrir más eventos en redes sociales</h2>
+  <p>Busca anuncios de grupos, festivales y asociaciones por tema, localidad o etiqueta.</p>
+  <section class="social-search-box" aria-labelledby="social-search-title">
+    <h3 id="social-search-title">Busca por tema y localidad</h3>
+    <form id="social-search">
+      <label>Tema, grupo o instrumento <input name="topic" type="search" maxlength="90" placeholder="Ej. acordeón diatónico"></label>
+      <label>Localidad o zona <input name="place" type="search" maxlength="60" placeholder="Ej. Girona"></label>
+      <label>Buscar en <select name="platform"><option value="x">X · publicaciones recientes</option><option value="instagram">Google · Instagram público</option><option value="web">Google · web y agendas</option></select></label>
+      <button type="submit">Abrir búsqueda ↗</button>
+    </form>
+  </section>
+  <div class="social-grid">
+    <div><h3>X · búsquedas rápidas</h3><div class="social-links"><a href="https://x.com/search?q=folk%20(concierto%20OR%20concert%20OR%20festival)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Conciertos folk ↗</a><a href="https://x.com/search?q=(%22acorde%C3%B3n%20diat%C3%B3nico%22%20OR%20%22acordi%C3%B3%20diat%C3%B2nic%22%20OR%20trikitixa)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Acordeón diatónico ↗</a><a href="https://x.com/search?q=(%22m%C3%BAsica%20tradicional%22%20OR%20%22m%C3%BAsica%20d%E2%80%99arrel%22%20OR%20%22m%C3%BAsica%20de%20ra%C3%ADz%22)%20(concierto%20OR%20festival%20OR%20taller%20OR%20concert)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Música tradicional ↗</a><a href="https://x.com/search?q=(%22ball%20folk%22%20OR%20%22bal%20folk%22%20OR%20%22baile%20folk%22%20OR%20%22trobada%20d%E2%80%99acordions%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Bailes y encuentros ↗</a><a href="https://x.com/search?q=(%22festival%20folk%22%20OR%20%22festival%20de%20m%C3%BAsica%20tradicional%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Festivales folk ↗</a><a href="https://x.com/search?q=(folk%20OR%20%22m%C3%BAsica%20tradicional%22%20OR%20%22m%C3%BAsica%20d%E2%80%99arrel%22)%20(taller%20OR%20curs%20OR%20curso)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Cursos y talleres ↗</a><a href="https://x.com/search?q=(feria%20OR%20fira%20OR%20romer%C3%ADa)%20(%22m%C3%BAsica%20tradicional%22%20OR%20folk%20OR%20%22baile%20tradicional%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Ferias y romerías ↗</a><a href="https://x.com/search?q=(trikitixa%20OR%20%22euskal%20folk%22)%20(kontzertua%20OR%20concierto%20OR%20jaialdia%20OR%20jaialdi%20OR%20erromeria)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Trikitixa y folk vasco ↗</a><a href="https://x.com/search?q=(%22folk%20galego%22%20OR%20%22m%C3%BAsica%20tradicional%20galega%22%20OR%20foliadas)%20(concerto%20OR%20festival%20OR%20obradoiro)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Folk gallego ↗</a><a href="https://x.com/search?q=(%22m%C3%BAsica%20d%E2%80%99arrel%22%20OR%20%22ball%20folk%22%20OR%20%22acordi%C3%B3%20diat%C3%B2nic%22)%20(concert%20OR%20trobada%20OR%20ballada)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Folk en Cataluña ↗</a></div></div>
+    <div><h3>Instagram · hashtags</h3><div class="social-links"><a href="https://www.instagram.com/explore/tags/folk/" target="_blank" rel="noopener noreferrer">#folk ↗</a><a href="https://www.instagram.com/explore/tags/musicafolk/" target="_blank" rel="noopener noreferrer">#musicafolk ↗</a><a href="https://www.instagram.com/explore/tags/musicatradicional/" target="_blank" rel="noopener noreferrer">#musicatradicional ↗</a><a href="https://www.instagram.com/explore/tags/acordeondiatonico/" target="_blank" rel="noopener noreferrer">#acordeondiatonico ↗</a><a href="https://www.instagram.com/explore/tags/acordiodiatonic/" target="_blank" rel="noopener noreferrer">#acordiodiatonic ↗</a><a href="https://www.instagram.com/explore/tags/trikitixa/" target="_blank" rel="noopener noreferrer">#trikitixa ↗</a><a href="https://www.instagram.com/explore/tags/ballfolk/" target="_blank" rel="noopener noreferrer">#ballfolk ↗</a><a href="https://www.instagram.com/explore/tags/festivalfolk/" target="_blank" rel="noopener noreferrer">#festivalfolk ↗</a><a href="https://www.instagram.com/explore/tags/balfolk/" target="_blank" rel="noopener noreferrer">#balfolk ↗</a><a href="https://www.instagram.com/explore/tags/bailefolk/" target="_blank" rel="noopener noreferrer">#bailefolk ↗</a><a href="https://www.instagram.com/explore/tags/danzatradicional/" target="_blank" rel="noopener noreferrer">#danzatradicional ↗</a><a href="https://www.instagram.com/explore/tags/musicaderaiz/" target="_blank" rel="noopener noreferrer">#musicaderaiz ↗</a><a href="https://www.instagram.com/explore/tags/musicadarrel/" target="_blank" rel="noopener noreferrer">#musicadarrel ↗</a><a href="https://www.instagram.com/explore/tags/folkgallego/" target="_blank" rel="noopener noreferrer">#folkgallego ↗</a><a href="https://www.instagram.com/explore/tags/folkasturiano/" target="_blank" rel="noopener noreferrer">#folkasturiano ↗</a><a href="https://www.instagram.com/explore/tags/romeria/" target="_blank" rel="noopener noreferrer">#romeria ↗</a></div></div>
+  </div>
+  <p class="social-note">Las búsquedas se abren en otra pestaña. Algunas publicaciones pueden requerir iniciar sesión.</p>
+</div>
   <div class="event-submission">
     <h2 id="submission-title">Añadir un evento folk</h2>
     <p>Propón un concierto, taller, festival u otra actividad de música de raíz en España.</p>
@@ -460,6 +498,22 @@ if ('ResizeObserver' in window) {
     if (map && !$('geo').hidden) map.invalidateSize();
   }).observe(masthead);
 }
+
+$('social-search').addEventListener('submit', event => {
+  event.preventDefault();
+  const values = new FormData(event.currentTarget);
+  const topic = String(values.get('topic') || '').trim() || 'folk';
+  const place = String(values.get('place') || '').trim().replace(/"/g, '');
+  const platform = values.get('platform');
+  const query = [topic, place ? '"' + place + '"' : ''].filter(Boolean).join(' ');
+  const search = new URL(platform === 'x' ? 'https://x.com/search' : 'https://www.google.com/search');
+  search.searchParams.set('q', platform === 'instagram' ? 'site:instagram.com ' + query : query);
+  if (platform === 'x') {
+    search.searchParams.set('src', 'typed_query');
+    search.searchParams.set('f', 'live');
+  }
+  window.open(search.href, '_blank', 'noopener,noreferrer');
+});
 
 const eventForm = $('event-submission');
 const dateInput = eventForm.elements.namedItem('date');
