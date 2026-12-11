@@ -89,6 +89,9 @@ def trikitixa():
         group=re.search(r'mec-toggle-(\d{4})(\d{2})-',a.get('class','')); day=a.xpath('string(.//div[contains(@class,"mec-event-date")]/span[1])'); links=a.xpath('.//h4[contains(@class,"mec-event-title")]/a');city=a.xpath('string(.//*[contains(@class,"mec-event-loc-place")])')
         if not (group and day.strip().isdigit() and links):continue
         start='{}-{}-{:02d}'.format(group[1],group[2],int(day));link=links[0];title=clean(link.text_content()); u=link.get('href');loc=town(city) or find_town([city],'País Vasco')
+        # La agenda de la asociación también anuncia presentaciones editoriales.
+        if re.search(r'\bliburu\w* aurkezpen\w*\b', norm(title)):
+            continue
         if loc:yield event('triki:'+uid(u),title,start,u,location=loc,types=types_for(title,'Encuentro'),diatonic=bool(DIAT.search(norm(title))))
 
 
