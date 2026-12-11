@@ -390,8 +390,78 @@ def fmm_sines():
         )
 
 
+PYRENEES_CALENDAR = 'https://agendatrad.org/calendar/France/'
+PYRENEES_DEPARTMENTS = {
+    '09': ('Occitanie', 'Ariège', 'Ariege'),
+    '64': ('Nouvelle-Aquitaine', 'Pyrénées-Atlantiques', 'Pyrenees-Atlantiques'),
+    '65': ('Occitanie', 'Hautes-Pyrénées', 'Hautes-Pyrenees'),
+    '66': ('Occitanie', 'Pyrénées-Orientales', 'Pyrenees-Orientales'),
+}
+
+
+def agendatrad_pyrenees():
+    """Consult the local agendas and locate each event using the French commune directory."""
+    def read_department(item):
+        code, (region, department, slug) = item
+        calendar = PYRENEES_CALENDAR + region + '/' + slug
+        communes = fetch(
+            f'https://geo.api.gouv.fr/departements/{code}/communes?fields=nom,centre'
+        )
+        towns = {norm(row['nom']): (row['nom'], row['centre']['coordinates'][::-1])
+                 for row in communes if row.get('centre')}
+        results = []
+        pending = [calendar]
+        visited = set()
+        while pending:
+            url = pending.pop()
+            if url in visited:
+                continue
+            if len(visited) >= 16:
+                raise ValueError(f'Paginación incompleta de AgendaTrad ({department})')
+            visited.add(url)
+            page = read_html(url)
+            if 'calendrier de musique et danse folk' not in norm(page.xpath('string(//h1)')):
+                raise ValueError(f'Calendario de AgendaTrad no reconocido ({department})')
+            for path in page.xpath('//a[contains(@href,"?page=")]/@href'):
+                candidate = urljoin(calendar, path)
+                if re.fullmatch(re.escape(calendar) + r'\?page=[1-9]\d*', candidate) and candidate not in visited:
+                    pending.append(candidate)
+            for card in page.xpath('//div[@class="event"]'):
+                title = clean(card.xpath('string(.//h4/a)'))
+                local = card.xpath('.//p[@class="event_city"]')
+                if not local or re.search(r'\b(annule\w*|reporte\w*|supprime\w*)\b', norm(title)):
+                    continue
+                city = clean(local[0].xpath('string(text()[1])'))
+                # AgendaTrad's cross-border posts use Le Perthus as the map placeholder for these Catalan events.
+                if norm(city) == 'le perthus' and re.search(r'\b(undarius|bal du llemena)\b', norm(title)):
+                    continue
+                place = towns.get(norm(city))
+                times = local[0].xpath('.//time/@datetime')
+                path = card.xpath('string(.//h4/a/@href)')
+                if not place or not times or not re.fullmatch(r'/e_20\d{2}-\d{2}/[^/?#]+', path):
+                    continue
+                start = local_stamp(times[0], PARIS)
+                end = calendar_end(start, local_stamp(times[-1], PARIS))
+                if end < TODAY or start.date() > HORIZON:
+                    continue
+                city, coordinates = place
+                labels = ' '.join(card.xpath('.//span[contains(@class,"badge-event_types")]/text()'))
+                text = ' '.join((title, labels))
+                results.append(international_event(
+                    'Francia', title, start.date(), urljoin(calendar, path), end=end,
+                    city=city, region=region, province=department, coords=coordinates,
+                    time_text=start.strftime('%H:%M'), types=activity(text), diatonic=has_diatonic(text),
+                ))
+        return results
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for records in pool.map(read_department, PYRENEES_DEPARTMENTS.items()):
+            yield from records
+
+
 INTERNATIONAL_SOURCES = {
     'fr-at': ('AgendaTrad · OpenAgenda', OPEN_AGENDA, 'Agenda francesa de música y bailes de raíz.', openagenda_france),
+    'fr-pyr': ('AgendaTrad · Pirineos franceses', PYRENEES_CALENDAR + 'Occitanie/Hautes-Pyrenees', 'Ariège, Hautes-Pyrénées, Pyrénées-Atlantiques y Pyrénées-Orientales.', agendatrad_pyrenees),
     'fr-tk': ('Tamm-Kreiz', TAMM, 'Bailes, conciertos y talleres de tradición bretona.', tamm_kreiz),
     'fr-cn': ('CNIMA', CNIMA, 'Cursos de acordeón diatónico en Francia.', cnima),
     'fr-dt': ('Diato Trad', DIATO_TRAD, 'Programa de la fiesta de acordeón diatónico de Nanterre.', diato_trad),
@@ -399,3 +469,4 @@ INTERNATIONAL_SOURCES = {
     'pt-fl': ('Folk Lisboa · calendario de Portugal', FOLK_LISBOA, 'Calendario público portugués de baile y música folk.', folk_lisboa),
     'pt-fmm': ('FMM Sines', FMM, 'Anuncios del Festival Músicas do Mundo de Sines.', fmm_sines),
 }
+
