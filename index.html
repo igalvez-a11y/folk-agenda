@@ -1,8 +1,8 @@
-<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Folk Agenda España</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><style>:root{--ink:#203b32;--muted:#66736a;--paper:#f5f2e9;--gold:#b47c39}*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;margin:0 auto;max-width:1240px;padding:24px 32px 48px;background:var(--paper);color:var(--ink)}header{position:relative;overflow:hidden;display:flex;align-items:center;min-height:290px;background:linear-gradient(115deg,#18352b,#315649);color:#fff9e9;padding:44px 48px;border-radius:20px;isolation:isolate}header .intro{position:relative;z-index:1;max-width:55%}header h1{font:700 clamp(38px,5.5vw,70px)/1.02 Georgia,serif;letter-spacing:-2px;margin:12px 0 18px}header p{font-size:17px;margin:0;color:#e4e6d7}.eyebrow{font-size:11px;letter-spacing:3px;font-weight:700;color:#e9c88d}.folk-art{position:absolute;right:0;top:0;width:50%;height:100%;object-fit:contain;z-index:-1}#status{font-size:13px;color:var(--muted);margin:24px 0 10px}.filters{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#fff;padding:16px;border:1px solid #e0dfd4;border-radius:14px}button,input,select{font:inherit;padding:11px 14px;border:1px solid #d4d8cf;border-radius:8px;background:#fff;color:var(--ink)}button{cursor:pointer}button:hover{border-color:var(--gold)}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #d9a75d;outline-offset:2px}#q{flex:1;min-width:190px}.filters label{font-size:14px;font-weight:600;white-space:nowrap}.tabs{display:flex;gap:8px;margin:24px 0 18px;border-bottom:1px solid #d9dcd2;padding-bottom:12px}.tabs button{border:0;background:transparent;font-weight:650}.tabs button.active{background:var(--ink);color:white}#agenda:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px}article{background:white;padding:22px;border:1px solid #e1e2d9;border-radius:13px;box-shadow:0 3px 12px #203b3208}article h3{font:700 23px/1.25 Georgia,serif;margin:12px 0}article p{margin:18px 0 0}small{display:block;color:var(--muted);font-size:12px;font-weight:600}a{color:#28664b;text-underline-offset:4px;font-weight:600}#map{height:540px;border-radius:14px;border:1px solid #d4d8cf}#calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:18px 0}#calendar button{min-height:64px;padding:4px}#calendar>div{text-align:center;color:var(--muted)}footer{margin-top:36px;border-top:1px solid #d9dcd2;padding-top:16px;font-size:12px;color:var(--muted)}@media(max-width:650px){body{padding:12px}header{padding:28px 22px;min-height:340px;align-items:flex-start}header .intro{max-width:100%}.folk-art{width:75%;height:55%;top:auto;bottom:0;opacity:.85}header h1{font-size:42px}header p{font-size:14px}.filters>*{max-width:100%}#map{height:420px}}</style><style>body{max-width:1180px;background:#f4f3ed;padding:24px;color:#243d32}header{background:linear-gradient(120deg,#183d32,#376b53);padding:40px 32px;box-shadow:0 8px 24px #183d3220}header h1{font-size:clamp(30px,5vw,48px);letter-spacing:-1.5px;margin:0 0 10px}#status{font-weight:600;color:#527362;padding:12px 0;border-bottom:1px solid #ccd5ca}button{cursor:pointer;background:white;color:#243d32;border:1px solid #c9d4c9;font-weight:600}button:hover,button:focus-visible{background:#dce9df}body>p>button{background:#285640;color:white;padding:12px 22px}input,select{background:white;border-color:#c9d4c9}#q{min-width:240px}article{border:1px solid #e0e5dc;border-left:5px solid #47795a;box-shadow:0 3px 12px #243d3209;padding:20px 24px}article h3{margin:8px 0;font-size:21px}article small{color:#65776b;font-weight:600}article a{font-weight:600}#calendar{background:white;padding:16px;border-radius:16px;gap:6px}#calendar button{min-height:76px}#calendar button.has-events{background:#d9e9d8;border-color:#80a583}#map{border-radius:16px;border:1px solid #c9d4c9;height:540px}#agenda{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}#agenda[hidden]{display:none}#agenda article{margin:0}footer{margin-top:30px;font-size:12px;color:#65776b}@media(max-width:600px){body{padding:12px}header{padding:25px 20px}#q{min-width:0;width:90%}#calendar{padding:6px;gap:3px}#calendar button{padding:4px;min-height:48px}#map{height:400px}}</style><style>header{min-height:290px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:32px 48px;gap:24px}header .intro{max-width:52%;flex:1}header .banner-photo{width:44%;height:250px;object-fit:contain;display:block;border-radius:12px;background:#fff}@media(max-width:650px){header{flex-direction:column;align-items:stretch;padding:24px}header .intro{max-width:100%}header .banner-photo{width:100%;height:200px}}</style><style>nav.tabs {
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Folk Agenda España</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><style>:root{--ink:#203b32;--muted:#66736a;--paper:#f5f2e9;--gold:#b47c39}*{box-sizing:border-box}body{font:14px/1.48 system-ui,sans-serif;margin:0 auto;max-width:1240px;padding:24px 32px 48px;background:var(--paper);color:var(--ink)}header{position:relative;overflow:hidden;display:flex;align-items:center;min-height:290px;background:linear-gradient(115deg,#18352b,#315649);color:#fff9e9;padding:44px 48px;border-radius:20px;isolation:isolate}header .intro{position:relative;z-index:1;max-width:55%}header h1{font:700 clamp(38px,5.5vw,70px)/1.02 Georgia,serif;letter-spacing:-2px;margin:12px 0 18px}header p{font-size:17px;margin:0;color:#e4e6d7}.eyebrow{font-size:11px;letter-spacing:3px;font-weight:700;color:#e9c88d}.folk-art{position:absolute;right:0;top:0;width:50%;height:100%;object-fit:contain;z-index:-1}#status{font-size:13px;color:var(--muted);margin:24px 0 10px}.filters{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#fff;padding:16px;border:1px solid #e0dfd4;border-radius:14px}button,input,select{font:inherit;padding:11px 14px;border:1px solid #d4d8cf;border-radius:8px;background:#fff;color:var(--ink)}button{cursor:pointer}button:hover{border-color:var(--gold)}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #d9a75d;outline-offset:2px}#q{flex:1;min-width:190px}.filters label{font-size:14px;font-weight:600;white-space:nowrap}.tabs{display:flex;gap:8px;margin:24px 0 18px;border-bottom:1px solid #d9dcd2;padding-bottom:12px}.tabs button{border:0;background:transparent;font-weight:650}.tabs button.active{background:var(--ink);color:white}#agenda:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px}article{background:white;padding:22px;border:1px solid #e1e2d9;border-radius:13px;box-shadow:0 3px 12px #203b3208}article h3{font:700 23px/1.25 Georgia,serif;margin:12px 0}article p{margin:18px 0 0}small{display:block;color:var(--muted);font-size:12px;font-weight:600}a{color:#28664b;text-underline-offset:4px;font-weight:600}#map{height:540px;border-radius:14px;border:1px solid #d4d8cf}#calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:18px 0}#calendar button{min-height:64px;padding:4px}#calendar>div{text-align:center;color:var(--muted)}footer{margin-top:36px;border-top:1px solid #d9dcd2;padding-top:16px;font-size:12px;color:var(--muted)}@media(max-width:650px){body{padding:12px}header{padding:28px 22px;min-height:340px;align-items:flex-start}header .intro{max-width:100%}.folk-art{width:75%;height:55%;top:auto;bottom:0;opacity:.85}header h1{font-size:42px}header p{font-size:14px}.filters>*{max-width:100%}#map{height:420px}}</style><style>body{max-width:1180px;background:#f4f3ed;padding:24px;color:#243d32}header{background:linear-gradient(120deg,#183d32,#376b53);padding:40px 32px;box-shadow:0 8px 24px #183d3220}header h1{font-size:clamp(30px,5vw,48px);letter-spacing:-1.5px;margin:0 0 10px}#status{font-weight:600;color:#527362;padding:12px 0;border-bottom:1px solid #ccd5ca}button{cursor:pointer;background:white;color:#243d32;border:1px solid #c9d4c9;font-weight:600}button:hover,button:focus-visible{background:#dce9df}body>p>button{background:#285640;color:white;padding:12px 22px}input,select{background:white;border-color:#c9d4c9}#q{min-width:240px}article{border:1px solid #e0e5dc;border-left:5px solid #47795a;box-shadow:0 3px 12px #243d3209;padding:20px 24px}article h3{margin:8px 0;font-size:21px}article small{color:#65776b;font-weight:600}article a{font-weight:600}#calendar{background:white;padding:16px;border-radius:16px;gap:6px}#calendar button{min-height:76px}#calendar button.has-events{background:#d9e9d8;border-color:#80a583}#map{border-radius:16px;border:1px solid #c9d4c9;height:540px}#agenda{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}#agenda[hidden]{display:none}#agenda article{margin:0}footer{margin-top:30px;font-size:12px;color:#65776b}@media(max-width:600px){body{padding:12px}header{padding:25px 20px}#q{min-width:0;width:90%}#calendar{padding:6px;gap:3px}#calendar button{padding:4px;min-height:48px}#map{height:400px}}</style><style>header{min-height:290px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:32px 48px;gap:24px}header .intro{max-width:52%;flex:1}header .banner-photo{width:44%;height:250px;object-fit:contain;display:block;border-radius:12px;background:#fff}@media(max-width:650px){header{flex-direction:column;align-items:stretch;padding:24px}header .intro{max-width:100%}header .banner-photo{width:100%;height:200px}}</style><style>nav.tabs {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   background: #f4f3ed;
-  padding: 10px 12px;
+  padding: 6px 12px;
   margin: 12px 0;
   gap: 8px;
   border-radius: 12px;
@@ -10,28 +10,28 @@
 nav.tabs button {
   display: block;
   width: 100%;
-  min-height: 44px;
+  min-height: 34px;
   background: white;
   color: #243d32;
   border: 1px solid #b7c8bb;
-  padding: 12px 6px;
-  font-weight: 700;
+  padding: 5px 6px;
+  font: 700 13px/1.2 system-ui, sans-serif;
 }
 nav.tabs button.active { background: #285640; color: white; border-color: #285640; }
 @media (max-width: 540px) {
-  nav.tabs { padding: 8px; gap: 5px; }
-  nav.tabs button[data-view] { font-size: 12px; line-height: 1.2; padding: 7px 2px; }
+  nav.tabs { padding: 5px 8px; gap: 5px; }
+  nav.tabs button[data-view] { font-size: 12px; line-height: 1.2; padding: 4px 2px; }
   nav.tabs .tab-icon { display: none; }
 }
-section[hidden],.filters[hidden]{display:none!important}header{min-height:180px;padding:24px 32px}header .banner-photo{height:170px}@media(max-width:650px){header{min-height:0;padding:20px}header .banner-photo{height:120px}nav.tabs button{font-size:14px}}</style><style>#agenda:not([hidden]){display:block}#agenda article,#day article{display:grid;grid-template-columns:minmax(160px,24%) minmax(0,1fr) auto;align-items:center;gap:8px 20px;background:transparent;border:0;border-bottom:1px solid #d4d8cf;border-radius:0;box-shadow:none;padding:18px 8px;margin:0}#agenda article small,#day article small{grid-row:1/3;grid-column:1}#agenda article h3,#day article h3{grid-column:2;margin:0;font-size:21px}#agenda article p,#day article p{grid-column:3;grid-row:1/3;margin:0}#agenda article:nth-child(even),#day article:nth-child(even){background:#ffffff55}@media(max-width:650px){#agenda article,#day article{display:block;padding:16px 8px}#agenda article h3,#day article h3{margin:6px 0}#agenda article p,#day article p{margin:8px 0 0}}</style><style>.social-sources{margin:18px 0 20px;border:1px solid #c9d4c9;border-radius:12px;padding:14px 18px;background:#fff}.social-sources h2{margin:0 0 8px;color:#285640;font:700 22px/1.2 Georgia,serif}.social-sources p{font-size:14px;color:#527362;margin:12px 0}.social-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.social-grid h3{font-size:15px;margin:6px 0 10px}.social-links{display:flex;flex-wrap:wrap;gap:8px}.social-links a{font-size:13px;border:1px solid #c9d4c9;border-radius:20px;padding:5px 11px;text-decoration:none;background:#f4f3ed}.social-links a:hover{background:#dce9df}.social-sources .social-note{font-size:12px;margin-bottom:0}@media(max-width:650px){.social-grid{grid-template-columns:1fr;gap:12px}}</style><style>
+section[hidden],.filters[hidden]{display:none!important}header{min-height:180px;padding:24px 32px}header .banner-photo{height:170px}@media(max-width:650px){header{min-height:0;padding:20px}header .banner-photo{height:120px}nav.tabs button{font-size:13px}}</style><style>#agenda:not([hidden]){display:block}#agenda article,#day article{display:grid;grid-template-columns:minmax(160px,24%) minmax(0,1fr) auto;align-items:center;gap:8px 20px;background:transparent;border:0;border-bottom:1px solid #d4d8cf;border-radius:0;box-shadow:none;padding:18px 8px;margin:0}#agenda article small,#day article small{grid-row:1/3;grid-column:1}#agenda article h3,#day article h3{grid-column:2;margin:0;font-size:21px}#agenda article p,#day article p{grid-column:3;grid-row:1/3;margin:0}#agenda article:nth-child(even),#day article:nth-child(even){background:#ffffff55}@media(max-width:650px){#agenda article,#day article{display:block;padding:16px 8px}#agenda article h3,#day article h3{margin:6px 0}#agenda article p,#day article p{margin:8px 0 0}}</style><style>.social-sources{margin:18px 0 20px;border:1px solid #c9d4c9;border-radius:12px;padding:14px 18px;background:#fff}.social-sources h2{margin:0 0 8px;color:#285640;font:700 22px/1.2 Georgia,serif}.social-sources p{font-size:14px;color:#527362;margin:12px 0}.social-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.social-grid h3{font-size:15px;margin:6px 0 10px}.social-links{display:flex;flex-wrap:wrap;gap:8px}.social-links a{font-size:13px;border:1px solid #c9d4c9;border-radius:20px;padding:5px 11px;text-decoration:none;background:#f4f3ed}.social-links a:hover{background:#dce9df}.social-sources .social-note{font-size:12px;margin-bottom:0}@media(max-width:650px){.social-grid{grid-template-columns:1fr;gap:12px}}</style><style>
 .folk-cover {
   position: relative;
   isolation: isolate;
   overflow: hidden;
   display: flex;
   align-items: center;
-  min-height: clamp(184px, 17vw, 224px);
-  padding: 20px clamp(22px, 3.5vw, 52px);
+  min-height: clamp(108px, 10.1vw, 136px);
+  padding: 12px clamp(17px, 2.8vw, 40px);
   border-radius: 18px;
   background: #17362d;
   color: #fff9ec;
@@ -55,25 +55,25 @@ section[hidden],.filters[hidden]{display:none!important}header{min-height:180px;
 }
 .folk-cover__copy { max-width: min(66%, 640px); }
 .folk-cover .folk-cover__eyebrow {
-  margin: 0 0 8px;
+  margin: 0 0 5px;
   color: #f0c797;
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 750;
   letter-spacing: .19em;
   text-transform: uppercase;
 }
 .folk-cover h1 {
-  margin: 0 0 8px;
-  font: 700 clamp(34px, 4.3vw, 62px)/1.02 Georgia, serif;
+  margin: 0 0 5px;
+  font: 700 clamp(28px, 3.15vw, 45px)/1.02 Georgia, serif;
   letter-spacing: -.05em;
   text-wrap: balance;
 }
 .folk-cover h1 em { color: #f5bf8d; font-weight: 400; }
-.folk-cover p { margin: 0; max-width: 54ch; color: #fffaef; font-size: clamp(14px, 1.35vw, 17px); }
+.folk-cover p { margin: 0; max-width: 64ch; color: #fffaef; font-size: clamp(12px, 1.1vw, 14px); }
 @media (max-width: 650px) {
   .folk-cover {
-    min-height: 144px;
-    padding: 18px 16px 21px;
+    min-height: 90px;
+    padding: 10px 12px;
     border-radius: 13px;
   }
   .folk-cover__copy { max-width: 100%; }
@@ -81,7 +81,7 @@ section[hidden],.filters[hidden]{display:none!important}header{min-height:180px;
   .folk-cover::before {
     background: linear-gradient(90deg, #17362df7 0%, #17362df0 30%, #17362dbb 63%, #17362d4d 100%);
   }
-  .folk-cover h1 { font-size: clamp(30px, 7.6vw, 43px); }
+  .folk-cover h1 { font-size: clamp(25px, 6.8vw, 35px); }
 }
 </style>
 <style>
@@ -124,8 +124,8 @@ body {
   top: var(--page-top-inset);
   z-index: 1100;
   display: grid;
-  gap: 12px;
-  padding-bottom: 12px;
+  gap: 7px;
+  padding-bottom: 7px;
 }
 .folk-masthead::before {
   content: "";
@@ -137,16 +137,25 @@ body {
   pointer-events: none;
 }
 .folk-masthead nav.tabs { margin: 0; }
+.folk-masthead .filters { padding: 7px 10px; gap: 7px; border-radius: 10px; }
+.folk-masthead .filters > :is(input, select) { min-height: 34px; padding: 5px 8px; font-size: 13px; }
+.folk-masthead .filters label { display: flex; align-items: center; min-height: 34px; gap: 5px; font-size: 13px; }
+#map { height: clamp(235px, calc(100dvh - var(--folk-masthead-height, 236px) - 42px), 780px); }
+@media (max-width: 650px) {
+  .folk-masthead .filters:not([hidden]) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .folk-masthead .filters > :is(input, select) { width: 100%; min-width: 0; font-size: 12px; }
+  .folk-masthead .filters label { font-size: 12px; }
+}
 @media (max-width: 650px) {
   body { --page-top-inset: 10px; }
-  .folk-masthead { gap: 8px; padding-bottom: 8px; }
+  .folk-masthead { gap: 5px; padding-bottom: 5px; }
 }
 @media (max-height: 520px) {
-  .folk-masthead .folk-cover { min-height: 96px; padding-block: 10px; }
-  .folk-masthead .folk-cover h1 { font-size: clamp(24px, 5vw, 36px); margin-bottom: 5px; }
-  .folk-masthead .folk-cover p { font-size: 13px; line-height: 1.35; }
-  .folk-masthead .folk-cover .folk-cover__eyebrow { font-size: 10px; margin-bottom: 5px; }
-  .folk-masthead nav.tabs { padding-block: 6px; }
+  .folk-masthead .folk-cover { min-height: 72px; padding-block: 7px; }
+  .folk-masthead .folk-cover h1 { font-size: clamp(23px, 4.5vw, 31px); margin-bottom: 3px; }
+  .folk-masthead .folk-cover p { font-size: 12px; line-height: 1.3; }
+  .folk-masthead .folk-cover .folk-cover__eyebrow { margin-bottom: 3px; }
+  .folk-masthead nav.tabs { padding-block: 4px; }
 }
 </style>
 <div class="folk-masthead">
@@ -163,22 +172,23 @@ body {
   <button type="button" data-view="geo" aria-controls="geo" aria-pressed="false" onclick="view('geo')"><span class="tab-icon" aria-hidden="true">⌖</span> Mapa</button>
   <button type="button" data-view="fuentes-sociales" aria-controls="fuentes-sociales" aria-pressed="false" onclick="view('fuentes-sociales')"><span class="tab-icon" aria-hidden="true">↗</span> Redes sociales</button>
 </nav>
+<div class="filters" id="event-filters"><input aria-label="Buscar eventos" id="q" placeholder="Buscar evento o localidad"><select aria-label="Comunidad autónoma" id="region"><option value="">Toda España</option></select><select aria-label="Tipo de evento" id="type"><option value="">Todos los tipos</option></select><label><input type="checkbox" id="dia"> Solo diatónico</label></div>
 </div>
-<p id="status" role="status" hidden></p><div class="filters" id="event-filters"><input aria-label="Buscar eventos" id="q" placeholder="Buscar evento o localidad"><select aria-label="Comunidad autónoma" id="region"><option value="">Toda España</option></select><select aria-label="Tipo de evento" id="type"><option value="">Todos los tipos</option></select><label><input type="checkbox" id="dia"> Solo diatónico</label></div><section class="social-sources" id="fuentes-sociales" aria-labelledby="social-title" hidden><h2 id="social-title">Descubrir más eventos en redes sociales</h2><p>Explora anuncios recientes de grupos, festivales y asociaciones. Las búsquedas abren cada plataforma; pueden requerir iniciar sesión. Solo los eventos con fecha, localidad y fuente verificadas se incorporan a la agenda.</p><div class="social-grid"><div><h3>X · búsquedas recientes</h3><div class="social-links"><a href="https://x.com/search?q=folk%20(concierto%20OR%20concert%20OR%20festival)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Conciertos folk ↗</a><a href="https://x.com/search?q=(%22acorde%C3%B3n%20diat%C3%B3nico%22%20OR%20%22acordi%C3%B3%20diat%C3%B2nic%22%20OR%20trikitixa)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Acordeón diatónico ↗</a><a href="https://x.com/search?q=(%22m%C3%BAsica%20tradicional%22%20OR%20%22m%C3%BAsica%20d%E2%80%99arrel%22%20OR%20%22m%C3%BAsica%20de%20ra%C3%ADz%22)%20(concierto%20OR%20festival%20OR%20taller%20OR%20concert)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Música tradicional ↗</a><a href="https://x.com/search?q=(%22ball%20folk%22%20OR%20%22bal%20folk%22%20OR%20%22baile%20folk%22%20OR%20%22trobada%20d%E2%80%99acordions%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Bailes y encuentros ↗</a><a href="https://x.com/search?q=(%22festival%20folk%22%20OR%20%22festival%20de%20m%C3%BAsica%20tradicional%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Festivales folk ↗</a></div></div><div><h3>Instagram · etiquetas</h3><div class="social-links"><a href="https://www.instagram.com/explore/tags/folk/" target="_blank" rel="noopener noreferrer">#folk ↗</a><a href="https://www.instagram.com/explore/tags/musicafolk/" target="_blank" rel="noopener noreferrer">#musicafolk ↗</a><a href="https://www.instagram.com/explore/tags/musicatradicional/" target="_blank" rel="noopener noreferrer">#musicatradicional ↗</a><a href="https://www.instagram.com/explore/tags/acordeondiatonico/" target="_blank" rel="noopener noreferrer">#acordeondiatonico ↗</a><a href="https://www.instagram.com/explore/tags/acordiodiatonic/" target="_blank" rel="noopener noreferrer">#acordiodiatonic ↗</a><a href="https://www.instagram.com/explore/tags/trikitixa/" target="_blank" rel="noopener noreferrer">#trikitixa ↗</a><a href="https://www.instagram.com/explore/tags/ballfolk/" target="_blank" rel="noopener noreferrer">#ballfolk ↗</a><a href="https://www.instagram.com/explore/tags/festivalfolk/" target="_blank" rel="noopener noreferrer">#festivalfolk ↗</a></div></div></div><p class="social-note">Estas búsquedas son accesos directos, no un acceso en tiempo real a todos los contenidos de X o Instagram.</p></section><style>
+<p id="status" role="status" hidden></p><section class="social-sources" id="fuentes-sociales" aria-labelledby="social-title" hidden><h2 id="social-title">Descubrir más eventos en redes sociales</h2><p>Explora anuncios recientes de grupos, festivales y asociaciones. Las búsquedas abren cada plataforma; pueden requerir iniciar sesión. Solo los eventos con fecha, localidad y fuente verificadas se incorporan a la agenda.</p><div class="social-grid"><div><h3>X · búsquedas recientes</h3><div class="social-links"><a href="https://x.com/search?q=folk%20(concierto%20OR%20concert%20OR%20festival)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Conciertos folk ↗</a><a href="https://x.com/search?q=(%22acorde%C3%B3n%20diat%C3%B3nico%22%20OR%20%22acordi%C3%B3%20diat%C3%B2nic%22%20OR%20trikitixa)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Acordeón diatónico ↗</a><a href="https://x.com/search?q=(%22m%C3%BAsica%20tradicional%22%20OR%20%22m%C3%BAsica%20d%E2%80%99arrel%22%20OR%20%22m%C3%BAsica%20de%20ra%C3%ADz%22)%20(concierto%20OR%20festival%20OR%20taller%20OR%20concert)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Música tradicional ↗</a><a href="https://x.com/search?q=(%22ball%20folk%22%20OR%20%22bal%20folk%22%20OR%20%22baile%20folk%22%20OR%20%22trobada%20d%E2%80%99acordions%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Bailes y encuentros ↗</a><a href="https://x.com/search?q=(%22festival%20folk%22%20OR%20%22festival%20de%20m%C3%BAsica%20tradicional%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Festivales folk ↗</a></div></div><div><h3>Instagram · etiquetas</h3><div class="social-links"><a href="https://www.instagram.com/explore/tags/folk/" target="_blank" rel="noopener noreferrer">#folk ↗</a><a href="https://www.instagram.com/explore/tags/musicafolk/" target="_blank" rel="noopener noreferrer">#musicafolk ↗</a><a href="https://www.instagram.com/explore/tags/musicatradicional/" target="_blank" rel="noopener noreferrer">#musicatradicional ↗</a><a href="https://www.instagram.com/explore/tags/acordeondiatonico/" target="_blank" rel="noopener noreferrer">#acordeondiatonico ↗</a><a href="https://www.instagram.com/explore/tags/acordiodiatonic/" target="_blank" rel="noopener noreferrer">#acordiodiatonic ↗</a><a href="https://www.instagram.com/explore/tags/trikitixa/" target="_blank" rel="noopener noreferrer">#trikitixa ↗</a><a href="https://www.instagram.com/explore/tags/ballfolk/" target="_blank" rel="noopener noreferrer">#ballfolk ↗</a><a href="https://www.instagram.com/explore/tags/festivalfolk/" target="_blank" rel="noopener noreferrer">#festivalfolk ↗</a></div></div></div><p class="social-note">Estas búsquedas son accesos directos, no un acceso en tiempo real a todos los contenidos de X o Instagram.</p></section><style>
 /* Listado de la agenda. El calendario conserva su vista por día. */
 #agenda-table {
   width: 100%;
   table-layout: fixed;
   border-collapse: collapse;
   background: #fffaf069;
-  font: 400 13px/1.45 Arial, Helvetica, sans-serif;
+  font: 400 12px/1.4 Arial, Helvetica, sans-serif;
 }
 #agenda-table col:nth-child(1) { width: 13%; }
 #agenda-table col:nth-child(2) { width: 51%; }
 #agenda-table col:nth-child(3) { width: 27%; }
 #agenda-table col:nth-child(4) { width: 9%; }
 #agenda-table th, #agenda-table td {
-  padding: 14px 8px;
+  padding: 9px 8px;
   text-align: left;
   border-bottom: 1px solid #d4d8cf;
 }
@@ -190,7 +200,7 @@ body {
 #agenda-table tbody tr:nth-child(even) { background: #ffffff55; }
 #agenda-table h3 {
   margin: 0 0 3px;
-  font: 700 16px/1.3 Arial, Helvetica, sans-serif;
+  font: 700 14px/1.3 Arial, Helvetica, sans-serif;
   overflow-wrap: anywhere;
 }
 #agenda-table time, #agenda-table .agenda-province {
@@ -213,7 +223,7 @@ body {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 5px 12px;
-    padding: 12px 8px;
+    padding: 8px;
     border-bottom: 1px solid #d4d8cf;
   }
   #agenda-table td { border: 0; padding: 0; }
@@ -231,16 +241,16 @@ body {
 }
 .calendar-month-nav {
   display: grid;
-  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  grid-template-columns: 36px minmax(0, 1fr) 36px;
   align-items: center;
   gap: 10px;
 }
 .calendar-month-nav button {
   display: grid;
   place-items: center;
-  min-height: 44px;
+  min-height: 36px;
   padding: 0;
-  font-size: 30px;
+  font-size: 25px;
   line-height: 1;
 }
 .calendar-month-nav button:disabled { opacity: .46; cursor: default; }
@@ -248,11 +258,15 @@ body {
   min-width: 13ch;
   margin: 0;
   text-align: center;
-  font: 700 clamp(19px, 3.2vw, 26px)/1.15 Georgia, serif;
+  font: 700 clamp(17px, 2.6vw, 22px)/1.15 Georgia, serif;
 }
 .calendar-month-nav h2::first-letter { text-transform: uppercase; }
-.calendar-jump { display: flex; align-items: center; gap: 8px; font-size: 14px; }
-.calendar-jump input { min-width: 0; min-height: 44px; padding: 6px 9px; }
+.calendar-jump { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+.calendar-jump input { min-width: 0; min-height: 36px; padding: 4px 8px; }
+#calendar { margin: 10px 0; padding: 8px; gap: 4px; font-size: 13px; }
+#calendar button { min-height: clamp(37px, 6.4vh, 58px); padding: 2px; font-size: 13px; }
+#day article { font-size: 13px; padding: 10px 8px; }
+#day article h3 { font-size: 17px; }
 #calendar button[aria-pressed="true"] { border-color: #285640; box-shadow: inset 0 0 0 1px #285640; }
 @media (max-width: 600px) {
   .calendar-month-nav { width: 100%; }
@@ -385,7 +399,11 @@ const masthead = document.querySelector('.folk-masthead');
 if ('ResizeObserver' in window) {
   new ResizeObserver(() => {
     const inset = parseFloat(getComputedStyle(masthead).top) || 0;
-    document.documentElement.style.scrollPaddingTop = (masthead.offsetHeight + inset + 8) + 'px';
+    const height = masthead.offsetHeight + inset;
+    const pageStyle = document.documentElement.style;
+    pageStyle.setProperty('--folk-masthead-height', height + 'px');
+    pageStyle.scrollPaddingTop = (height + 8) + 'px';
+    if (map && !$('geo').hidden) map.invalidateSize();
   }).observe(masthead);
 }
 
