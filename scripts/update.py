@@ -12,7 +12,14 @@ sources += [["https://conciertos.club/conciertos/estilos/folk","España"],["http
 today=datetime.date.today().isoformat()
 upcoming = [event for event in data["events"] if (event.get("end_date") or event["date"]) >= today]
 approved = [event for event in upcoming if "submission" in event]
-events = {(e["date"], e["title"].casefold()): e for e in upcoming if "submission" not in e}
+international = [
+    event for event in upcoming
+    if "submission" not in event and event.get("country") in {"Francia", "Portugal"}
+]
+events = {
+    (event["date"], event["title"].casefold()): event for event in upcoming
+    if "submission" not in event and event.get("country") not in {"Francia", "Portugal"}
+}
 def walk(x):
     if isinstance(x,list):
         for y in x: yield from walk(y)
@@ -93,6 +100,7 @@ def event_key(event):
 
 approved_keys = {event_key(event) for event in approved}
 combined = approved + [event for event in events.values() if event_key(event) not in approved_keys]
+combined.extend(international)
 combined, new_by_feed = merge_events(combined, public_batches)
 print("Nuevas citas por fuente:", json.dumps(new_by_feed, ensure_ascii=False))
 p.write_text(json.dumps({"updated": today, "events": sorted(combined, key=lambda e: (e["date"], e.get("time", "")))}, ensure_ascii=False, indent=2) + "\n")

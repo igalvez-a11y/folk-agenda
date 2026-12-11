@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Folk Agenda España</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><style>:root{--ink:#203b32;--muted:#66736a;--paper:#f5f2e9;--gold:#b47c39}*{box-sizing:border-box}body{font:14px/1.48 system-ui,sans-serif;margin:0 auto;max-width:1240px;padding:24px 32px 48px;background:var(--paper);color:var(--ink)}header{position:relative;overflow:hidden;display:flex;align-items:center;min-height:290px;background:linear-gradient(115deg,#18352b,#315649);color:#fff9e9;padding:44px 48px;border-radius:20px;isolation:isolate}header .intro{position:relative;z-index:1;max-width:55%}header h1{font:700 clamp(38px,5.5vw,70px)/1.02 Georgia,serif;letter-spacing:-2px;margin:12px 0 18px}header p{font-size:17px;margin:0;color:#e4e6d7}.eyebrow{font-size:11px;letter-spacing:3px;font-weight:700;color:#e9c88d}.folk-art{position:absolute;right:0;top:0;width:50%;height:100%;object-fit:contain;z-index:-1}#status{font-size:13px;color:var(--muted);margin:24px 0 10px}.filters{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#fff;padding:16px;border:1px solid #e0dfd4;border-radius:14px}button,input,select{font:inherit;padding:11px 14px;border:1px solid #d4d8cf;border-radius:8px;background:#fff;color:var(--ink)}button{cursor:pointer}button:hover{border-color:var(--gold)}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #d9a75d;outline-offset:2px}#q{flex:1;min-width:190px}.filters label{font-size:14px;font-weight:600;white-space:nowrap}.tabs{display:flex;gap:8px;margin:24px 0 18px;border-bottom:1px solid #d9dcd2;padding-bottom:12px}.tabs button{border:0;background:transparent;font-weight:650}.tabs button.active{background:var(--ink);color:white}#agenda:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px}article{background:white;padding:22px;border:1px solid #e1e2d9;border-radius:13px;box-shadow:0 3px 12px #203b3208}article h3{font:700 23px/1.25 Georgia,serif;margin:12px 0}article p{margin:18px 0 0}small{display:block;color:var(--muted);font-size:12px;font-weight:600}a{color:#28664b;text-underline-offset:4px;font-weight:600}#map{height:540px;border-radius:14px;border:1px solid #d4d8cf}#calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:18px 0}#calendar button{min-height:64px;padding:4px}#calendar>div{text-align:center;color:var(--muted)}footer{margin-top:36px;border-top:1px solid #d9dcd2;padding-top:16px;font-size:12px;color:var(--muted)}@media(max-width:650px){body{padding:12px}header{padding:28px 22px;min-height:340px;align-items:flex-start}header .intro{max-width:100%}.folk-art{width:75%;height:55%;top:auto;bottom:0;opacity:.85}header h1{font-size:42px}header p{font-size:14px}.filters>*{max-width:100%}#map{height:420px}}</style><style>body{max-width:1180px;background:#f4f3ed;padding:24px;color:#243d32}header{background:linear-gradient(120deg,#183d32,#376b53);padding:40px 32px;box-shadow:0 8px 24px #183d3220}header h1{font-size:clamp(30px,5vw,48px);letter-spacing:-1.5px;margin:0 0 10px}#status{font-weight:600;color:#527362;padding:12px 0;border-bottom:1px solid #ccd5ca}button{cursor:pointer;background:white;color:#243d32;border:1px solid #c9d4c9;font-weight:600}button:hover,button:focus-visible{background:#dce9df}body>p>button{background:#285640;color:white;padding:12px 22px}input,select{background:white;border-color:#c9d4c9}#q{min-width:240px}article{border:1px solid #e0e5dc;border-left:5px solid #47795a;box-shadow:0 3px 12px #243d3209;padding:20px 24px}article h3{margin:8px 0;font-size:21px}article small{color:#65776b;font-weight:600}article a{font-weight:600}#calendar{background:white;padding:16px;border-radius:16px;gap:6px}#calendar button{min-height:76px}#calendar button.has-events{background:#d9e9d8;border-color:#80a583}#map{border-radius:16px;border:1px solid #c9d4c9;height:540px}#agenda{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}#agenda[hidden]{display:none}#agenda article{margin:0}footer{margin-top:30px;font-size:12px;color:#65776b}
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Folk Agenda · España, Francia y Portugal</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><style>:root{--ink:#203b32;--muted:#66736a;--paper:#f5f2e9;--gold:#b47c39}*{box-sizing:border-box}body{font:14px/1.48 system-ui,sans-serif;margin:0 auto;max-width:1240px;padding:24px 32px 48px;background:var(--paper);color:var(--ink)}header{position:relative;overflow:hidden;display:flex;align-items:center;min-height:290px;background:linear-gradient(115deg,#18352b,#315649);color:#fff9e9;padding:44px 48px;border-radius:20px;isolation:isolate}header .intro{position:relative;z-index:1;max-width:55%}header h1{font:700 clamp(38px,5.5vw,70px)/1.02 Georgia,serif;letter-spacing:-2px;margin:12px 0 18px}header p{font-size:17px;margin:0;color:#e4e6d7}.eyebrow{font-size:11px;letter-spacing:3px;font-weight:700;color:#e9c88d}.folk-art{position:absolute;right:0;top:0;width:50%;height:100%;object-fit:contain;z-index:-1}#status{font-size:13px;color:var(--muted);margin:24px 0 10px}.filters{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#fff;padding:16px;border:1px solid #e0dfd4;border-radius:14px}button,input,select{font:inherit;padding:11px 14px;border:1px solid #d4d8cf;border-radius:8px;background:#fff;color:var(--ink)}button{cursor:pointer}button:hover{border-color:var(--gold)}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #d9a75d;outline-offset:2px}#q{flex:1;min-width:190px}.filters label{font-size:14px;font-weight:600;white-space:nowrap}.tabs{display:flex;gap:8px;margin:24px 0 18px;border-bottom:1px solid #d9dcd2;padding-bottom:12px}.tabs button{border:0;background:transparent;font-weight:650}.tabs button.active{background:var(--ink);color:white}#agenda:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px}article{background:white;padding:22px;border:1px solid #e1e2d9;border-radius:13px;box-shadow:0 3px 12px #203b3208}article h3{font:700 23px/1.25 Georgia,serif;margin:12px 0}article p{margin:18px 0 0}small{display:block;color:var(--muted);font-size:12px;font-weight:600}a{color:#28664b;text-underline-offset:4px;font-weight:600}#map{height:540px;border-radius:14px;border:1px solid #d4d8cf}#calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:18px 0}#calendar button{min-height:64px;padding:4px}#calendar>div{text-align:center;color:var(--muted)}footer{margin-top:36px;border-top:1px solid #d9dcd2;padding-top:16px;font-size:12px;color:var(--muted)}@media(max-width:650px){body{padding:12px}header{padding:28px 22px;min-height:340px;align-items:flex-start}header .intro{max-width:100%}.folk-art{width:75%;height:55%;top:auto;bottom:0;opacity:.85}header h1{font-size:42px}header p{font-size:14px}.filters>*{max-width:100%}#map{height:420px}}</style><style>body{max-width:1180px;background:#f4f3ed;padding:24px;color:#243d32}header{background:linear-gradient(120deg,#183d32,#376b53);padding:40px 32px;box-shadow:0 8px 24px #183d3220}header h1{font-size:clamp(30px,5vw,48px);letter-spacing:-1.5px;margin:0 0 10px}#status{font-weight:600;color:#527362;padding:12px 0;border-bottom:1px solid #ccd5ca}button{cursor:pointer;background:white;color:#243d32;border:1px solid #c9d4c9;font-weight:600}button:hover,button:focus-visible{background:#dce9df}body>p>button{background:#285640;color:white;padding:12px 22px}input,select{background:white;border-color:#c9d4c9}#q{min-width:240px}article{border:1px solid #e0e5dc;border-left:5px solid #47795a;box-shadow:0 3px 12px #243d3209;padding:20px 24px}article h3{margin:8px 0;font-size:21px}article small{color:#65776b;font-weight:600}article a{font-weight:600}#calendar{background:white;padding:16px;border-radius:16px;gap:6px}#calendar button{min-height:76px}#calendar button.has-events{background:#d9e9d8;border-color:#80a583}#map{border-radius:16px;border:1px solid #c9d4c9;height:540px}#agenda{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}#agenda[hidden]{display:none}#agenda article{margin:0}footer{margin-top:30px;font-size:12px;color:#65776b}
 .site-footer {
   display: flex;
   align-items: baseline;
@@ -171,7 +171,7 @@ body {
 <header class="folk-cover">
   <img class="folk-cover__photo" src="assets/portada.webp" width="1800" height="600" alt="" fetchpriority="high">
   <div class="folk-cover__copy">
-    <p class="folk-cover__eyebrow">Música de raíz en España</p>
+    <p class="folk-cover__eyebrow">Música de raíz en España, Francia y Portugal</p>
     <h1>La agenda del <em>folk.</em></h1>
     <p>Conciertos, bailes y encuentros de música tradicional, con especial atención al acordeón diatónico.</p>
   </div>
@@ -181,7 +181,7 @@ body {
   <button type="button" data-view="geo" aria-controls="geo" aria-pressed="false" onclick="view('geo')"><span class="tab-icon" aria-hidden="true">⌖</span> Mapa</button>
   <button type="button" data-view="fuentes-sociales" aria-controls="fuentes-sociales" aria-pressed="false" aria-label="Redes sociales // Añadir evento" onclick="view('fuentes-sociales')"><span class="tab-icon" aria-hidden="true">↗</span> <span class="participation-label-full">Redes sociales // Añadir evento</span><span class="participation-label-short" aria-hidden="true">Redes // Añadir evento</span></button>
 </nav>
-<div class="filters" id="event-filters"><input aria-label="Buscar eventos" id="q" placeholder="Buscar evento o localidad"><select aria-label="Comunidad autónoma" id="region"><option value="">Toda España</option></select><select aria-label="Tipo de evento" id="type"><option value="">Todos los tipos</option></select><label><input type="checkbox" id="dia"> Solo diatónico</label></div>
+<div class="filters" id="event-filters"><input aria-label="Buscar eventos" id="q" placeholder="Buscar evento o localidad"><select aria-label="País" id="country"><option value="">Todos los países</option></select><select aria-label="Región" id="region"><option value="">Todas las regiones</option></select><select aria-label="Tipo de evento" id="type"><option value="">Todos los tipos</option></select><label><input type="checkbox" id="dia"> Solo diatónico</label></div>
 </div>
 <p id="status" role="status" hidden></p><style>
 .participation-label-short { display: none; }
@@ -389,7 +389,28 @@ body {
   </p>
   <div id="calendar"></div>
   <div id="day"></div>
-</section><section id="geo" hidden><div id="map"></div><p>Los marcadores pueden representar el municipio, no el recinto.</p></section><script>let events=[],map,layer;const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function filtered(){return events.filter(e=>(!$('region').value||e.region===$('region').value)&&(!$('type').value||e.type===$('type').value)&&(!$('dia').checked||e.diatonic)&&JSON.stringify(e).toLowerCase().includes($('q').value.toLowerCase()))}function eventIncludesDate(event, date) {
+</section><section id="geo" hidden><div id="map"></div><p>Los marcadores pueden representar el municipio, no el recinto.</p></section><script>let events=[],map,layer,fitMap=true;const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function eventCountry(event) {
+  return event.country || 'España';
+}
+function hasCountry(event) {
+  return !$('country').value || eventCountry(event) === $('country').value;
+}
+function updateRegions() {
+  const selector = $('region');
+  const current = selector.value;
+  const regions = [...new Set(events.filter(hasCountry).map(event => event.region).filter(Boolean))];
+  selector.replaceChildren(new Option('Todas las regiones', ''));
+  for (const region of regions.sort((a, b) => a.localeCompare(b, 'es'))) selector.add(new Option(region, region));
+  selector.value = regions.includes(current) ? current : '';
+}
+function filtered() {
+  const search = $('q').value.toLowerCase();
+  return events.filter(event => hasCountry(event)
+    && (!$('region').value || event.region === $('region').value)
+    && (!$('type').value || event.type === $('type').value)
+    && (!$('dia').checked || event.diatonic)
+    && (!search || JSON.stringify(event).toLowerCase().includes(search)));
+}function eventIncludesDate(event, date) {
   return event.date <= date && date <= (event.end_date || event.date);
 }
 
@@ -404,7 +425,7 @@ function card(event, linkLabel = 'Página de referencia') {
   const title = esc(event.title);
   const marker = event.diatonic ? ' · 🪗 Diatónico' : '';
   const linkName = linkLabel === 'Enlace' ? ' aria-label="Enlace: ' + title + '"' : '';
-  return '<article><small>' + eventDateMarkup(event) + (event.time ? ' · ' + esc(event.time) : '') + ' · ' + esc(event.city) + ' · ' + esc(event.region)
+  return '<article><small>' + eventDateMarkup(event) + (event.time ? ' · ' + esc(event.time) : '') + ' · ' + esc([event.locality || event.city, event.region, event.country].filter(Boolean).join(' · '))
     + (event.venue ? '<span class="card-venue">' + esc(event.venue) + '</span>' : '')
     + '</small><h3>' + title + '</h3>' + esc(event.type) + marker
     + '<p><a target="_blank" rel="noopener" href="' + esc(event.url) + '"' + linkName + '>'
@@ -488,7 +509,8 @@ function agendaRow(event) {
   const title = esc(event.title);
   const marker = event.diatonic ? ' · 🪗 Diatónico' : '';
   const locality = esc(event.locality || 'Localidad sin confirmar');
-  const province = esc(event.province || (event.country ? 'Fuera de España' : 'Provincia sin confirmar'));
+  const area = [event.province || (event.country ? event.region : ''), event.country].filter(Boolean).join(' · ');
+  const province = esc(area || 'Provincia sin confirmar');
   return '<tr role="row"><td role="cell">' + eventDateMarkup(event)
     + (event.time ? '<br>' + esc(event.time) : '') + '</td><td role="cell"><h3>' + title + '</h3>' + esc(event.type) + marker
     + '</td><td role="cell" class="agenda-location"><strong>' + locality
@@ -502,12 +524,30 @@ function renderAgenda(visibleEvents) {
   $('agenda').innerHTML = visibleEvents.length
     ? '<table id="agenda-table" role="table" aria-label="Listado de eventos">'
       + '<colgroup><col><col><col><col></colgroup><thead role="rowgroup"><tr role="row">'
-      + '<th scope="col">Fecha</th><th scope="col">Evento</th><th scope="col">Localidad y provincia</th>'
+      + '<th scope="col">Fecha</th><th scope="col">Evento</th><th scope="col">Localidad y provincia / país</th>'
       + '<th scope="col">Enlace</th></tr></thead><tbody role="rowgroup">'
       + visibleEvents.map(agendaRow).join('') + '</tbody></table>'
     : 'No hay eventos con estos filtros.';
 }
-function render(){let es=filtered();renderAgenda(es);renderCalendar(es);if(layer){layer.clearLayers();es.filter(e=>Number.isFinite(e.lat)&&Number.isFinite(e.lon)).forEach(e=>L.marker([e.lat,e.lon]).bindPopup(card(e)).addTo(layer))}}function view(activeView) {
+function render() {
+  const visibleEvents = filtered();
+  renderAgenda(visibleEvents);
+  renderCalendar(visibleEvents);
+  if (!layer) return;
+  layer.clearLayers();
+  const coordinates = [];
+  for (const event of visibleEvents) {
+    if (!Number.isFinite(event.lat) || !Number.isFinite(event.lon)) continue;
+    const point = [event.lat, event.lon];
+    coordinates.push(point);
+    L.marker(point).bindPopup(card(event, 'Enlace')).addTo(layer);
+  }
+  if (fitMap && coordinates.length && !$('geo').hidden) {
+    map.fitBounds(coordinates, { padding: [24, 24], maxZoom: 9 });
+    fitMap = false;
+  }
+}
+function view(activeView) {
   for (const button of document.querySelectorAll('nav.tabs [data-view]')) {
     const isActive = button.dataset.view === activeView;
     button.classList.toggle('active', isActive);
@@ -517,7 +557,7 @@ function render(){let es=filtered();renderAgenda(es);renderCalendar(es);if(layer
   $('event-filters').hidden = activeView === 'fuentes-sociales';
   if (activeView === 'geo') {
     if (!map) {
-      map = L.map('map').setView([40, -3], 5);
+      map = L.map('map').setView([43, -2], 5);
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '© OpenStreetMap contributors' }).addTo(map);
       layer = L.layerGroup().addTo(map);
     }
@@ -602,10 +642,15 @@ $('month').oninput = () => setCalendarMonth($('month').value);
 $('month').onchange = () => { $('month').value = calendarMonth; };
 const calendarFilterFields = ['q', 'region', 'type'];
 for (const id of [...calendarFilterFields, 'dia']) $(id).oninput = render;
-$('clear-calendar-filters').onclick = () => {
-  for (const id of calendarFilterFields) $(id).value = '';
-  $('dia').checked = false;
+$('country').oninput = () => {
+  updateRegions();
+  fitMap = true;
   render();
+};
+$('clear-calendar-filters').onclick = () => {
+  for (const id of [...calendarFilterFields, 'country']) $(id).value = '';
+  $('dia').checked = false;
+  $('country').oninput();
   $('q').focus();
 };
 function renderFooterMetadata(updated) {
@@ -623,8 +668,23 @@ function renderFooterMetadata(updated) {
   $('footer-meta').hidden = false;
 }
 
-fetch('events.json?schema=2', { cache: 'no-cache' }).then(r=>r.json()).then(d=>{events=d.events.sort((a,b)=>a.date.localeCompare(b.date));renderFooterMetadata(d.updated);for(let k of ['region','type'])for(let v of [...new Set(events.map(e=>e[k]))].sort())$(k).add(new Option(v,v));render()}).catch(()=>{$('status').hidden=false;$('status').textContent='No se ha podido cargar la agenda.'});</script><footer class="site-footer">
-  <p>Folk Agenda España · Consulta siempre los detalles en la fuente original. · Imagen de portada generada para la agenda</p>
+fetch('events.json?schema=3', { cache: 'no-cache' })
+  .then(response => response.json())
+  .then(data => {
+    events = data.events.sort((a, b) => a.date.localeCompare(b.date));
+    renderFooterMetadata(data.updated);
+    for (const country of [...new Set(events.map(eventCountry))].sort((a, b) => a.localeCompare(b, 'es'))) {
+      $('country').add(new Option(country, country));
+    }
+    updateRegions();
+    for (const type of [...new Set(events.map(event => event.type))].sort()) $('type').add(new Option(type, type));
+    render();
+  })
+  .catch(() => {
+    $('status').hidden = false;
+    $('status').textContent = 'No se ha podido cargar la agenda.';
+  });</script><footer class="site-footer">
+  <p>Folk Agenda · Consulta siempre los detalles en la fuente original. · Imagen de portada generada para la agenda</p>
   <p class="footer-meta" id="footer-meta" hidden>
     <strong id="footer-event-count"></strong><span id="footer-update" hidden> · Última actualización: <time id="footer-update-date"></time></span>
   </p>

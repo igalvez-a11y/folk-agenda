@@ -5,6 +5,9 @@ from urllib.parse import urlsplit
 
 from .common import norm
 from .sources import SOURCES
+from .international import INTERNATIONAL_SOURCES
+
+SOURCES = {**SOURCES, **INTERNATIONAL_SOURCES}
 
 REGION_NAMES = {
     'Comunitat Valenciana': 'Comunidad Valenciana', 'Comunidad de Madrid': 'Madrid',
@@ -22,6 +25,8 @@ def agenda_record(code, entry):
         'diatonic': entry['diatonic'], 'url': entry['url'],
         'feed': code, 'source': SOURCES[code][0],
     }
+    if entry.get('country'):
+        record['country'] = entry['country']
     if entry['end'] != entry['start']:
         record['end_date'] = entry['end']
     if entry['venue']:
@@ -65,11 +70,13 @@ def merge_events(previous, batches):
         title = norm(title)
         if title.startswith('folkestoltes'):
             title = 'folkestoltes'
-        return event['date'], location(event), title
+        if event.get('country') == 'Portugal' and title.startswith('tertulia trad'):
+            title = 'tertulia trad'
+        return event['date'], event.get('country') or 'España', location(event), title
 
     def link_key(event):
         url = urlsplit(event['url'])
-        return event['date'], location(event), (url.hostname or '').removeprefix('www.'), url.path.rstrip('/'), url.query
+        return event['date'], event.get('country') or 'España', location(event), (url.hostname or '').removeprefix('www.'), url.path.rstrip('/'), url.query
 
     titles = {title_key(event): event for event in existing}
     links = {link_key(event): event for event in existing}
