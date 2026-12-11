@@ -1,35 +1,6 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "events": [
-    {
-      "date": "2026-12-10",
-      "title": "DIJOUS a la CARTA",
-      "city": "Espai Cívic Centre",
-      "region": "Cataluña",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/dijous-a-la-carta-13"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Qrambla Dijous - Taller / Ballada / Sarau - Girona",
-      "city": "Punt de Trobada de La Rambla",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/qrambla-dijous-taller-ballada-sarau-girona-9"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "CURS DANSES DEL MÓN",
-      "city": "ESCOLA PUIGGRACIOS",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/curs-danses-del-mon-194",
-      "lat": 41.6844348,
-      "lon": 2.2912073
-    },
     {
       "date": "2026-12-11",
       "title": "Korrontzi Dantzan",
@@ -249,7 +220,7 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/taller-de-danses-darreu-del-mon-a-manresa-72"
+      "url": "https://calendari.femudatraca.cat/event/taller-de-danses-darreu-del-mon-a-manresa-73"
     },
     {
       "date": "2026-12-16",
@@ -286,6 +257,26 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/qrambla-dijous-taller-ballada-sarau-girona-10"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "DIJOUS a la CARTA",
+      "city": "Espai Cívic Centre",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/dijous-a-la-carta-14"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "CURS DANSES DEL MÓN",
+      "city": "ESCOLA PUIGGRACIOS",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/curs-danses-del-mon-195",
+      "lat": 41.6844348,
+      "lon": 2.2912073
     },
     {
       "date": "2026-12-19",
@@ -570,8 +561,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b1137774c74d6cd6aa7972c",
-      "lat": 43.35441,
-      "lon": -2.846714
+      "lat": 43.35713990000001,
+      "lon": -2.8494763
     },
     {
       "date": "2027-01-16",
@@ -793,8 +784,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-13-de-febrero-2027-bec-6a460ce3511090d08ca79501",
-      "lat": 43.296826,
-      "lon": -2.985259
+      "lat": 43.287902,
+      "lon": -2.989424
     },
     {
       "date": "2027-02-20",
