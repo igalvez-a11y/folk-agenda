@@ -1,6 +1,7 @@
 import json, re, datetime, urllib.request, html
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from locations import event_location, key
 from public_feeds import collect as collect_public_feeds, merge_events
 p=Path("events.json")
@@ -45,19 +46,25 @@ for url,region in sources:
                 events[(date,title.casefold())]=e
     except Exception as exc: print(url,exc)
 
+def gancio_date(value):
+    if isinstance(value, (int, float)):
+        seconds = value / 1000 if value > 100000000000 else value
+        return datetime.datetime.fromtimestamp(seconds, ZoneInfo("Europe/Madrid")).date().isoformat()
+    raw_date = str(value)[:10]
+    return raw_date if re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw_date) else ""
+
+
 # Gancio public API: native calendar entries, not only JSON-LD.
 try:
     req=urllib.request.Request("https://calendari.femudatraca.cat/api/events",headers={"User-Agent":"FolkAgenda/1.0","Accept":"application/json"})
     raw=json.load(urllib.request.urlopen(req,timeout=45))
     rows=raw if isinstance(raw,list) else raw.get("events",raw.get("data",[]))
-    from zoneinfo import ZoneInfo
     for n in rows:
         try:
-            start=n.get("start_datetime",n.get("start"))
-            if isinstance(start,(int,float)):
-                date=datetime.datetime.fromtimestamp(start/(1000 if start>100000000000 else 1),ZoneInfo("Europe/Madrid")).date().isoformat()
-            else: date=str(start)[:10]
-            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",date) or date<today: continue
+            date = gancio_date(n.get("start_datetime", n.get("start")))
+            end_date = gancio_date(n.get("end_datetime", n.get("end")))
+            if not date or (end_date or date) < today:
+                continue
             title=n.get("title",""); slug=n.get("slug"); place=n.get("place") or {}
             if not title or not slug or not isinstance(place,dict): continue
             city=place.get("city") or place.get("name") or place.get("address") or ""
@@ -65,6 +72,8 @@ try:
             desc=(title+" "+str(n.get("description",""))+" "+str(n.get("tags",[]))).casefold()
             typ=next((v for k,v in [("taller","Taller"),("curs","Taller"),("festival","Festival"),("fira","Feria"),("concert","Concierto"),("ball","Baile"),("trobada","Encuentro")] if k in desc),"Encuentro")
             e=dict(date=date,title=title,city=city,region="Cataluña",type=typ,diatonic=any(k in desc for k in ["diatón","diatòn","trikitix","diatonic"]),url="https://calendari.femudatraca.cat/event/"+str(slug))
+            if end_date > date:
+                e["end_date"] = end_date
             e.update(event_location(e, place.get("address")))
             try: e.update(lat=float(place.get("latitude",place.get("lat"))),lon=float(place.get("longitude",place.get("lon",place.get("lng")))))
             except (TypeError,ValueError): pass

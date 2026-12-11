@@ -2103,6 +2103,20 @@
       "lon": 2.38804
     },
     {
+      "date": "2027-06-25",
+      "end_date": "2027-06-27",
+      "title": "Poborina Folk",
+      "city": "El Pobo",
+      "region": "Aragón",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://poborinafolk.es/propuestas/",
+      "lat": 40.5079,
+      "lon": -0.8614,
+      "locality": "El Pobo",
+      "province": "Teruel"
+    },
+    {
       "date": "2027-07-01",
       "title": "Rodrigo Cuevas",
       "city": "Barcelona",
@@ -2141,7 +2155,8 @@
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/undarius-2027-festival-de-cultura-popular-i-tradicional-de-girona",
       "locality": "Girona",
-      "province": "Girona"
+      "province": "Girona",
+      "end_date": "2027-07-04"
     },
     {
       "date": "2027-07-07",
@@ -2154,7 +2169,8 @@
       "lat": 43.68,
       "lon": -7.85,
       "locality": "Ortigueira",
-      "province": "A Coruña"
+      "province": "A Coruña",
+      "end_date": "2027-07-11"
     },
     {
       "date": "2027-07-09",
@@ -2171,6 +2187,20 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-07-11"
+    },
+    {
+      "date": "2027-07-09",
+      "end_date": "2027-07-10",
+      "title": "42a Trobada d’Acordionistes de Maçaners",
+      "city": "Maçaners",
+      "region": "Cataluña",
+      "type": "Encuentro",
+      "diatonic": true,
+      "url": "https://xn--trobadamaaners-ojb.cat/",
+      "lat": 42.233,
+      "lon": 1.779,
+      "locality": "Maçaners",
+      "province": "Barcelona"
     },
     {
       "date": "2027-07-13",
@@ -2251,6 +2281,20 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-07-31"
+    },
+    {
+      "date": "2027-07-28",
+      "end_date": "2027-08-01",
+      "title": "54.º Festival Folklórico de los Pirineos",
+      "city": "Jaca",
+      "region": "Aragón",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.jaca.com/noticias/2026/12/festival-jaca-2027.php",
+      "lat": 42.569,
+      "lon": -0.5495,
+      "locality": "Jaca",
+      "province": "Huesca"
     },
     {
       "date": "2027-08-02",

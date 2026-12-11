@@ -362,6 +362,8 @@ body {
 .calendar-month-nav h2::first-letter { text-transform: uppercase; }
 .calendar-jump { display: flex; align-items: center; gap: 6px; font-size: 13px; }
 .calendar-jump input { min-width: 0; min-height: 36px; padding: 4px 8px; }
+.calendar-filter-note { margin: 8px 0 0; font-size: 13px; color: #435b4c; }
+#clear-calendar-filters { margin-inline-start: 8px; padding: 3px 8px; font-size: inherit; }
 #calendar { margin: 10px 0; padding: 8px; gap: 4px; font-size: 13px; }
 #calendar button { min-height: clamp(37px, 6.4vh, 58px); padding: 2px; font-size: 13px; }
 #day article { font-size: 13px; padding: 10px 8px; }
@@ -381,6 +383,10 @@ body {
     </div>
     <label class="calendar-jump" for="month">Ir a un mes <input type="month" id="month" min="0001-01" max="9999-12" required></label>
   </div>
+  <p class="calendar-filter-note" id="calendar-filter-note" hidden>
+    <span id="calendar-filter-message" role="status"></span>
+    <button type="button" id="clear-calendar-filters">Quitar filtros</button>
+  </p>
   <div id="calendar"></div>
   <div id="day"></div>
 </section><section id="geo" hidden><div id="map"></div><p>Los marcadores pueden representar el municipio, no el recinto.</p></section><script>let events=[],map,layer;const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function filtered(){return events.filter(e=>(!$('region').value||e.region===$('region').value)&&(!$('type').value||e.type===$('type').value)&&(!$('dia').checked||e.diatonic)&&JSON.stringify(e).toLowerCase().includes($('q').value.toLowerCase()))}function eventIncludesDate(event, date) {
@@ -435,13 +441,25 @@ function renderCalendar(visibleEvents) {
   $('prev-month').disabled = calendarMonth === '0001-01';
   $('next-month').disabled = calendarMonth === '9999-12';
 
+  const lastDate = calendarMonth + '-' + lastDay.getDate();
+  const isInMonth = event => event.date <= lastDate
+    && (event.end_date || event.date) >= calendarMonth + '-01';
+  const monthEvents = visibleEvents.filter(isInMonth);
+  const total = events.filter(isInMonth).length;
+  const hasHiddenEvents = monthEvents.length < total;
+  $('calendar-filter-note').hidden = !hasHiddenEvents;
+  $('calendar-filter-message').textContent = hasHiddenEvents
+    ? 'Se muestran ' + monthEvents.length + ' de ' + total
+      + (total === 1 ? ' evento del mes con los filtros actuales.' : ' eventos del mes con los filtros actuales.')
+    : '';
+
   const calendar = $('calendar');
   calendar.innerHTML = '<div>L</div><div>M</div><div>X</div><div>J</div><div>V</div><div>S</div><div>D</div>'
     + '<div aria-hidden="true"></div>'.repeat((firstDay.getDay() + 6) % 7);
 
   for (let day = 1; day <= lastDay.getDate(); day++) {
     const date = calendarMonth + '-' + String(day).padStart(2, '0');
-    const dayEvents = visibleEvents.filter(event => eventIncludesDate(event, date));
+    const dayEvents = monthEvents.filter(event => eventIncludesDate(event, date));
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = day + (dayEvents.length ? ' · ' + dayEvents.length : '');
@@ -582,7 +600,14 @@ $('prev-month').onclick = () => changeCalendarMonth(-1);
 $('next-month').onclick = () => changeCalendarMonth(1);
 $('month').oninput = () => setCalendarMonth($('month').value);
 $('month').onchange = () => { $('month').value = calendarMonth; };
-for (const id of ['q', 'region', 'type', 'dia']) $(id).oninput = render;
+const calendarFilterFields = ['q', 'region', 'type'];
+for (const id of [...calendarFilterFields, 'dia']) $(id).oninput = render;
+$('clear-calendar-filters').onclick = () => {
+  for (const id of calendarFilterFields) $(id).value = '';
+  $('dia').checked = false;
+  render();
+  $('q').focus();
+};
 function renderFooterMetadata(updated) {
   const count = events.length;
   $('footer-event-count').textContent = count + (count === 1 ? ' evento' : ' eventos');
