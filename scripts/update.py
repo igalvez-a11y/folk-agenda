@@ -1,5 +1,6 @@
 import json, re, datetime, urllib.request, html
 from pathlib import Path
+from locations import event_location
 p=Path("events.json")
 data=json.loads(p.read_text())
 sources=[("https://calendari.femudatraca.cat/","Cataluña"),("https://folquemadrid.es/","Madrid"),("https://trikitixa.eus/","País Vasco")]
@@ -58,6 +59,7 @@ try:
             desc=(title+" "+str(n.get("description",""))+" "+str(n.get("tags",[]))).casefold()
             typ=next((v for k,v in [("taller","Taller"),("curs","Taller"),("festival","Festival"),("fira","Feria"),("concert","Concierto"),("ball","Baile"),("trobada","Encuentro")] if k in desc),"Encuentro")
             e=dict(date=date,title=title,city=city,region="Cataluña",type=typ,diatonic=any(k in desc for k in ["diatón","diatòn","trikitix","diatonic"]),url="https://calendari.femudatraca.cat/event/"+str(slug))
+            e.update(event_location(e, place.get("address")))
             try: e.update(lat=float(place.get("latitude",place.get("lat"))),lon=float(place.get("longitude",place.get("lon",place.get("lng")))))
             except (TypeError,ValueError): pass
             events[(date,title.casefold())]=e
@@ -67,4 +69,6 @@ try:
 except Exception as exc: print("Gancio API",exc)
 
 if not success: raise SystemExit("No se pudo consultar ninguna fuente")
+for event in events.values():
+    event.update(event_location(event))
 p.write_text(json.dumps({"updated":today,"events":sorted(events.values(),key=lambda e:e["date"])},ensure_ascii=False,indent=2)+"\n")
