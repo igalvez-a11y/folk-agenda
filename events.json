@@ -98,6 +98,7 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/taller-de-dansa-catalana-11",
+      "end_date": "2026-12-12",
       "locality": "Barcelona",
       "province": "Barcelona",
       "lat": 41.3778285,
@@ -1825,10 +1826,10 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/folkestoltes-2027-qrambla-girona",
+      "end_date": "2027-03-07",
       "locality": "Salt",
       "province": "Girona",
-      "time": "16:00",
-      "end_date": "2027-03-07"
+      "time": "16:00"
     },
     {
       "date": "2027-03-05",
@@ -2097,6 +2098,7 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/iv-tartareu-a-sau",
+      "end_date": "2027-05-09",
       "locality": "Vilanova de Sau",
       "province": "Barcelona",
       "lat": 41.94843,
@@ -2154,9 +2156,9 @@
       "type": "Festival",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/undarius-2027-festival-de-cultura-popular-i-tradicional-de-girona",
+      "end_date": "2027-07-04",
       "locality": "Girona",
-      "province": "Girona",
-      "end_date": "2027-07-04"
+      "province": "Girona"
     },
     {
       "date": "2027-07-07",
@@ -2174,6 +2176,20 @@
     },
     {
       "date": "2027-07-09",
+      "end_date": "2027-07-10",
+      "title": "42a Trobada d’Acordionistes de Maçaners",
+      "city": "Maçaners",
+      "region": "Cataluña",
+      "type": "Encuentro",
+      "diatonic": true,
+      "url": "https://xn--trobadamaaners-ojb.cat/",
+      "lat": 42.233,
+      "lon": 1.779,
+      "locality": "Maçaners",
+      "province": "Barcelona"
+    },
+    {
+      "date": "2027-07-09",
       "title": "Festival Folklórico Internacional la Esteva (Segovia)",
       "city": "Segovia",
       "locality": "Segovia",
@@ -2187,20 +2203,6 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-07-11"
-    },
-    {
-      "date": "2027-07-09",
-      "end_date": "2027-07-10",
-      "title": "42a Trobada d’Acordionistes de Maçaners",
-      "city": "Maçaners",
-      "region": "Cataluña",
-      "type": "Encuentro",
-      "diatonic": true,
-      "url": "https://xn--trobadamaaners-ojb.cat/",
-      "lat": 42.233,
-      "lon": 1.779,
-      "locality": "Maçaners",
-      "province": "Barcelona"
     },
     {
       "date": "2027-07-13",
@@ -2524,6 +2526,7 @@
       "type": "Baile",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/el-ball-del-llemena-2027",
+      "end_date": "2027-10-17",
       "locality": "Cartellà",
       "province": "Girona"
     },
