@@ -32,6 +32,7 @@ jobs:
       - run: |
           mkdir -p public
           cp index.html events.json public/
+          install -D assets/portada.webp public/assets/portada.webp
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
