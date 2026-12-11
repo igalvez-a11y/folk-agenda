@@ -1,6 +1,8 @@
 name: Actualizar y publicar agenda
 on:
   workflow_dispatch:
+  issues:
+    types: [labeled, unlabeled]
   schedule:
     - cron: '17 6 * * *'
   push:
@@ -13,7 +15,20 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
+  proposal-label:
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Preparar etiqueta de aprobación
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create evento-aprobado --repo "$GITHUB_REPOSITORY" --color 285640 \
+            --description "Publica una propuesta folk verificada" --force
   publish:
+    if: github.event_name != 'issues' || github.event.label.name == 'evento-aprobado'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -22,7 +37,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - run: python3 scripts/update.py
+      - name: Actualizar desde las fuentes
+        if: github.event_name != 'issues'
+        run: python3 scripts/update.py
+      - name: Aplicar la decisión de moderación
+        if: github.event_name == 'issues'
+        run: python3 scripts/approve_event.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

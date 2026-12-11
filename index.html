@@ -170,11 +170,63 @@ body {
   <button type="button" class="active" data-view="agenda" aria-controls="agenda" aria-pressed="true" onclick="view('agenda')"><span class="tab-icon" aria-hidden="true">☰</span> Agenda</button>
   <button type="button" data-view="cal" aria-controls="cal" aria-pressed="false" onclick="view('cal')"><span class="tab-icon" aria-hidden="true">▦</span> Calendario</button>
   <button type="button" data-view="geo" aria-controls="geo" aria-pressed="false" onclick="view('geo')"><span class="tab-icon" aria-hidden="true">⌖</span> Mapa</button>
-  <button type="button" data-view="fuentes-sociales" aria-controls="fuentes-sociales" aria-pressed="false" onclick="view('fuentes-sociales')"><span class="tab-icon" aria-hidden="true">↗</span> Redes sociales</button>
+  <button type="button" data-view="fuentes-sociales" aria-controls="fuentes-sociales" aria-pressed="false" aria-label="Redes sociales y añadir evento" onclick="view('fuentes-sociales')"><span class="tab-icon" aria-hidden="true">↗</span> <span class="participation-label-full">Redes sociales y añadir evento</span><span class="participation-label-short" aria-hidden="true">Redes y eventos</span></button>
 </nav>
 <div class="filters" id="event-filters"><input aria-label="Buscar eventos" id="q" placeholder="Buscar evento o localidad"><select aria-label="Comunidad autónoma" id="region"><option value="">Toda España</option></select><select aria-label="Tipo de evento" id="type"><option value="">Todos los tipos</option></select><label><input type="checkbox" id="dia"> Solo diatónico</label></div>
 </div>
-<p id="status" role="status" hidden></p><section class="social-sources" id="fuentes-sociales" aria-labelledby="social-title" hidden><h2 id="social-title">Descubrir más eventos en redes sociales</h2><p>Explora anuncios recientes de grupos, festivales y asociaciones. Las búsquedas abren cada plataforma; pueden requerir iniciar sesión. Solo los eventos con fecha, localidad y fuente verificadas se incorporan a la agenda.</p><div class="social-grid"><div><h3>X · búsquedas recientes</h3><div class="social-links"><a href="https://x.com/search?q=folk%20(concierto%20OR%20concert%20OR%20festival)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Conciertos folk ↗</a><a href="https://x.com/search?q=(%22acorde%C3%B3n%20diat%C3%B3nico%22%20OR%20%22acordi%C3%B3%20diat%C3%B2nic%22%20OR%20trikitixa)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Acordeón diatónico ↗</a><a href="https://x.com/search?q=(%22m%C3%BAsica%20tradicional%22%20OR%20%22m%C3%BAsica%20d%E2%80%99arrel%22%20OR%20%22m%C3%BAsica%20de%20ra%C3%ADz%22)%20(concierto%20OR%20festival%20OR%20taller%20OR%20concert)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Música tradicional ↗</a><a href="https://x.com/search?q=(%22ball%20folk%22%20OR%20%22bal%20folk%22%20OR%20%22baile%20folk%22%20OR%20%22trobada%20d%E2%80%99acordions%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Bailes y encuentros ↗</a><a href="https://x.com/search?q=(%22festival%20folk%22%20OR%20%22festival%20de%20m%C3%BAsica%20tradicional%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Festivales folk ↗</a></div></div><div><h3>Instagram · etiquetas</h3><div class="social-links"><a href="https://www.instagram.com/explore/tags/folk/" target="_blank" rel="noopener noreferrer">#folk ↗</a><a href="https://www.instagram.com/explore/tags/musicafolk/" target="_blank" rel="noopener noreferrer">#musicafolk ↗</a><a href="https://www.instagram.com/explore/tags/musicatradicional/" target="_blank" rel="noopener noreferrer">#musicatradicional ↗</a><a href="https://www.instagram.com/explore/tags/acordeondiatonico/" target="_blank" rel="noopener noreferrer">#acordeondiatonico ↗</a><a href="https://www.instagram.com/explore/tags/acordiodiatonic/" target="_blank" rel="noopener noreferrer">#acordiodiatonic ↗</a><a href="https://www.instagram.com/explore/tags/trikitixa/" target="_blank" rel="noopener noreferrer">#trikitixa ↗</a><a href="https://www.instagram.com/explore/tags/ballfolk/" target="_blank" rel="noopener noreferrer">#ballfolk ↗</a><a href="https://www.instagram.com/explore/tags/festivalfolk/" target="_blank" rel="noopener noreferrer">#festivalfolk ↗</a></div></div></div><p class="social-note">Estas búsquedas son accesos directos, no un acceso en tiempo real a todos los contenidos de X o Instagram.</p></section><style>
+<p id="status" role="status" hidden></p><style>
+.participation-label-short { display: none; }
+.participation { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); align-items: start; gap: 16px; }
+.participation .social-sources, .event-submission { margin: 0; border: 1px solid #c9d4c9; border-radius: 12px; padding: 16px 18px; background: #fff; }
+.event-submission h2 { margin: 0 0 8px; color: #285640; font: 700 22px/1.2 Georgia, serif; }
+.event-submission > p { margin: 0 0 12px; color: #485e51; }
+#event-submission { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+#event-submission .form-wide { grid-column: 1 / -1; }
+#event-submission label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 650; }
+#event-submission label.submission-check { flex-direction: row; align-items: center; gap: 8px; }
+#event-submission :is(input:not([type="checkbox"]), select) { width: 100%; min-width: 0; min-height: 36px; padding: 6px 8px; font-weight: 400; }
+.submission-note, .submission-feedback { margin: 0; font-size: 12px; }
+.submission-note { color: #485e51; }
+.submission-feedback { color: #8c2824; }
+#event-submission button[type="submit"] { background: #285640; color: white; border-color: #285640; min-height: 40px; }
+#event-submission button[type="submit"]:hover { background: #173d2d; }
+.card-venue { display: block; }
+#agenda-table .agenda-venue { display: block; color: #50665a; font-size: 12px; }
+@media (max-width: 900px) { .participation { grid-template-columns: 1fr; gap: 10px; } }
+@media (max-width: 475px) {
+  #event-submission { grid-template-columns: 1fr; }
+  .participation .social-sources, .event-submission { padding: 12px; }
+  .participation-label-full { display: none; }
+  .participation-label-short { display: inline; }
+}
+</style>
+<section id="fuentes-sociales" class="participation" aria-label="Redes sociales y añadir evento" hidden>
+<div class="social-sources" aria-labelledby="social-title"><h2 id="social-title">Descubrir más eventos en redes sociales</h2><p>Explora anuncios recientes de grupos, festivales y asociaciones. Las búsquedas abren cada plataforma; pueden requerir iniciar sesión. Solo los eventos con fecha, localidad y fuente verificadas se incorporan a la agenda.</p><div class="social-grid"><div><h3>X · búsquedas recientes</h3><div class="social-links"><a href="https://x.com/search?q=folk%20(concierto%20OR%20concert%20OR%20festival)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Conciertos folk ↗</a><a href="https://x.com/search?q=(%22acorde%C3%B3n%20diat%C3%B3nico%22%20OR%20%22acordi%C3%B3%20diat%C3%B2nic%22%20OR%20trikitixa)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Acordeón diatónico ↗</a><a href="https://x.com/search?q=(%22m%C3%BAsica%20tradicional%22%20OR%20%22m%C3%BAsica%20d%E2%80%99arrel%22%20OR%20%22m%C3%BAsica%20de%20ra%C3%ADz%22)%20(concierto%20OR%20festival%20OR%20taller%20OR%20concert)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Música tradicional ↗</a><a href="https://x.com/search?q=(%22ball%20folk%22%20OR%20%22bal%20folk%22%20OR%20%22baile%20folk%22%20OR%20%22trobada%20d%E2%80%99acordions%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Bailes y encuentros ↗</a><a href="https://x.com/search?q=(%22festival%20folk%22%20OR%20%22festival%20de%20m%C3%BAsica%20tradicional%22)&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer">Festivales folk ↗</a></div></div><div><h3>Instagram · etiquetas</h3><div class="social-links"><a href="https://www.instagram.com/explore/tags/folk/" target="_blank" rel="noopener noreferrer">#folk ↗</a><a href="https://www.instagram.com/explore/tags/musicafolk/" target="_blank" rel="noopener noreferrer">#musicafolk ↗</a><a href="https://www.instagram.com/explore/tags/musicatradicional/" target="_blank" rel="noopener noreferrer">#musicatradicional ↗</a><a href="https://www.instagram.com/explore/tags/acordeondiatonico/" target="_blank" rel="noopener noreferrer">#acordeondiatonico ↗</a><a href="https://www.instagram.com/explore/tags/acordiodiatonic/" target="_blank" rel="noopener noreferrer">#acordiodiatonic ↗</a><a href="https://www.instagram.com/explore/tags/trikitixa/" target="_blank" rel="noopener noreferrer">#trikitixa ↗</a><a href="https://www.instagram.com/explore/tags/ballfolk/" target="_blank" rel="noopener noreferrer">#ballfolk ↗</a><a href="https://www.instagram.com/explore/tags/festivalfolk/" target="_blank" rel="noopener noreferrer">#festivalfolk ↗</a></div></div></div><p class="social-note">Estas búsquedas son accesos directos, no un acceso en tiempo real a todos los contenidos de X o Instagram.</p></div>
+  <div class="event-submission">
+    <h2 id="submission-title">Añadir un evento folk</h2>
+    <p>Propón un concierto, taller, festival u otra actividad de música de raíz en España.</p>
+    <form id="event-submission" aria-labelledby="submission-title" aria-describedby="submission-note">
+      <label class="form-wide">Nombre del evento <input name="title" type="text" maxlength="140" required></label>
+      <label>Tipo de actividad <select name="type" required>
+        <option value="">Selecciona un tipo</option>
+        <option>Concierto</option><option>Taller</option><option>Festival</option><option>Feria</option>
+        <option>Encuentro</option><option>Baile</option><option>Otro</option>
+      </select></label>
+      <label>Fecha <input name="date" type="date" required></label>
+      <label>Hora de inicio (opcional) <input name="time" type="time"></label>
+      <label>Recinto o dirección <input name="venue" type="text" maxlength="140" required></label>
+      <label>Localidad <input name="city" type="text" maxlength="100" placeholder="Ej. Terrassa" required></label>
+      <label>Provincia <select name="province" required>
+        <option value="">Selecciona una provincia</option><option value="A Coruña">A Coruña</option><option value="Alacant/Alicante">Alacant/Alicante</option><option value="Albacete">Albacete</option><option value="Almería">Almería</option><option value="Araba/Álava">Araba/Álava</option><option value="Asturias">Asturias</option><option value="Ávila">Ávila</option><option value="Badajoz">Badajoz</option><option value="Barcelona">Barcelona</option><option value="Bizkaia">Bizkaia</option><option value="Burgos">Burgos</option><option value="Cáceres">Cáceres</option><option value="Cádiz">Cádiz</option><option value="Cantabria">Cantabria</option><option value="Castelló/Castellón">Castelló/Castellón</option><option value="Ceuta">Ceuta</option><option value="Ciudad Real">Ciudad Real</option><option value="Córdoba">Córdoba</option><option value="Cuenca">Cuenca</option><option value="Gipuzkoa">Gipuzkoa</option><option value="Girona">Girona</option><option value="Granada">Granada</option><option value="Guadalajara">Guadalajara</option><option value="Huelva">Huelva</option><option value="Huesca">Huesca</option><option value="Illes Balears">Illes Balears</option><option value="Jaén">Jaén</option><option value="La Rioja">La Rioja</option><option value="Las Palmas">Las Palmas</option><option value="León">León</option><option value="Lleida">Lleida</option><option value="Lugo">Lugo</option><option value="Madrid">Madrid</option><option value="Málaga">Málaga</option><option value="Melilla">Melilla</option><option value="Murcia">Murcia</option><option value="Navarra">Navarra</option><option value="Ourense">Ourense</option><option value="Palencia">Palencia</option><option value="Pontevedra">Pontevedra</option><option value="Salamanca">Salamanca</option><option value="Santa Cruz de Tenerife">Santa Cruz de Tenerife</option><option value="Segovia">Segovia</option><option value="Sevilla">Sevilla</option><option value="Soria">Soria</option><option value="Tarragona">Tarragona</option><option value="Teruel">Teruel</option><option value="Toledo">Toledo</option><option value="València/Valencia">València/Valencia</option><option value="Valladolid">Valladolid</option><option value="Zamora">Zamora</option><option value="Zaragoza">Zaragoza</option>
+      </select></label>
+      <label class="form-wide">Enlace público del evento <input name="url" type="url" maxlength="600" placeholder="https://…" required></label>
+      <label class="form-wide submission-check"><input name="diatonic" type="checkbox"> La actividad incluye acordeón diatónico</label>
+      <p class="form-wide submission-note" id="submission-note">Confirma el envío en GitHub con una cuenta gratuita. La propuesta será pública, así que incluye solo datos públicos del evento. Tras la revisión podrá aparecer en la agenda, el calendario y el mapa. El mapa marcará la localidad.</p>
+      <p class="form-wide submission-feedback" id="submission-feedback" role="status" hidden></p>
+      <div class="form-wide"><button type="submit">Revisar y enviar en GitHub</button></div>
+    </form>
+  </div>
+</section><style>
 /* Listado de la agenda. El calendario conserva su vista por día. */
 #agenda-table {
   width: 100%;
@@ -288,7 +340,8 @@ body {
   const title = esc(event.title);
   const marker = event.diatonic ? ' · 🪗 Diatónico' : '';
   const linkName = linkLabel === 'Enlace' ? ' aria-label="Enlace: ' + title + '"' : '';
-  return '<article><small>' + esc(event.date) + ' · ' + esc(event.city) + ' · ' + esc(event.region)
+  return '<article><small>' + esc(event.date) + (event.time ? ' · ' + esc(event.time) : '') + ' · ' + esc(event.city) + ' · ' + esc(event.region)
+    + (event.venue ? '<span class="card-venue">' + esc(event.venue) + '</span>' : '')
     + '</small><h3>' + title + '</h3>' + esc(event.type) + marker
     + '<p><a target="_blank" rel="noopener" href="' + esc(event.url) + '"' + linkName + '>'
     + linkLabel + '</a></p></article>';
@@ -361,10 +414,11 @@ function agendaRow(event) {
   const locality = esc(event.locality || 'Localidad sin confirmar');
   const province = esc(event.province || (event.country ? 'Fuera de España' : 'Provincia sin confirmar'));
   return '<tr role="row"><td role="cell"><time datetime="' + esc(event.date) + '">' + esc(event.date)
-    + '</time></td><td role="cell"><h3>' + title + '</h3>' + esc(event.type) + marker
+    + '</time>' + (event.time ? '<br>' + esc(event.time) : '') + '</td><td role="cell"><h3>' + title + '</h3>' + esc(event.type) + marker
     + '</td><td role="cell" class="agenda-location"><strong>' + locality
-    + '</strong><span class="agenda-province">' + province
-    + '</span></td><td role="cell"><a target="_blank" rel="noopener" href="' + esc(event.url)
+    + '</strong><span class="agenda-province">' + province + '</span>'
+    + (event.venue ? '<span class="agenda-venue">' + esc(event.venue) + '</span>' : '')
+    + '</td><td role="cell"><a target="_blank" rel="noopener" href="' + esc(event.url)
     + '" aria-label="Enlace: ' + title + '">Enlace</a></td></tr>';
 }
 
@@ -406,6 +460,47 @@ if ('ResizeObserver' in window) {
     if (map && !$('geo').hidden) map.invalidateSize();
   }).observe(masthead);
 }
+
+const eventForm = $('event-submission');
+const dateInput = eventForm.elements.namedItem('date');
+dateInput.min = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid' }).format(new Date());
+
+eventForm.addEventListener('submit', event => {
+  event.preventDefault();
+  const fields = new FormData(eventForm);
+  const read = name => String(fields.get(name) || '').trim();
+  const proposal = {
+    title: read('title'), type: read('type'), date: read('date'), time: read('time'),
+    venue: read('venue'), city: read('city'), province: read('province'),
+    url: read('url'), diatonic: fields.has('diatonic'),
+  };
+  const feedback = $('submission-feedback');
+  feedback.hidden = true;
+  const showError = message => { feedback.textContent = message; feedback.hidden = false; };
+  if (['title', 'venue', 'city'].some(name => !proposal[name])) {
+    showError('Escribe el nombre, el recinto y la localidad del evento.');
+    return;
+  }
+  let reference;
+  try { reference = new URL(proposal.url); } catch {
+    showError('Escribe un enlace válido a la información pública del evento.');
+    return;
+  }
+  if (reference.protocol !== 'https:' || !reference.hostname.includes('.') || reference.username || reference.password) {
+    showError('El enlace debe empezar por https:// y ser accesible al público.');
+    return;
+  }
+  const issue = new URL('https://github.com/igalvez-a11y/folk-agenda/issues/new');
+  issue.searchParams.set('title', 'Propuesta folk: ' + proposal.title);
+  const markdown = ['Ficha pública para revisión. La publicación importa los datos de este bloque.',
+    '', '<!-- folk-agenda-event:v1 -->', '```json', JSON.stringify(proposal, null, 2), '```'].join('\n');
+  issue.searchParams.set('body', markdown);
+  if (issue.href.length > 7800) {
+    showError('Acorta el nombre, la dirección o el enlace para poder enviar la propuesta.');
+    return;
+  }
+  window.location.assign(issue.href);
+});
 
 calendarMonth = monthKey(new Date());
 $('month').value = calendarMonth;
