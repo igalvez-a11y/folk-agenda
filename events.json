@@ -10,7 +10,9 @@
       "diatonic": true,
       "url": "https://www.toledo.es/agenda/korrontzi-presenta-en-toledo-su-nuevo-el-espectaculo-de-musica-y-danza-popular-vasca/",
       "lat": 39.86,
-      "lon": -4.03
+      "lon": -4.03,
+      "locality": "Toledo",
+      "province": "Toledo"
     },
     {
       "date": "2026-12-11",
@@ -21,7 +23,9 @@
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/caoc-and-mirabel-talhier-dintroduccion-a-las-dancas-occitanas-en-occitan",
       "lat": 41.39,
-      "lon": 2.17
+      "lon": 2.17,
+      "locality": "Barcelona",
+      "province": "Barcelona"
     },
     {
       "date": "2026-12-11",
@@ -31,6 +35,8 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/taller-de-dansa-catalana-11",
+      "locality": "Barcelona",
+      "province": "Barcelona",
       "lat": 41.3778285,
       "lon": 2.1432192
     },
@@ -42,6 +48,8 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/caoc-and-mirabel-talhier-dintroduccion-a-las-dancas-occitanas-en-occitan",
+      "locality": "Barcelona",
+      "province": "Barcelona",
       "lat": 41.4065013,
       "lon": 2.1568164
     },
@@ -52,7 +60,9 @@
       "region": "Cataluña",
       "type": "Baile",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/ballada-amb-la-puntual-folk-3"
+      "url": "https://calendari.femudatraca.cat/event/ballada-amb-la-puntual-folk-3",
+      "locality": "Taradell",
+      "province": "Barcelona"
     },
     {
       "date": "2026-12-11",
@@ -62,6 +72,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/divendres-a-la-placa-del-rei-hedehe",
+      "locality": "Barcelona",
+      "province": "Barcelona",
       "lat": 41.3841563,
       "lon": 2.1773945332046045
     },
@@ -73,6 +85,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/saraus-al-tallaret",
+      "locality": "Sabadell",
+      "province": "Barcelona",
       "lat": 41.5558021,
       "lon": 2.1023369
     },
@@ -85,7 +99,9 @@
       "lat": 40.66,
       "lon": -4.7,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Ávila",
+      "province": "Ávila"
     },
     {
       "date": "2026-12-11",
@@ -96,7 +112,9 @@
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-presenta-en-toledo-su-nuevo-espectaculo-de-musica-6b1384aa4c74d6cd6aa7bc4a",
       "lat": 39.866666666,
-      "lon": -4.033333333
+      "lon": -4.033333333,
+      "locality": "Toledo",
+      "province": "Toledo"
     },
     {
       "date": "2026-12-12",
@@ -106,6 +124,8 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/taller-de-danses-darreu-del-mon-a-manresa-69",
+      "locality": "Manresa",
+      "province": "Barcelona",
       "lat": 41.7269244,
       "lon": 1.8291842
     },
@@ -116,7 +136,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-2"
+      "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-2",
+      "locality": "Vic",
+      "province": "Barcelona"
     },
     {
       "date": "2026-12-12",
@@ -126,6 +148,8 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/centre-cultural-albareda-curs-balls-de-placa-folk-i-festes-darreu-4",
+      "locality": "Barcelona",
+      "province": "Barcelona",
       "lat": 41.3739938,
       "lon": 2.17325
     },
@@ -138,7 +162,9 @@
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-6ac765fa21813ce08de6d4a6",
       "lat": 43.00714,
-      "lon": -2.173115
+      "lon": -2.173115,
+      "locality": "Ataun",
+      "province": "Gipuzkoa"
     },
     {
       "date": "2026-12-13",
@@ -147,7 +173,9 @@
       "region": "Cataluña",
       "type": "Baile",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/qrambla-vermut-folk-girona-2"
+      "url": "https://calendari.femudatraca.cat/event/qrambla-vermut-folk-girona-2",
+      "locality": "Girona",
+      "province": "Girona"
     },
     {
       "date": "2026-12-13",
@@ -157,6 +185,8 @@
       "type": "Baile",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/ballada-amb-en-joan-codina-vila-al-centre-catala-de-luxemburg",
+      "locality": "Luxemburgo",
+      "country": "Luxemburgo",
       "lat": 49.6169751,
       "lon": 6.1649391
     },
@@ -167,7 +197,9 @@
       "region": "Cataluña",
       "type": "Baile",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/treureball-novembre-ball-folk-amb"
+      "url": "https://calendari.femudatraca.cat/event/treureball-novembre-ball-folk-amb",
+      "locality": "Terrassa",
+      "province": "Barcelona"
     },
     {
       "date": "2026-12-14",
@@ -177,6 +209,8 @@
       "type": "Baile",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-56",
+      "locality": "Girona",
+      "province": "Girona",
       "lat": 41.9750448,
       "lon": 2.8115403
     },
@@ -188,6 +222,8 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/ateneu-santcugatenc-taller-balls-folk-balls-de-placa-4",
+      "locality": "Sant Cugat del Vallès",
+      "province": "Barcelona",
       "lat": 41.4676998,
       "lon": 2.083941694727744
     },
@@ -199,6 +235,8 @@
       "type": "Baile",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/la-relliscada-balls-folktradi-a-reus-162",
+      "locality": "Reus",
+      "province": "Tarragona",
       "lat": 41.1610314,
       "lon": 1.1035919
     },
@@ -210,6 +248,8 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/tallers-ball-de-bot-barcelona-2026-27-ac-va-de-bot-12",
+      "locality": "Barcelona",
+      "province": "Barcelona",
       "lat": 41.386918,
       "lon": 2.1622324
     },
@@ -220,7 +260,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/taller-de-danses-darreu-del-mon-a-manresa-73"
+      "url": "https://calendari.femudatraca.cat/event/taller-de-danses-darreu-del-mon-a-manresa-73",
+      "locality": "Manresa",
+      "province": "Barcelona"
     },
     {
       "date": "2026-12-16",
@@ -229,7 +271,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-102"
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-102",
+      "locality": "Terrassa",
+      "province": "Barcelona"
     },
     {
       "date": "2026-12-16",
@@ -238,7 +282,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/curs-de-danses-del-mon-11"
+      "url": "https://calendari.femudatraca.cat/event/curs-de-danses-del-mon-11",
+      "locality": "Granollers",
+      "province": "Barcelona"
     },
     {
       "date": "2026-12-17",
@@ -247,7 +293,9 @@
       "region": "Cataluña",
       "type": "Encuentro",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/vols-venir-a-tocar-folk-4"
+      "url": "https://calendari.femudatraca.cat/event/vols-venir-a-tocar-folk-4",
+      "locality": "Girona",
+      "province": "Girona"
     },
     {
       "date": "2026-12-17",
@@ -256,7 +304,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/qrambla-dijous-taller-ballada-sarau-girona-10"
+      "url": "https://calendari.femudatraca.cat/event/qrambla-dijous-taller-ballada-sarau-girona-10",
+      "locality": "Girona",
+      "province": "Girona"
     },
     {
       "date": "2026-12-17",
@@ -265,7 +315,9 @@
       "region": "Cataluña",
       "type": "Baile",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/dijous-a-la-carta-14"
+      "url": "https://calendari.femudatraca.cat/event/dijous-a-la-carta-14",
+      "locality": "Igualada",
+      "province": "Barcelona"
     },
     {
       "date": "2026-12-17",
@@ -275,6 +327,8 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/curs-danses-del-mon-195",
+      "locality": "La Garriga",
+      "province": "Barcelona",
       "lat": 41.6844348,
       "lon": 2.2912073
     },
@@ -286,6 +340,8 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/ateneu-santcugatenc-taller-monografic-de-danses-deuskal-herria",
+      "locality": "Sant Cugat del Vallès",
+      "province": "Barcelona",
       "lat": 41.4676998,
       "lon": 2.083941694727744
     },
@@ -297,6 +353,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/sarauet-folk-cerdanya-35",
+      "locality": "Prats i Sansor",
+      "province": "Lleida",
       "lat": 42.3650331,
       "lon": 1.8367303
     },
@@ -307,7 +365,9 @@
       "region": "Cataluña",
       "type": "Encuentro",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/la-sonsoni"
+      "url": "https://calendari.femudatraca.cat/event/la-sonsoni",
+      "locality": "Lleida",
+      "province": "Lleida"
     },
     {
       "date": "2026-12-19",
@@ -316,7 +376,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/taller-danses-darreu-del-mon-a-castellgali"
+      "url": "https://calendari.femudatraca.cat/event/taller-danses-darreu-del-mon-a-castellgali",
+      "locality": "Castellgalí",
+      "province": "Barcelona"
     },
     {
       "date": "2026-12-20",
@@ -327,7 +389,9 @@
       "diatonic": false,
       "url": "https://salavillanos.es/evento/folque-y-dos/",
       "lat": 40.42,
-      "lon": -3.7
+      "lon": -3.7,
+      "locality": "Madrid",
+      "province": "Madrid"
     },
     {
       "date": "2026-12-20",
@@ -336,7 +400,9 @@
       "region": "Cataluña",
       "type": "Encuentro",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/vilafolk-16"
+      "url": "https://calendari.femudatraca.cat/event/vilafolk-16",
+      "locality": "Vilanova i la Geltrú",
+      "province": "Barcelona"
     },
     {
       "date": "2026-12-20",
@@ -345,7 +411,9 @@
       "region": "Cataluña",
       "type": "Baile",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/ball-amb-bauma"
+      "url": "https://calendari.femudatraca.cat/event/ball-amb-bauma",
+      "locality": "Santa Coloma de Gramenet",
+      "province": "Barcelona"
     },
     {
       "date": "2026-12-20",
@@ -356,7 +424,9 @@
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-6ac7661721813ce08de6d4be",
       "lat": 43.179989,
-      "lon": -2.902508
+      "lon": -2.902508,
+      "locality": "Ugao-Miraballes",
+      "province": "Bizkaia"
     },
     {
       "date": "2026-12-23",
@@ -365,7 +435,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-103"
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-103",
+      "locality": "Terrassa",
+      "province": "Barcelona"
     },
     {
       "date": "2026-12-27",
@@ -374,7 +446,9 @@
       "region": "Cataluña",
       "type": "Baile",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-1"
+      "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-1",
+      "locality": "Vic",
+      "province": "Barcelona"
     },
     {
       "date": "2026-12-28",
@@ -383,7 +457,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": true,
-      "url": "https://calendari.femudatraca.cat/event/ball-dels-innocents-qrambla-hartwin-dhoore-taller-i-concert-girona"
+      "url": "https://calendari.femudatraca.cat/event/ball-dels-innocents-qrambla-hartwin-dhoore-taller-i-concert-girona",
+      "locality": "Girona",
+      "province": "Girona"
     },
     {
       "date": "2026-12-28",
@@ -392,7 +468,9 @@
       "region": "Cataluña",
       "type": "Baile",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/sarau-folk-de-muntanya-4"
+      "url": "https://calendari.femudatraca.cat/event/sarau-folk-de-muntanya-4",
+      "locality": "Barcelona",
+      "province": "Barcelona"
     },
     {
       "date": "2026-12-28",
@@ -403,7 +481,9 @@
       "lat": 42.24,
       "lon": -8.72,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Vigo",
+      "province": "Pontevedra"
     },
     {
       "date": "2026-12-30",
@@ -412,7 +492,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-104"
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-104",
+      "locality": "Terrassa",
+      "province": "Barcelona"
     },
     {
       "date": "2027-01-02",
@@ -423,7 +505,9 @@
       "lat": 43.53,
       "lon": -5.66,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Gijón",
+      "province": "Asturias"
     },
     {
       "date": "2027-01-07",
@@ -434,7 +518,9 @@
       "lat": 40.42,
       "lon": -3.7,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Madrid",
+      "province": "Madrid"
     },
     {
       "date": "2027-01-08",
@@ -445,7 +531,9 @@
       "lat": 42.8,
       "lon": -1.69,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Barañáin",
+      "province": "Navarra"
     },
     {
       "date": "2027-01-08",
@@ -456,7 +544,9 @@
       "lat": 38.35,
       "lon": -0.48,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Alicante",
+      "province": "Alacant/Alicante"
     },
     {
       "date": "2027-01-08",
@@ -467,7 +557,9 @@
       "lat": 43.46,
       "lon": -3.81,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Santander",
+      "province": "Cantabria"
     },
     {
       "date": "2027-01-09",
@@ -476,7 +568,9 @@
       "region": "Cataluña",
       "type": "Baile",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/gasta-soles-terrassa-ball-folk-dhivern-2"
+      "url": "https://calendari.femudatraca.cat/event/gasta-soles-terrassa-ball-folk-dhivern-2",
+      "locality": "Terrassa",
+      "province": "Barcelona"
     },
     {
       "date": "2027-01-09",
@@ -487,7 +581,9 @@
       "lat": 41.39,
       "lon": 2.17,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Barcelona",
+      "province": "Barcelona"
     },
     {
       "date": "2027-01-09",
@@ -498,7 +594,9 @@
       "lat": 40.42,
       "lon": -3.7,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Madrid",
+      "province": "Madrid"
     },
     {
       "date": "2027-01-09",
@@ -509,7 +607,9 @@
       "lat": 43.46,
       "lon": -3.81,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Santander",
+      "province": "Cantabria"
     },
     {
       "date": "2027-01-11",
@@ -519,6 +619,8 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/dansetes-curs-de-danses-tradicionals-i-de-ball-de-placa-a-el-tallaret-curs-20262027-2n-trimestre",
+      "locality": "Sabadell",
+      "province": "Barcelona",
       "lat": 41.5558021,
       "lon": 2.1023369
     },
@@ -529,7 +631,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-105"
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-105",
+      "locality": "Terrassa",
+      "province": "Barcelona"
     },
     {
       "date": "2027-01-15",
@@ -540,7 +644,9 @@
       "lat": 43.35,
       "lon": -2.85,
       "diatonic": true,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Mungia",
+      "province": "Bizkaia"
     },
     {
       "date": "2027-01-15",
@@ -551,7 +657,9 @@
       "lat": 37.99,
       "lon": -1.13,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Murcia",
+      "province": "Murcia"
     },
     {
       "date": "2027-01-15",
@@ -562,7 +670,9 @@
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b1137774c74d6cd6aa7972c",
       "lat": 43.35713990000001,
-      "lon": -2.8494763
+      "lon": -2.8494763,
+      "locality": "Mungia",
+      "province": "Bizkaia"
     },
     {
       "date": "2027-01-16",
@@ -571,7 +681,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/taller-danses-darreu-del-mon-amb-el-grup-aixopluc"
+      "url": "https://calendari.femudatraca.cat/event/taller-danses-darreu-del-mon-amb-el-grup-aixopluc",
+      "locality": "Castellgalí",
+      "province": "Barcelona"
     },
     {
       "date": "2027-01-16",
@@ -582,7 +694,9 @@
       "lat": 39.47,
       "lon": -0.38,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "València",
+      "province": "València/Valencia"
     },
     {
       "date": "2027-01-16",
@@ -593,7 +707,9 @@
       "lat": 39.47,
       "lon": -0.38,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "València",
+      "province": "València/Valencia"
     },
     {
       "date": "2027-01-16",
@@ -604,7 +720,9 @@
       "lat": 37.99,
       "lon": -1.13,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Murcia",
+      "province": "Murcia"
     },
     {
       "date": "2027-01-20",
@@ -613,7 +731,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-106"
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-106",
+      "locality": "Terrassa",
+      "province": "Barcelona"
     },
     {
       "date": "2027-01-23",
@@ -622,7 +742,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-3"
+      "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-3",
+      "locality": "Vic",
+      "province": "Barcelona"
     },
     {
       "date": "2027-01-23",
@@ -633,7 +755,9 @@
       "lat": 37.85,
       "lon": -1.42,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Alhama de Murcia",
+      "province": "Murcia"
     },
     {
       "date": "2027-01-23",
@@ -644,7 +768,9 @@
       "lat": 40.42,
       "lon": -3.7,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Madrid",
+      "province": "Madrid"
     },
     {
       "date": "2027-01-24",
@@ -655,7 +781,9 @@
       "lat": 38.24,
       "lon": -1.42,
       "diatonic": true,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Cieza",
+      "province": "Murcia"
     },
     {
       "date": "2027-01-25",
@@ -665,6 +793,8 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/dansetes-curs-de-danses-tradicionals-i-de-ball-de-placa-a-el-tallaret-curs-20262027-2n-trimestre-1",
+      "locality": "Sabadell",
+      "province": "Barcelona",
       "lat": 41.5558021,
       "lon": 2.1023369
     },
@@ -677,7 +807,9 @@
       "lat": 43.36,
       "lon": -8.41,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "A Coruña",
+      "province": "A Coruña"
     },
     {
       "date": "2027-01-31",
@@ -686,7 +818,9 @@
       "region": "Cataluña",
       "type": "Baile",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-2"
+      "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-2",
+      "locality": "Vic",
+      "province": "Barcelona"
     },
     {
       "date": "2027-02-04",
@@ -697,7 +831,9 @@
       "lat": 41.65,
       "lon": -4.72,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Valladolid",
+      "province": "Valladolid"
     },
     {
       "date": "2027-02-05",
@@ -708,7 +844,9 @@
       "diatonic": false,
       "url": "https://folquemadrid.es/festivales-bailando-entre-montanas/",
       "lat": 40.74,
-      "lon": -4.06
+      "lon": -4.06,
+      "locality": "Cercedilla",
+      "province": "Madrid"
     },
     {
       "date": "2027-02-05",
@@ -719,7 +857,9 @@
       "lat": 41.65,
       "lon": -0.88,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Zaragoza",
+      "province": "Zaragoza"
     },
     {
       "date": "2027-02-05",
@@ -730,7 +870,9 @@
       "lat": 42.34,
       "lon": -3.7,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Burgos",
+      "province": "Burgos"
     },
     {
       "date": "2027-02-06",
@@ -741,7 +883,9 @@
       "lat": 42.34,
       "lon": -3.7,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Burgos",
+      "province": "Burgos"
     },
     {
       "date": "2027-02-06",
@@ -752,7 +896,9 @@
       "lat": 42.85,
       "lon": -2.67,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Vitoria-Gasteiz",
+      "province": "Araba/Álava"
     },
     {
       "date": "2027-02-08",
@@ -762,6 +908,8 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/dansetes-curs-de-danses-tradicionals-i-de-ball-de-placa-a-el-tallaret-curs-20262027-2n-trimestre-2",
+      "locality": "Sabadell",
+      "province": "Barcelona",
       "lat": 41.5558021,
       "lon": 2.1023369
     },
@@ -774,7 +922,9 @@
       "lat": 43.29,
       "lon": -2.99,
       "diatonic": true,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Barakaldo",
+      "province": "Bizkaia"
     },
     {
       "date": "2027-02-13",
@@ -785,7 +935,9 @@
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-13-de-febrero-2027-bec-6a460ce3511090d08ca79501",
       "lat": 43.287902,
-      "lon": -2.989424
+      "lon": -2.989424,
+      "locality": "Barakaldo",
+      "province": "Bizkaia"
     },
     {
       "date": "2027-02-20",
@@ -794,7 +946,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-4"
+      "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-4",
+      "locality": "Vic",
+      "province": "Barcelona"
     },
     {
       "date": "2027-02-22",
@@ -804,6 +958,8 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/dansetes-curs-de-danses-tradicionals-i-de-ball-de-placa-a-el-tallaret-curs-20262027-2n-trimestre-3",
+      "locality": "Sabadell",
+      "province": "Barcelona",
       "lat": 41.5558021,
       "lon": 2.1023369
     },
@@ -816,7 +972,9 @@
       "lat": 40.42,
       "lon": -3.7,
       "diatonic": false,
-      "type": "Concierto"
+      "type": "Concierto",
+      "locality": "Madrid",
+      "province": "Madrid"
     },
     {
       "date": "2027-02-28",
@@ -825,7 +983,9 @@
       "region": "Cataluña",
       "type": "Baile",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-3"
+      "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-3",
+      "locality": "Vic",
+      "province": "Barcelona"
     },
     {
       "date": "2027-03-05",
@@ -834,7 +994,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/folkestoltes-2027-qrambla-girona"
+      "url": "https://calendari.femudatraca.cat/event/folkestoltes-2027-qrambla-girona",
+      "locality": "Salt",
+      "province": "Girona"
     },
     {
       "date": "2027-03-05",
@@ -843,7 +1005,9 @@
       "region": "Cataluña",
       "type": "Festival",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/tens-un-grup-de-musica-folk-ballable-mostra-robert-pellicer"
+      "url": "https://calendari.femudatraca.cat/event/tens-un-grup-de-musica-folk-ballable-mostra-robert-pellicer",
+      "locality": "Salt",
+      "province": "Girona"
     },
     {
       "date": "2027-03-06",
@@ -852,7 +1016,9 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-5"
+      "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-5",
+      "locality": "Vic",
+      "province": "Barcelona"
     },
     {
       "date": "2027-03-08",
@@ -862,6 +1028,8 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/dansetes-curs-de-danses-tradicionals-i-de-ball-de-placa-a-el-tallaret-curs-20262027-2n-trimestre-4",
+      "locality": "Sabadell",
+      "province": "Barcelona",
       "lat": 41.5558021,
       "lon": 2.1023369
     },
@@ -872,7 +1040,9 @@
       "region": "Cataluña",
       "type": "Baile",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-4"
+      "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-4",
+      "locality": "Vic",
+      "province": "Barcelona"
     },
     {
       "date": "2027-05-07",
@@ -882,6 +1052,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/iv-tartareu-a-sau",
+      "locality": "Vilanova de Sau",
+      "province": "Barcelona",
       "lat": 41.94843,
       "lon": 2.38804
     },
@@ -892,7 +1064,9 @@
       "region": "Cataluña",
       "type": "Festival",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/undarius-2027-festival-de-cultura-popular-i-tradicional-de-girona"
+      "url": "https://calendari.femudatraca.cat/event/undarius-2027-festival-de-cultura-popular-i-tradicional-de-girona",
+      "locality": "Girona",
+      "province": "Girona"
     },
     {
       "date": "2027-07-07",
@@ -903,7 +1077,9 @@
       "diatonic": false,
       "url": "https://festivaldeortigueira.com/2026/10/09/o-festival-internacional-do-mundo-celta-de-ortigueira-celebrara-a-sua-edicion-de-2027-do-7-ao-11-de-xullo/",
       "lat": 43.68,
-      "lon": -7.85
+      "lon": -7.85,
+      "locality": "Ortigueira",
+      "province": "A Coruña"
     },
     {
       "date": "2027-10-16",
@@ -912,7 +1088,9 @@
       "region": "Cataluña",
       "type": "Baile",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/el-ball-del-llemena-2027"
+      "url": "https://calendari.femudatraca.cat/event/el-ball-del-llemena-2027",
+      "locality": "Cartellà",
+      "province": "Girona"
     }
   ]
 }
