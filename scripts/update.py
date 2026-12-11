@@ -1,13 +1,15 @@
 import json, re, datetime, urllib.request, html
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from locations import event_location, key
+from public_feeds import collect as collect_public_feeds, merge_events
 p=Path("events.json")
 data=json.loads(p.read_text())
 sources=[("https://calendari.femudatraca.cat/","Cataluña"),("https://folquemadrid.es/","Madrid"),("https://trikitixa.eus/","País Vasco")]
 sources += [["https://www.diariofolk.com/festival/","España"],["https://21boutons.wordpress.com/agenda/","Cataluña"],["https://baladans.com/","Cantabria"],["https://folkirrika.eus/index.php/es/","País Vasco"],["https://bufanuvols.net/agenda","Cataluña"],["https://getxo-kultura.eus/","País Vasco"]]
 sources += [["https://conciertos.club/conciertos/estilos/folk","España"],["https://luarnalubre.com/es/","España"],["https://kehay.es/artista/korrontzi","País Vasco"],["https://www.fetenfeten.net/eventos/categor%C3%ADa/proximos-conciertos-de-feten-feten/lista/","España"],["https://stagefans.es/estilos/folk/","España"],["https://agendaconcerts.cat/style/33/folk","España"]]
 today=datetime.date.today().isoformat()
-upcoming = [event for event in data["events"] if event["date"] >= today]
+upcoming = [event for event in data["events"] if (event.get("end_date") or event["date"]) >= today]
 approved = [event for event in upcoming if "submission" in event]
 events = {(e["date"], e["title"].casefold()): e for e in upcoming if "submission" not in e}
 def walk(x):
@@ -17,6 +19,8 @@ def walk(x):
         if any(str(t).endswith("Event") for t in ([x.get("@type")] if isinstance(x.get("@type"),str) else x.get("@type",[]))): yield x
         for y in x.values():
             if isinstance(y,(dict,list)): yield from walk(y)
+feed_pool = ThreadPoolExecutor(max_workers=1)
+feed_task = feed_pool.submit(collect_public_feeds)
 success=0
 for url,region in sources:
     try:
@@ -70,7 +74,9 @@ try:
     print("Gancio entries:",len(rows))
 except Exception as exc: print("Gancio API",exc)
 
-if not success: raise SystemExit("No se pudo consultar ninguna fuente")
+public_batches = feed_task.result()
+feed_pool.shutdown()
+if not success and not public_batches: raise SystemExit("No se pudo consultar ninguna fuente")
 for event in events.values():
     event.update(event_location(event))
 def event_key(event):
@@ -78,4 +84,6 @@ def event_key(event):
 
 approved_keys = {event_key(event) for event in approved}
 combined = approved + [event for event in events.values() if event_key(event) not in approved_keys]
+combined, new_by_feed = merge_events(combined, public_batches)
+print("Nuevas citas por fuente:", json.dumps(new_by_feed, ensure_ascii=False))
 p.write_text(json.dumps({"updated": today, "events": sorted(combined, key=lambda e: (e["date"], e.get("time", "")))}, ensure_ascii=False, indent=2) + "\n")

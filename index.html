@@ -383,11 +383,22 @@ body {
   </div>
   <div id="calendar"></div>
   <div id="day"></div>
-</section><section id="geo" hidden><div id="map"></div><p>Los marcadores pueden representar el municipio, no el recinto.</p></section><script>let events=[],map,layer;const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function filtered(){return events.filter(e=>(!$('region').value||e.region===$('region').value)&&(!$('type').value||e.type===$('type').value)&&(!$('dia').checked||e.diatonic)&&JSON.stringify(e).toLowerCase().includes($('q').value.toLowerCase()))}function card(event, linkLabel = 'Página de referencia') {
+</section><section id="geo" hidden><div id="map"></div><p>Los marcadores pueden representar el municipio, no el recinto.</p></section><script>let events=[],map,layer;const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function filtered(){return events.filter(e=>(!$('region').value||e.region===$('region').value)&&(!$('type').value||e.type===$('type').value)&&(!$('dia').checked||e.diatonic)&&JSON.stringify(e).toLowerCase().includes($('q').value.toLowerCase()))}function eventIncludesDate(event, date) {
+  return event.date <= date && date <= (event.end_date || event.date);
+}
+
+function eventDateMarkup(event) {
+  const start = '<time datetime="' + esc(event.date) + '">' + esc(event.date) + '</time>';
+  if (!event.end_date || event.end_date === event.date) return start;
+  return start + '<br><span class="agenda-date-end">hasta <time datetime="' + esc(event.end_date)
+    + '">' + esc(event.end_date) + '</time></span>';
+}
+
+function card(event, linkLabel = 'Página de referencia') {
   const title = esc(event.title);
   const marker = event.diatonic ? ' · 🪗 Diatónico' : '';
   const linkName = linkLabel === 'Enlace' ? ' aria-label="Enlace: ' + title + '"' : '';
-  return '<article><small>' + esc(event.date) + (event.time ? ' · ' + esc(event.time) : '') + ' · ' + esc(event.city) + ' · ' + esc(event.region)
+  return '<article><small>' + eventDateMarkup(event) + (event.time ? ' · ' + esc(event.time) : '') + ' · ' + esc(event.city) + ' · ' + esc(event.region)
     + (event.venue ? '<span class="card-venue">' + esc(event.venue) + '</span>' : '')
     + '</small><h3>' + title + '</h3>' + esc(event.type) + marker
     + '<p><a target="_blank" rel="noopener" href="' + esc(event.url) + '"' + linkName + '>'
@@ -430,7 +441,7 @@ function renderCalendar(visibleEvents) {
 
   for (let day = 1; day <= lastDay.getDate(); day++) {
     const date = calendarMonth + '-' + String(day).padStart(2, '0');
-    const dayEvents = visibleEvents.filter(event => event.date === date);
+    const dayEvents = visibleEvents.filter(event => eventIncludesDate(event, date));
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = day + (dayEvents.length ? ' · ' + dayEvents.length : '');
@@ -451,7 +462,7 @@ function renderCalendar(visibleEvents) {
 
 function renderSelectedDay(visibleEvents) {
   $('day').innerHTML = selectedCalendarDate
-    ? visibleEvents.filter(event => event.date === selectedCalendarDate).map(event => card(event)).join('') || 'Sin eventos'
+    ? visibleEvents.filter(event => eventIncludesDate(event, selectedCalendarDate)).map(event => card(event)).join('') || 'Sin eventos'
     : '';
 }
 
@@ -460,8 +471,8 @@ function agendaRow(event) {
   const marker = event.diatonic ? ' · 🪗 Diatónico' : '';
   const locality = esc(event.locality || 'Localidad sin confirmar');
   const province = esc(event.province || (event.country ? 'Fuera de España' : 'Provincia sin confirmar'));
-  return '<tr role="row"><td role="cell"><time datetime="' + esc(event.date) + '">' + esc(event.date)
-    + '</time>' + (event.time ? '<br>' + esc(event.time) : '') + '</td><td role="cell"><h3>' + title + '</h3>' + esc(event.type) + marker
+  return '<tr role="row"><td role="cell">' + eventDateMarkup(event)
+    + (event.time ? '<br>' + esc(event.time) : '') + '</td><td role="cell"><h3>' + title + '</h3>' + esc(event.type) + marker
     + '</td><td role="cell" class="agenda-location"><strong>' + locality
     + '</strong><span class="agenda-province">' + province + '</span>'
     + (event.venue ? '<span class="agenda-venue">' + esc(event.venue) + '</span>' : '')

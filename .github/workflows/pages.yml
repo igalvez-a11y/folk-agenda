@@ -37,6 +37,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Instalar lectores de agendas públicas
+        if: github.event_name != 'issues'
+        run: python3 -m pip install -r scripts/public_feeds/requirements.txt
       - name: Actualizar desde las fuentes
         if: github.event_name != 'issues'
         run: python3 scripts/update.py
