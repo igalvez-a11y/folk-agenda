@@ -5130,6 +5130,22 @@
     },
     {
       "date": "2027-07-16",
+      "title": "Festival Internacional de Folclore Villa de Ingenio \"Muestra Solidaria de los Pueblos\"",
+      "city": "Ingenio",
+      "locality": "Ingenio",
+      "province": "Las Palmas",
+      "region": "Canarias",
+      "lat": 27.9196,
+      "lon": -15.4436,
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.es/cioff-espana-eventos.html",
+      "feed": "cioff",
+      "source": "CIOFF España",
+      "end_date": "2027-07-27"
+    },
+    {
+      "date": "2027-07-16",
       "title": "FMM Sines – Festival Músicas do Mundo 2027",
       "city": "Sines",
       "locality": "Sines",
@@ -5144,22 +5160,6 @@
       "source": "FMM Sines",
       "country": "Portugal",
       "end_date": "2027-07-24"
-    },
-    {
-      "date": "2027-07-16",
-      "title": "Festival Internacional de Folclore Villa de Ingenio \"Muestra Solidaria de los Pueblos\"",
-      "city": "Ingenio",
-      "locality": "Ingenio",
-      "province": "Las Palmas",
-      "region": "Canarias",
-      "lat": 27.9196,
-      "lon": -15.4436,
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://www.cioff.es/cioff-espana-eventos.html",
-      "feed": "cioff",
-      "source": "CIOFF España",
-      "end_date": "2027-07-27"
     },
     {
       "date": "2027-07-19",
