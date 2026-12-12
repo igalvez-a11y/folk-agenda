@@ -57,6 +57,7 @@ jobs:
           cp index.html events.json public/
           install -D assets/portada.webp public/assets/portada.webp
           install -D assets/fondo-fiesta-folk.webp public/assets/fondo-fiesta-folk.webp
+          install -D assets/baile-folk-contacto.webp public/assets/baile-folk-contacto.webp
       - uses: actions/upload-pages-artifact@v3
         with:
           name: github-pages-${{ github.run_attempt }}

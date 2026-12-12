@@ -188,7 +188,29 @@ body {
 .participation-label-short { display: none; }
 .participation { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); align-items: stretch; gap: 16px; }
 .participation .social-sources, .form-panel { margin: 0; border: 1px solid #c9d4c9; border-radius: 12px; padding: 16px 18px; background: #fff; }
-#contacto { max-width: 680px; }
+.contact-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.contact-photo {
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 12px;
+}
+.contact-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 54%;
+}
+@media (max-width: 780px) {
+  .contact-layout { grid-template-columns: 1fr; gap: 10px; }
+  .contact-photo { aspect-ratio: 3 / 2; }
+}
 .form-panel h2 { margin: 0 0 8px; color: #285640; font: 700 22px/1.2 Georgia, serif; }
 .form-panel > p { margin: 0 0 12px; color: #485e51; }
 .agenda-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
@@ -286,20 +308,25 @@ body {
     </form>
   </div>
 </section>
-<section id="contacto" class="form-panel" aria-labelledby="contact-title" hidden>
-  <h2 id="contact-title">Contacto</h2>
-  <form id="contact-form" class="agenda-form" method="post" action="https://api.web3forms.com/submit" aria-labelledby="contact-title">
-    <label>Nombre <input name="Nombre" type="text" maxlength="100" autocomplete="name" required></label>
-    <label>Correo electrónico <input name="email" type="email" maxlength="254" autocomplete="email" required></label>
-    <label class="form-wide">Asunto <input name="Asunto" type="text" maxlength="140" required></label>
-    <label class="form-wide">Mensaje <textarea name="Mensaje" rows="6" maxlength="3000" required></textarea></label>
-    <input type="hidden" name="access_key" value="835770d1-4ce0-4275-ade3-0aed4188e93b">
-    <input type="hidden" name="subject" value="Agenda Folk · Mensaje de contacto">
-    <input type="hidden" name="from_name" value="Agenda Folk">
-    <div hidden><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>
-    <p class="form-wide submission-feedback" id="contact-feedback" role="status" hidden></p>
-    <div class="form-wide"><button type="submit">Enviar mensaje</button></div>
-  </form>
+<section id="contacto" class="contact-layout" aria-labelledby="contact-title" hidden>
+  <div class="form-panel">
+    <h2 id="contact-title">Contacto</h2>
+    <form id="contact-form" class="agenda-form" method="post" action="https://api.web3forms.com/submit" aria-labelledby="contact-title">
+      <label>Nombre <input name="Nombre" type="text" maxlength="100" autocomplete="name" required></label>
+      <label>Correo electrónico <input name="email" type="email" maxlength="254" autocomplete="email" required></label>
+      <label class="form-wide">Asunto <input name="Asunto" type="text" maxlength="140" required></label>
+      <label class="form-wide">Mensaje <textarea name="Mensaje" rows="6" maxlength="3000" required></textarea></label>
+      <input type="hidden" name="access_key" value="835770d1-4ce0-4275-ade3-0aed4188e93b">
+      <input type="hidden" name="subject" value="Agenda Folk · Mensaje de contacto">
+      <input type="hidden" name="from_name" value="Agenda Folk">
+      <div hidden><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>
+      <p class="form-wide submission-feedback" id="contact-feedback" role="status" hidden></p>
+      <div class="form-wide"><button type="submit">Enviar mensaje</button></div>
+    </form>
+  </div>
+  <div class="contact-photo">
+    <img src="assets/baile-folk-contacto.webp" alt="Baile folk en una plaza de piedra al anochecer" width="1320" height="880" loading="lazy" decoding="async">
+  </div>
 </section><style>
 /* Listado de la agenda. El calendario conserva su vista por día. */
 #agenda-table {
