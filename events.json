@@ -151,23 +151,6 @@
     },
     {
       "date": "2026-12-12",
-      "title": "Concert de Noël des Pastourelles de Campan",
-      "city": "Beaudéan",
-      "locality": "Beaudéan",
-      "province": "Hautes-Pyrénées",
-      "region": "Occitanie",
-      "lat": 42.996,
-      "lon": 0.1366,
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://agendatrad.org/e_2026-12/concert-noel-pastourelles-campan.j5c6vqkr",
-      "feed": "fr-pyr",
-      "source": "AgendaTrad · Pirineos franceses",
-      "country": "Francia",
-      "time": "18:00"
-    },
-    {
-      "date": "2026-12-12",
       "title": "Fest Noz à Nantes",
       "city": "Nantes",
       "locality": "Nantes",
@@ -450,19 +433,6 @@
     },
     {
       "date": "2026-12-13",
-      "title": "Xabier Díaz & Adufeiras de Salitre · Xira Nadal",
-      "city": "Vigo",
-      "region": "Galicia",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.afundacion.org/es/prensa/noticias/xabier-diaz-adufeiras-de-salitre-arrancan-su-nueva-gira-en-el-teatro-afundacion-el-13-de-diciembre/",
-      "locality": "Vigo",
-      "province": "Pontevedra",
-      "venue": "Teatro Afundación",
-      "time": "19:30"
-    },
-    {
-      "date": "2026-12-13",
       "title": "TradSessions · Jam de música tradicional irlandesa",
       "city": "Manlleu",
       "region": "Cataluña",
@@ -475,6 +445,19 @@
       "time": "18:00",
       "lat": 42.00036,
       "lon": 2.28316
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Xabier Díaz & Adufeiras de Salitre · Xira Nadal",
+      "city": "Vigo",
+      "region": "Galicia",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.afundacion.org/es/prensa/noticias/xabier-diaz-adufeiras-de-salitre-arrancan-su-nueva-gira-en-el-teatro-afundacion-el-13-de-diciembre/",
+      "locality": "Vigo",
+      "province": "Pontevedra",
+      "venue": "Teatro Afundación",
+      "time": "19:30"
     },
     {
       "date": "2026-12-14",
@@ -2545,6 +2528,22 @@
     },
     {
       "date": "2027-01-23",
+      "title": "VII FolkFest Región de Murcia",
+      "city": "Murcia",
+      "region": "Murcia",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://ica.carm.es/noticias/la-septima-edicion-del-folkfest-amplia-sus-sedes-y-tendra-conciertos-en-alhama-de-murcia-caravaca-de-la-cruz-cieza-y-murcia-42171",
+      "end_date": "2027-02-07",
+      "locality": "Murcia",
+      "province": "Murcia",
+      "venue": "Varias sedes en Murcia, Alhama de Murcia, Cieza y Barranda",
+      "lat": 37.98351,
+      "lon": -1.11359,
+      "social_url": "https://www.instagram.com/p/Dgz3QdLABMh/"
+    },
+    {
+      "date": "2027-01-23",
       "title": "Hevia · Basado en hechos reales",
       "city": "A Coruña",
       "venue": "Teatro Colón",
@@ -2589,22 +2588,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "21:00"
-    },
-    {
-      "date": "2027-01-23",
-      "title": "VII FolkFest Región de Murcia",
-      "city": "Murcia",
-      "region": "Murcia",
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://ica.carm.es/noticias/la-septima-edicion-del-folkfest-amplia-sus-sedes-y-tendra-conciertos-en-alhama-de-murcia-caravaca-de-la-cruz-cieza-y-murcia-42171",
-      "end_date": "2027-02-07",
-      "locality": "Murcia",
-      "province": "Murcia",
-      "venue": "Varias sedes en Murcia, Alhama de Murcia, Cieza y Barranda",
-      "lat": 37.98351,
-      "lon": -1.11359,
-      "social_url": "https://www.instagram.com/p/Dgz3QdLABMh/"
     },
     {
       "date": "2027-01-24",
