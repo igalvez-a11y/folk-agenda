@@ -462,6 +462,21 @@
       "time": "19:30"
     },
     {
+      "date": "2026-12-13",
+      "title": "TradSessions · Jam de música tradicional irlandesa",
+      "city": "Manlleu",
+      "region": "Cataluña",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.instagram.com/p/Dgk1H7ZqnoA/",
+      "locality": "Manlleu",
+      "province": "Barcelona",
+      "venue": "Casal Popular Boira Baixa",
+      "time": "18:00",
+      "lat": 42.00036,
+      "lon": 2.28316
+    },
+    {
       "date": "2026-12-14",
       "title": "ATENEU SANTCUGATENC: Taller \"Balls folk - Balls de plaça\"",
       "city": "Ateneu Santcugatenc",
@@ -2574,6 +2589,22 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "21:00"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "VII FolkFest Región de Murcia",
+      "city": "Murcia",
+      "region": "Murcia",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://ica.carm.es/noticias/la-septima-edicion-del-folkfest-amplia-sus-sedes-y-tendra-conciertos-en-alhama-de-murcia-caravaca-de-la-cruz-cieza-y-murcia-42171",
+      "end_date": "2027-02-07",
+      "locality": "Murcia",
+      "province": "Murcia",
+      "venue": "Varias sedes en Murcia, Alhama de Murcia, Cieza y Barranda",
+      "lat": 37.98351,
+      "lon": -1.11359,
+      "social_url": "https://www.instagram.com/p/Dgz3QdLABMh/"
     },
     {
       "date": "2027-01-24",
