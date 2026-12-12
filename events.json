@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "events": [
     {
       "date": "2026-12-11",
@@ -634,6 +634,19 @@
       "time": "17:00"
     },
     {
+      "date": "2026-12-13",
+      "title": "Xabier Díaz & Adufeiras de Salitre · Xira Nadal",
+      "city": "Vigo",
+      "region": "Galicia",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.afundacion.org/es/prensa/noticias/xabier-diaz-adufeiras-de-salitre-arrancan-su-nueva-gira-en-el-teatro-afundacion-el-13-de-diciembre/",
+      "locality": "Vigo",
+      "province": "Pontevedra",
+      "venue": "Teatro Afundación",
+      "time": "19:30"
+    },
+    {
       "date": "2026-12-14",
       "title": "ATENEU SANTCUGATENC: Taller \"Balls folk - Balls de plaça\"",
       "city": "Ateneu Santcugatenc",
@@ -787,6 +800,19 @@
       "time": "19:00"
     },
     {
+      "date": "2026-12-16",
+      "title": "La Taverna de Nadal",
+      "city": "Barcelona",
+      "region": "Cataluña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://quedeque.barcelona/agenda/la-taverna-de-nadal-la-taverna-del-cat-33a-edicio-trad-tardor26",
+      "locality": "Barcelona",
+      "province": "Barcelona",
+      "venue": "Centre Artesà Tradicionàrius",
+      "time": "21:00"
+    },
+    {
       "date": "2026-12-17",
       "title": "CURS DANSES DEL MÓN",
       "city": "ESCOLA PUIGGRACIOS",
@@ -894,6 +920,18 @@
       "province": "Barcelona",
       "lat": 41.3778285,
       "lon": 2.1432192
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Ailá · Presentación de ELOS (Rabuña!)",
+      "city": "A Coruña",
+      "region": "Galicia",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.coruna.gal/cultura/es/agenda/historico/detalle-asset/concierto-de-aila-presentacion-del-disco-elos/suceso/1453936671888",
+      "locality": "A Coruña",
+      "province": "A Coruña",
+      "venue": "Fórum Metropolitano"
     },
     {
       "date": "2026-12-18",
@@ -1093,6 +1131,18 @@
       "feed": "fr-tk",
       "source": "Tamm-Kreiz",
       "country": "Francia"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Brassica Rapa · Ducia e Pico",
+      "city": "Melide",
+      "region": "Galicia",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.cultura.gal/gl/nova/129240",
+      "locality": "Melide",
+      "province": "A Coruña",
+      "venue": "Pub Gatos"
     },
     {
       "date": "2026-12-19",
@@ -1555,6 +1605,19 @@
       "region": "Galicia",
       "lat": 42.2359,
       "lon": -8.7268
+    },
+    {
+      "date": "2026-12-23",
+      "title": "L’arannà",
+      "city": "Madrid",
+      "region": "Madrid",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://cafelapalma.com/programacion/laranna/",
+      "locality": "Madrid",
+      "province": "Madrid",
+      "venue": "Café La Palma",
+      "time": "21:00"
     },
     {
       "date": "2026-12-26",
@@ -2288,6 +2351,19 @@
       "time": "12:30"
     },
     {
+      "date": "2027-01-14",
+      "title": "L’arannà",
+      "city": "Bilbao",
+      "region": "País Vasco",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026120411391137/es_def/index.shtml",
+      "locality": "Bilbao",
+      "province": "Bizkaia",
+      "venue": "Cotton Club",
+      "time": "20:00"
+    },
+    {
       "date": "2027-01-15",
       "title": "Korrontzi",
       "city": "Mungia",
@@ -2325,6 +2401,18 @@
       "type": "Concierto",
       "locality": "Murcia",
       "province": "Murcia"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "Cantometrics · Rabuña!",
+      "city": "A Coruña",
+      "region": "Galicia",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.luneda.gal/axenda/",
+      "locality": "A Coruña",
+      "province": "A Coruña",
+      "venue": "Fórum Metropolitano"
     },
     {
       "date": "2027-01-15",
@@ -2808,6 +2896,19 @@
       "region": "Cataluña",
       "lat": 41.9831,
       "lon": 2.8248
+    },
+    {
+      "date": "2027-01-30",
+      "title": "Hevia · Basado en hechos reales",
+      "city": "San Sebastián de los Reyes",
+      "region": "Madrid",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://hevia.es/entradas/san-sebastian-de-los-reyes/",
+      "locality": "San Sebastián de los Reyes",
+      "province": "Madrid",
+      "venue": "Teatro Adolfo Marsillach",
+      "time": "20:00"
     },
     {
       "date": "2027-01-31",
@@ -4779,6 +4880,18 @@
     },
     {
       "date": "2027-05-22",
+      "title": "Tres Pesos · Ducia e Pico",
+      "city": "Pontedeume",
+      "region": "Galicia",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.cultura.gal/gl/nova/129240",
+      "locality": "Pontedeume",
+      "province": "A Coruña",
+      "venue": "Guiōn Clube"
+    },
+    {
+      "date": "2027-05-22",
       "title": "Conjunt d’acordions diatònics amb Liv Hallum",
       "city": "Arsèguel",
       "locality": "Arsèguel",
@@ -4840,6 +4953,18 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:00"
+    },
+    {
+      "date": "2027-06-05",
+      "title": "Alan Stivell · Rabuña!",
+      "city": "A Coruña",
+      "region": "Galicia",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.coruna.gal/web/es/actualidad/noticias/noticia/el-ayuntamiento-impulsa-rabuna-un-nuevo-ciclo-para-convertir-a-coruna-en-un-referente-de-la-musica/suceso/1453936418870?argIdioma=es",
+      "locality": "A Coruña",
+      "province": "A Coruña",
+      "venue": "Teatro Colón"
     },
     {
       "date": "2027-06-05",
