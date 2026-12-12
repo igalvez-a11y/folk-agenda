@@ -4030,6 +4030,22 @@
       "time": "19:00"
     },
     {
+      "date": "2027-03-12",
+      "title": "Ruthie Foster · MUD Festival Músiques Disperses",
+      "city": "Lleida",
+      "region": "Cataluña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://blackmusicfestival.com/ruthiefosterlleida/",
+      "locality": "Lleida",
+      "province": "Lleida",
+      "venue": "Auditori Municipal Enric Granados",
+      "time": "20:30",
+      "lat": 41.6197,
+      "lon": 0.62841,
+      "social_url": "https://www.instagram.com/musiquesdisperses/p/DeOy4KxFwQP/"
+    },
+    {
       "date": "2027-03-13",
       "title": "Conjunt d’acordions diatònics amb Liv Hallum",
       "city": "Arsèguel",
@@ -5055,6 +5071,21 @@
       "locality": "Ortigueira",
       "province": "A Coruña",
       "end_date": "2027-07-11"
+    },
+    {
+      "date": "2027-07-08",
+      "title": "46è FIMPT · Festival Internacional de Música Popular i Tradicional",
+      "city": "Vilanova i la Geltrú",
+      "region": "Cataluña",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://fimpt.cat/",
+      "end_date": "2027-07-11",
+      "locality": "Vilanova i la Geltrú",
+      "province": "Barcelona",
+      "lat": 41.2240945,
+      "lon": 1.7260084,
+      "social_url": "https://www.instagram.com/fimptvng/p/DewkfcgChAJ/"
     },
     {
       "date": "2027-07-09",
