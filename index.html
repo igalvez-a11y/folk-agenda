@@ -261,21 +261,26 @@ body {
     <h2 id="submission-title">Añadir un evento folk</h2>
     <p>Propón un concierto, taller, festival u otra actividad de música de raíz en España.</p>
     <form id="event-submission" class="agenda-form" method="post" action="https://formsubmit.co/441c9f5f6086988cac6dee576d287a95" aria-labelledby="submission-title" aria-describedby="submission-note">
-      <label class="form-wide">Nombre del evento <input name="title" type="text" maxlength="140" required></label>
-      <label>Tipo de actividad <select name="type" required>
+      <label class="form-wide">Nombre del evento <input name="Evento" type="text" maxlength="140" required></label>
+      <label>Tipo de actividad <select name="Tipo" required>
         <option value="">Selecciona un tipo</option>
         <option>Concierto</option><option>Taller</option><option>Festival</option><option>Feria</option>
         <option>Encuentro</option><option>Baile</option><option>Otro</option>
       </select></label>
-      <label>Fecha <input name="date" type="date" required></label>
-      <label>Hora de inicio (opcional) <input name="time" type="time"></label>
-      <label>Recinto o dirección <input name="venue" type="text" maxlength="140" required></label>
-      <label>Localidad <input name="city" type="text" maxlength="100" placeholder="Ej. Terrassa" required></label>
-      <label>Provincia <select name="province" required>
+      <label>Fecha <input name="Fecha" type="date" required></label>
+      <label>Hora de inicio (opcional) <input name="Hora" type="time"></label>
+      <label>Recinto o dirección <input name="Recinto" type="text" maxlength="140" required></label>
+      <label>Localidad <input name="Localidad" type="text" maxlength="100" placeholder="Ej. Terrassa" required></label>
+      <label>Provincia <select name="Provincia" required>
         <option value="">Selecciona una provincia</option><option value="A Coruña">A Coruña</option><option value="Alacant/Alicante">Alacant/Alicante</option><option value="Albacete">Albacete</option><option value="Almería">Almería</option><option value="Araba/Álava">Araba/Álava</option><option value="Asturias">Asturias</option><option value="Ávila">Ávila</option><option value="Badajoz">Badajoz</option><option value="Barcelona">Barcelona</option><option value="Bizkaia">Bizkaia</option><option value="Burgos">Burgos</option><option value="Cáceres">Cáceres</option><option value="Cádiz">Cádiz</option><option value="Cantabria">Cantabria</option><option value="Castelló/Castellón">Castelló/Castellón</option><option value="Ceuta">Ceuta</option><option value="Ciudad Real">Ciudad Real</option><option value="Córdoba">Córdoba</option><option value="Cuenca">Cuenca</option><option value="Gipuzkoa">Gipuzkoa</option><option value="Girona">Girona</option><option value="Granada">Granada</option><option value="Guadalajara">Guadalajara</option><option value="Huelva">Huelva</option><option value="Huesca">Huesca</option><option value="Illes Balears">Illes Balears</option><option value="Jaén">Jaén</option><option value="La Rioja">La Rioja</option><option value="Las Palmas">Las Palmas</option><option value="León">León</option><option value="Lleida">Lleida</option><option value="Lugo">Lugo</option><option value="Madrid">Madrid</option><option value="Málaga">Málaga</option><option value="Melilla">Melilla</option><option value="Murcia">Murcia</option><option value="Navarra">Navarra</option><option value="Ourense">Ourense</option><option value="Palencia">Palencia</option><option value="Pontevedra">Pontevedra</option><option value="Salamanca">Salamanca</option><option value="Santa Cruz de Tenerife">Santa Cruz de Tenerife</option><option value="Segovia">Segovia</option><option value="Sevilla">Sevilla</option><option value="Soria">Soria</option><option value="Tarragona">Tarragona</option><option value="Teruel">Teruel</option><option value="Toledo">Toledo</option><option value="València/Valencia">València/Valencia</option><option value="Valladolid">Valladolid</option><option value="Zamora">Zamora</option><option value="Zaragoza">Zaragoza</option>
       </select></label>
-      <label class="form-wide">Enlace público del evento <input name="url" type="url" maxlength="600" placeholder="https://…" required></label>
-      <label class="form-wide submission-check"><input name="diatonic" type="checkbox"> La actividad incluye acordeón diatónico</label>
+      <label class="form-wide">Enlace público del evento <input name="Enlace" type="url" maxlength="600" placeholder="https://…" required></label>
+      <label class="form-wide submission-check"><input name="Acordeón diatónico" type="checkbox" value="Sí"> La actividad incluye acordeón diatónico</label>
+      <input type="hidden" name="_subject" value="Agenda Folk · Propuesta de evento">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://agendafolk.es/?enviado=evento#fuentes-sociales">
+      <input type="hidden" name="_url" value="https://agendafolk.es/#fuentes-sociales">
       <div hidden><input name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
       <p class="form-wide submission-note" id="submission-note">La propuesta se enviará por correo para su revisión antes de publicarla.</p>
       <p class="form-wide submission-feedback" id="submission-feedback" role="status" hidden></p>
@@ -286,10 +291,15 @@ body {
 <section id="contacto" class="form-panel" aria-labelledby="contact-title" hidden>
   <h2 id="contact-title">Contacto</h2>
   <form id="contact-form" class="agenda-form" method="post" action="https://formsubmit.co/441c9f5f6086988cac6dee576d287a95" aria-labelledby="contact-title">
-    <label>Nombre <input name="name" type="text" maxlength="100" autocomplete="name" required></label>
+    <label>Nombre <input name="Nombre" type="text" maxlength="100" autocomplete="name" required></label>
     <label>Correo electrónico <input name="email" type="email" maxlength="254" autocomplete="email" required></label>
-    <label class="form-wide">Asunto <input name="subject" type="text" maxlength="140" required></label>
-    <label class="form-wide">Mensaje <textarea name="message" rows="6" maxlength="3000" required></textarea></label>
+    <label class="form-wide">Asunto <input name="Asunto" type="text" maxlength="140" required></label>
+    <label class="form-wide">Mensaje <textarea name="Mensaje" rows="6" maxlength="3000" required></textarea></label>
+    <input type="hidden" name="_subject" value="Agenda Folk · Mensaje de contacto">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_next" value="https://agendafolk.es/?enviado=contacto#contacto">
+    <input type="hidden" name="_url" value="https://agendafolk.es/#contacto">
     <div hidden><input name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
     <p class="form-wide submission-feedback" id="contact-feedback" role="status" hidden></p>
     <div class="form-wide"><button type="submit">Enviar mensaje</button></div>
@@ -615,7 +625,11 @@ $('social-search').addEventListener('submit', event => {
 });
 
 const eventForm = $('event-submission');
-const dateInput = eventForm.elements.namedItem('date');
+const dateInput = eventForm.elements.namedItem('Fecha');
+const contactForm = $('contact-form');
+const contactFeedback = $('contact-feedback');
+const eventFeedback = $('submission-feedback');
+
 function submissionDate() {
   return new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid' }).format(new Date());
 }
@@ -631,97 +645,54 @@ function showFormFeedback(feedback, state, message) {
   feedback.hidden = false;
 }
 
-async function sendForm(form, feedback, fields, confirmation) {
-  const button = form.querySelector('button[type="submit"]');
-  if (button.disabled) return;
-  button.disabled = true;
-  showFormFeedback(feedback, 'pending', 'Enviando…');
-  const endpoint = new URL(form.action);
-  endpoint.pathname = '/ajax' + endpoint.pathname;
-  try {
-    const response = await fetch(endpoint.href, {
-      method: 'POST',
-      headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
-      body: JSON.stringify({ ...fields, _template: 'table', _captcha: 'false' }),
-      signal: AbortSignal.timeout(15000),
-    });
-    const result = await response.json();
-    if (!response.ok || String(result.success) !== 'true') {
-      throw new Error('El servicio de correo no ha aceptado el envío.');
-    }
-    form.reset();
-    showFormFeedback(feedback, 'success', confirmation);
-  } catch {
-    showFormFeedback(feedback, 'error', 'No se ha podido confirmar el envío. El formulario conserva tus datos.');
-  } finally {
-    button.disabled = false;
-  }
-}
-
-const contactForm = $('contact-form');
-contactForm.addEventListener('submit', event => {
-  event.preventDefault();
-  const fields = new FormData(contactForm);
-  const feedback = $('contact-feedback');
-  const message = {
-    Nombre: formText(fields, 'name'),
-    email: formText(fields, 'email'),
-    Asunto: formText(fields, 'subject'),
-    Mensaje: formText(fields, 'message'),
-  };
-  if (Object.values(message).some(value => !value)) {
-    showFormFeedback(feedback, 'error', 'Completa todos los campos antes de enviar el mensaje.');
+function prepareFormSubmission(event, feedback, validationError) {
+  const button = event.currentTarget.querySelector('button[type="submit"]');
+  if (button.disabled) {
+    event.preventDefault();
     return;
   }
-  sendForm(contactForm, feedback, {
-    ...message,
-    _subject: 'Agenda Folk · Mensaje de contacto',
-    _honey: formText(fields, '_honey'),
-  }, 'Mensaje enviado.');
+  if (validationError) {
+    event.preventDefault();
+    showFormFeedback(feedback, 'error', validationError);
+    return;
+  }
+  button.disabled = true;
+  showFormFeedback(feedback, 'pending', 'Enviando…');
+}
+
+contactForm.addEventListener('submit', event => {
+  const fields = new FormData(contactForm);
+  const incomplete = ['Nombre', 'email', 'Asunto', 'Mensaje'].some(name => !formText(fields, name));
+  prepareFormSubmission(event, contactFeedback, incomplete ? 'Completa todos los campos antes de enviar el mensaje.' : '');
 });
 
 eventForm.addEventListener('submit', event => {
-  event.preventDefault();
   const fields = new FormData(eventForm);
-  const read = name => formText(fields, name);
-  const proposal = {
-    title: read('title'), type: read('type'), date: read('date'), time: read('time'),
-    venue: read('venue'), city: read('city'), province: read('province'),
-    url: read('url'), diatonic: fields.has('diatonic'),
-  };
-  const feedback = $('submission-feedback');
-  const showError = message => showFormFeedback(feedback, 'error', message);
-  if (['title', 'venue', 'city'].some(name => !proposal[name])) {
-    showError('Escribe el nombre, el recinto y la localidad del evento.');
-    return;
-  }
+  const incomplete = ['Evento', 'Recinto', 'Localidad'].some(name => !formText(fields, name));
   dateInput.min = submissionDate();
-  if (proposal.date < dateInput.min) {
-    showError('La fecha del evento no puede ser anterior a hoy.');
-    return;
-  }
+  const invalidDate = formText(fields, 'Fecha') < dateInput.min;
   let reference;
-  try { reference = new URL(proposal.url); } catch {
-    showError('Escribe un enlace válido a la información pública del evento.');
-    return;
+  try { reference = new URL(formText(fields, 'Enlace')); } catch {}
+  const invalidLink = !reference || reference.protocol !== 'https:' ||
+    !reference.hostname.includes('.') || reference.username || reference.password;
+  let error = '';
+  if (incomplete) error = 'Escribe el nombre, el recinto y la localidad del evento.';
+  else if (invalidDate) error = 'La fecha del evento no puede ser anterior a hoy.';
+  else if (invalidLink) error = 'El enlace debe empezar por https:// y ser accesible al público.';
+  prepareFormSubmission(event, eventFeedback, error);
+});
+
+eventForm.addEventListener('formdata', ({ formData }) => {
+  if (!formData.has('Acordeón diatónico')) formData.set('Acordeón diatónico', 'No');
+});
+
+window.addEventListener('pageshow', ({ persisted }) => {
+  if (!persisted) return;
+  for (const [form, feedback] of [[contactForm, contactFeedback], [eventForm, eventFeedback]]) {
+    if (feedback.dataset.state !== 'pending') continue;
+    form.querySelector('button[type="submit"]').disabled = false;
+    feedback.hidden = true;
   }
-  if (reference.protocol !== 'https:' || !reference.hostname.includes('.') || reference.username || reference.password) {
-    showError('El enlace debe empezar por https:// y ser accesible al público.');
-    return;
-  }
-  sendForm(eventForm, feedback, {
-    Evento: proposal.title,
-    Tipo: proposal.type,
-    Fecha: proposal.date,
-    ...(proposal.time ? { Hora: proposal.time } : {}),
-    Recinto: proposal.venue,
-    Localidad: proposal.city,
-    Provincia: proposal.province,
-    Enlace: reference.href,
-    'Acordeón diatónico': proposal.diatonic ? 'Sí' : 'No',
-    _subject: 'Agenda Folk · Propuesta de evento',
-    _honey: read('_honey'),
-  }, 'Propuesta enviada para revisión.');
 });
 
 calendarMonth = monthKey(new Date());
@@ -758,7 +729,21 @@ function renderFooterMetadata(updated) {
   $('footer-meta').hidden = false;
 }
 
-if (window.location.hash === '#contacto') view('contacto');
+const currentPage = new URL(window.location.href);
+const sentForm = currentPage.searchParams.get('enviado');
+if (sentForm === 'contacto') {
+  view('contacto');
+  showFormFeedback(contactFeedback, 'success', 'Mensaje enviado.');
+} else if (sentForm === 'evento') {
+  view('fuentes-sociales');
+  showFormFeedback(eventFeedback, 'success', 'Propuesta enviada para revisión.');
+} else if (currentPage.hash === '#contacto' || currentPage.hash === '#fuentes-sociales') {
+  view(currentPage.hash.slice(1));
+}
+if (sentForm === 'contacto' || sentForm === 'evento') {
+  currentPage.searchParams.delete('enviado');
+  window.history.replaceState(null, '', currentPage.href);
+}
 
 fetch('events.json?schema=3', { cache: 'no-cache' })
   .then(response => response.json())
