@@ -197,7 +197,14 @@ body {
   position: relative;
   min-height: 0;
   overflow: hidden;
-  border-radius: 12px;
+  mask-image: radial-gradient(ellipse at center, #000 45%, transparent 71%);
+}
+@supports (mask-composite: intersect) {
+  .contact-photo {
+    mask-image: linear-gradient(to right, transparent, #000 14%, #000 86%, transparent),
+      linear-gradient(to bottom, transparent, #000 14%, #000 86%, transparent);
+    mask-composite: intersect;
+  }
 }
 .contact-photo img {
   position: absolute;
@@ -206,6 +213,8 @@ body {
   height: 100%;
   object-fit: cover;
   object-position: center 54%;
+  filter: blur(2.4px) saturate(.86);
+  opacity: .78;
 }
 @media (max-width: 780px) {
   .contact-layout { grid-template-columns: 1fr; gap: 10px; }
