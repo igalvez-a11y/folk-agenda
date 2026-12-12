@@ -3,95 +3,6 @@
   "events": [
     {
       "date": "2026-12-11",
-      "title": "Ballada amb La Puntual folk",
-      "city": "Plaça de Santa Llúcia de Taradell",
-      "region": "Cataluña",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/ballada-amb-la-puntual-folk-3",
-      "locality": "Taradell",
-      "province": "Barcelona"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "CAOC & MIRABÈL: Talhièr d'introduccion a las danças occitanas (en occitan!)",
-      "city": "Casal Cívic i Comunitari Barcelona-Gràcia",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/caoc-and-mirabel-talhier-dintroduccion-a-las-dancas-occitanas-en-occitan",
-      "locality": "Barcelona",
-      "province": "Barcelona",
-      "lat": 41.4065013,
-      "lon": 2.1568164
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Divendres a la Plaça del Rei - Hedehe",
-      "city": "a la Plaça del Rei",
-      "region": "Cataluña",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/divendres-a-la-placa-del-rei-hedehe",
-      "locality": "Barcelona",
-      "province": "Barcelona",
-      "lat": 41.3841563,
-      "lon": 2.1773945332046045
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Korrontzi Dantzan",
-      "city": "Toledo",
-      "region": "Castilla-La Mancha",
-      "type": "Concierto",
-      "diatonic": true,
-      "url": "https://www.toledo.es/agenda/korrontzi-presenta-en-toledo-su-nuevo-el-espectaculo-de-musica-y-danza-popular-vasca/",
-      "lat": 39.86,
-      "lon": -4.03,
-      "locality": "Toledo",
-      "province": "Toledo"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Korrontzi presenta en Toledo su nuevo espectáculo de música y danza popular vasca",
-      "city": "Toledo",
-      "region": "País Vasco",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://kehay.es/event/korrontzi-presenta-en-toledo-su-nuevo-espectaculo-de-musica-6b1384aa4c74d6cd6aa7bc4a",
-      "lat": 39.866666666,
-      "lon": -4.033333333,
-      "locality": "Toledo",
-      "province": "Toledo"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Luar na Lubre",
-      "city": "Ávila",
-      "region": "Castilla y León",
-      "url": "https://luarnalubre.com/es/",
-      "lat": 40.66,
-      "lon": -4.7,
-      "diatonic": false,
-      "type": "Concierto",
-      "locality": "Ávila",
-      "province": "Ávila"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Saraus al Tallaret",
-      "city": "Casal Popular El Tallaret",
-      "region": "Cataluña",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/saraus-al-tallaret",
-      "locality": "Sabadell",
-      "province": "Barcelona",
-      "lat": 41.5558021,
-      "lon": 2.1023369
-    },
-    {
-      "date": "2026-12-11",
       "title": "Taller de dansa catalana",
       "city": "Casinet d'Hostafrancs",
       "region": "Cataluña",
@@ -103,34 +14,6 @@
       "province": "Barcelona",
       "lat": 41.3778285,
       "lon": 2.1432192
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Taller de danzas occitanas",
-      "city": "Barcelona",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/caoc-and-mirabel-talhier-dintroduccion-a-las-dancas-occitanas-en-occitan",
-      "lat": 41.39,
-      "lon": 2.17,
-      "locality": "Barcelona",
-      "province": "Barcelona"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Carlos Núñez",
-      "city": "León",
-      "venue": "Auditorio Ciudad de León",
-      "url": "https://www.ctickets.es/eventos/conciertos/9391-entradas-carlos-nunez-en-leon",
-      "time": "21:00",
-      "type": "Concierto",
-      "diatonic": false,
-      "locality": "León",
-      "province": "León",
-      "region": "Castilla y León",
-      "lat": 42.5976,
-      "lon": -5.5742
     },
     {
       "date": "2026-12-12",
@@ -1102,6 +985,18 @@
     },
     {
       "date": "2026-12-19",
+      "title": "Brassica Rapa · Ducia e Pico",
+      "city": "Melide",
+      "region": "Galicia",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.cultura.gal/gl/nova/129240",
+      "locality": "Melide",
+      "province": "A Coruña",
+      "venue": "Pub Gatos"
+    },
+    {
+      "date": "2026-12-19",
       "title": "Rondalla Alaitasuna",
       "city": "Legazpi",
       "locality": "Legazpi",
@@ -1131,18 +1026,6 @@
       "feed": "fr-tk",
       "source": "Tamm-Kreiz",
       "country": "Francia"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Brassica Rapa · Ducia e Pico",
-      "city": "Melide",
-      "region": "Galicia",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.cultura.gal/gl/nova/129240",
-      "locality": "Melide",
-      "province": "A Coruña",
-      "venue": "Pub Gatos"
     },
     {
       "date": "2026-12-19",
@@ -2384,8 +2267,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b1137774c74d6cd6aa7972c",
-      "lat": 43.35441,
-      "lon": -2.846714,
+      "lat": 43.35713990000001,
+      "lon": -2.8494763,
       "locality": "Mungia",
       "province": "Bizkaia"
     },
@@ -3382,8 +3265,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-13-de-febrero-2027-bec-6a460ce3511090d08ca79501",
-      "lat": 43.296826,
-      "lon": -2.985259,
+      "lat": 43.287902,
+      "lon": -2.989424,
       "locality": "Barakaldo",
       "province": "Bizkaia"
     },
@@ -3772,7 +3655,8 @@
       "url": "https://calendari.femudatraca.cat/event/folkestoltes-2027-qrambla-girona",
       "end_date": "2027-03-07",
       "locality": "Salt",
-      "province": "Girona"
+      "province": "Girona",
+      "time": "16:00"
     },
     {
       "date": "2027-03-05",
