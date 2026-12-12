@@ -9,7 +9,7 @@
 .site-footer p { margin: 0; }
 .site-footer .footer-meta { margin-inline-start: auto; text-align: end; color: #435b4c; }@media(max-width:600px){body{padding:12px}header{padding:25px 20px}#q{min-width:0;width:90%}#calendar{padding:6px;gap:3px}#calendar button{padding:4px;min-height:48px}#map{height:400px}}</style><style>header{min-height:290px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:32px 48px;gap:24px}header .intro{max-width:52%;flex:1}header .banner-photo{width:44%;height:250px;object-fit:contain;display:block;border-radius:12px;background:#fff}@media(max-width:650px){header{flex-direction:column;align-items:stretch;padding:24px}header .intro{max-width:100%}header .banner-photo{width:100%;height:200px}}</style><style>nav.tabs {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 2fr) minmax(0, 1fr);
   background: #f4f3ed;
   padding: 6px 12px;
   margin: 12px 0;
@@ -180,31 +180,39 @@ body {
   <button type="button" data-view="cal" aria-controls="cal" aria-pressed="false" onclick="view('cal')"><span class="tab-icon" aria-hidden="true">▦</span> Calendario</button>
   <button type="button" data-view="geo" aria-controls="geo" aria-pressed="false" onclick="view('geo')"><span class="tab-icon" aria-hidden="true">⌖</span> Mapa</button>
   <button type="button" data-view="fuentes-sociales" aria-controls="fuentes-sociales" aria-pressed="false" aria-label="Redes sociales // Añadir evento" onclick="view('fuentes-sociales')"><span class="tab-icon" aria-hidden="true">↗</span> <span class="participation-label-full">Redes sociales // Añadir evento</span><span class="participation-label-short" aria-hidden="true">Redes // Añadir evento</span></button>
+  <button type="button" data-view="contacto" aria-controls="contacto" aria-pressed="false" onclick="view('contacto')"><span class="tab-icon" aria-hidden="true">✉</span> Contacto</button>
 </nav>
 <div class="filters" id="event-filters"><input aria-label="Buscar eventos" id="q" placeholder="Buscar evento o localidad"><select aria-label="País" id="country"><option value="">Todos los países</option></select><select aria-label="Región" id="region"><option value="">Todas las regiones</option></select><select aria-label="Tipo de evento" id="type"><option value="">Todos los tipos</option></select><label><input type="checkbox" id="dia"> Solo diatónico</label></div>
 </div>
 <p id="status" role="status" hidden></p><style>
 .participation-label-short { display: none; }
 .participation { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); align-items: stretch; gap: 16px; }
-.participation .social-sources, .event-submission { margin: 0; border: 1px solid #c9d4c9; border-radius: 12px; padding: 16px 18px; background: #fff; }
-.event-submission h2 { margin: 0 0 8px; color: #285640; font: 700 22px/1.2 Georgia, serif; }
-.event-submission > p { margin: 0 0 12px; color: #485e51; }
-#event-submission { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
-#event-submission .form-wide { grid-column: 1 / -1; }
-#event-submission label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 650; }
-#event-submission label.submission-check { flex-direction: row; align-items: center; gap: 8px; }
-#event-submission :is(input:not([type="checkbox"]), select) { width: 100%; min-width: 0; min-height: 36px; padding: 6px 8px; font-weight: 400; }
+.participation .social-sources, .form-panel { margin: 0; border: 1px solid #c9d4c9; border-radius: 12px; padding: 16px 18px; background: #fff; }
+#contacto { max-width: 680px; }
+.form-panel h2 { margin: 0 0 8px; color: #285640; font: 700 22px/1.2 Georgia, serif; }
+.form-panel > p { margin: 0 0 12px; color: #485e51; }
+.agenda-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+.agenda-form .form-wide { grid-column: 1 / -1; }
+.agenda-form label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 650; }
+.agenda-form label.submission-check { flex-direction: row; align-items: center; gap: 8px; }
+.agenda-form :is(input:not([type="checkbox"]), select, textarea) { width: 100%; min-width: 0; min-height: 36px; padding: 6px 8px; font-weight: 400; }
+.agenda-form textarea { box-sizing: border-box; resize: vertical; font: inherit; font-weight: 400; border: 1px solid #b7c8bb; border-radius: 7px; }
 .submission-note, .submission-feedback { margin: 0; font-size: 12px; }
 .submission-note { color: #485e51; }
-.submission-feedback { color: #8c2824; }
-#event-submission button[type="submit"] { background: #285640; color: white; border-color: #285640; min-height: 40px; }
-#event-submission button[type="submit"]:hover { background: #173d2d; }
+.submission-feedback { color: #285640; }
+.submission-feedback[data-state="error"] { color: #8c2824; }
+.agenda-form button[type="submit"] { background: #285640; color: white; border-color: #285640; min-height: 40px; }
+.agenda-form button[type="submit"]:hover { background: #173d2d; }
+.agenda-form button[type="submit"]:disabled { cursor: wait; opacity: .7; }
 .card-venue { display: block; }
 #agenda-table .agenda-venue { display: block; color: #50665a; font-size: 12px; }
 @media (max-width: 900px) { .participation { grid-template-columns: 1fr; gap: 10px; } }
 @media (max-width: 475px) {
-  #event-submission { grid-template-columns: 1fr; }
-  .participation .social-sources, .event-submission { padding: 12px; }
+  .agenda-form { grid-template-columns: 1fr; }
+  .participation .social-sources, .form-panel { padding: 12px; }
+  nav.tabs { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  nav.tabs button[data-view] { grid-column: span 2; }
+  nav.tabs button[data-view="fuentes-sociales"] { grid-column: span 4; }
   .participation-label-full { display: none; }
   .participation-label-short { display: inline; }
 }
@@ -249,10 +257,10 @@ body {
   </div>
   <p class="social-note">Las búsquedas se abren en otra pestaña. Algunas publicaciones pueden requerir iniciar sesión.</p>
 </div>
-  <div class="event-submission">
+  <div class="form-panel">
     <h2 id="submission-title">Añadir un evento folk</h2>
     <p>Propón un concierto, taller, festival u otra actividad de música de raíz en España.</p>
-    <form id="event-submission" aria-labelledby="submission-title" aria-describedby="submission-note">
+    <form id="event-submission" class="agenda-form" method="post" action="https://formsubmit.co/441c9f5f6086988cac6dee576d287a95" aria-labelledby="submission-title" aria-describedby="submission-note">
       <label class="form-wide">Nombre del evento <input name="title" type="text" maxlength="140" required></label>
       <label>Tipo de actividad <select name="type" required>
         <option value="">Selecciona un tipo</option>
@@ -268,11 +276,24 @@ body {
       </select></label>
       <label class="form-wide">Enlace público del evento <input name="url" type="url" maxlength="600" placeholder="https://…" required></label>
       <label class="form-wide submission-check"><input name="diatonic" type="checkbox"> La actividad incluye acordeón diatónico</label>
-      <p class="form-wide submission-note" id="submission-note">Confirma el envío en GitHub con una cuenta gratuita. La propuesta será pública, así que incluye solo datos públicos del evento. Tras la revisión podrá aparecer en la agenda, el calendario y el mapa. El mapa marcará la localidad.</p>
+      <div hidden><input name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
+      <p class="form-wide submission-note" id="submission-note">La propuesta se enviará por correo para su revisión antes de publicarla.</p>
       <p class="form-wide submission-feedback" id="submission-feedback" role="status" hidden></p>
-      <div class="form-wide"><button type="submit">Revisar y enviar en GitHub</button></div>
+      <div class="form-wide"><button type="submit">Enviar propuesta</button></div>
     </form>
   </div>
+</section>
+<section id="contacto" class="form-panel" aria-labelledby="contact-title" hidden>
+  <h2 id="contact-title">Contacto</h2>
+  <form id="contact-form" class="agenda-form" method="post" action="https://formsubmit.co/441c9f5f6086988cac6dee576d287a95" aria-labelledby="contact-title">
+    <label>Nombre <input name="name" type="text" maxlength="100" autocomplete="name" required></label>
+    <label>Correo electrónico <input name="email" type="email" maxlength="254" autocomplete="email" required></label>
+    <label class="form-wide">Asunto <input name="subject" type="text" maxlength="140" required></label>
+    <label class="form-wide">Mensaje <textarea name="message" rows="6" maxlength="3000" required></textarea></label>
+    <div hidden><input name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
+    <p class="form-wide submission-feedback" id="contact-feedback" role="status" hidden></p>
+    <div class="form-wide"><button type="submit">Enviar mensaje</button></div>
+  </form>
 </section><style>
 /* Listado de la agenda. El calendario conserva su vista por día. */
 #agenda-table {
@@ -554,7 +575,7 @@ function view(activeView) {
     button.setAttribute('aria-pressed', String(isActive));
     $(button.dataset.view).hidden = !isActive;
   }
-  $('event-filters').hidden = activeView === 'fuentes-sociales';
+  $('event-filters').hidden = activeView === 'fuentes-sociales' || activeView === 'contacto';
   if (activeView === 'geo') {
     if (!map) {
       map = L.map('map').setView([43, -2], 5);
@@ -595,22 +616,88 @@ $('social-search').addEventListener('submit', event => {
 
 const eventForm = $('event-submission');
 const dateInput = eventForm.elements.namedItem('date');
-dateInput.min = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid' }).format(new Date());
+function submissionDate() {
+  return new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid' }).format(new Date());
+}
+dateInput.min = submissionDate();
+
+function formText(fields, name) {
+  return String(fields.get(name) || '').trim();
+}
+
+function showFormFeedback(feedback, state, message) {
+  feedback.dataset.state = state;
+  feedback.textContent = message;
+  feedback.hidden = false;
+}
+
+async function sendForm(form, feedback, fields, confirmation) {
+  const button = form.querySelector('button[type="submit"]');
+  if (button.disabled) return;
+  button.disabled = true;
+  showFormFeedback(feedback, 'pending', 'Enviando…');
+  const endpoint = new URL(form.action);
+  endpoint.pathname = '/ajax' + endpoint.pathname;
+  try {
+    const response = await fetch(endpoint.href, {
+      method: 'POST',
+      headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ...fields, _template: 'table', _captcha: 'false' }),
+      signal: AbortSignal.timeout(15000),
+    });
+    const result = await response.json();
+    if (!response.ok || String(result.success) !== 'true') {
+      throw new Error('El servicio de correo no ha aceptado el envío.');
+    }
+    form.reset();
+    showFormFeedback(feedback, 'success', confirmation);
+  } catch {
+    showFormFeedback(feedback, 'error', 'No se ha podido confirmar el envío. El formulario conserva tus datos.');
+  } finally {
+    button.disabled = false;
+  }
+}
+
+const contactForm = $('contact-form');
+contactForm.addEventListener('submit', event => {
+  event.preventDefault();
+  const fields = new FormData(contactForm);
+  const feedback = $('contact-feedback');
+  const message = {
+    Nombre: formText(fields, 'name'),
+    email: formText(fields, 'email'),
+    Asunto: formText(fields, 'subject'),
+    Mensaje: formText(fields, 'message'),
+  };
+  if (Object.values(message).some(value => !value)) {
+    showFormFeedback(feedback, 'error', 'Completa todos los campos antes de enviar el mensaje.');
+    return;
+  }
+  sendForm(contactForm, feedback, {
+    ...message,
+    _subject: 'Agenda Folk · Mensaje de contacto',
+    _honey: formText(fields, '_honey'),
+  }, 'Mensaje enviado.');
+});
 
 eventForm.addEventListener('submit', event => {
   event.preventDefault();
   const fields = new FormData(eventForm);
-  const read = name => String(fields.get(name) || '').trim();
+  const read = name => formText(fields, name);
   const proposal = {
     title: read('title'), type: read('type'), date: read('date'), time: read('time'),
     venue: read('venue'), city: read('city'), province: read('province'),
     url: read('url'), diatonic: fields.has('diatonic'),
   };
   const feedback = $('submission-feedback');
-  feedback.hidden = true;
-  const showError = message => { feedback.textContent = message; feedback.hidden = false; };
+  const showError = message => showFormFeedback(feedback, 'error', message);
   if (['title', 'venue', 'city'].some(name => !proposal[name])) {
     showError('Escribe el nombre, el recinto y la localidad del evento.');
+    return;
+  }
+  dateInput.min = submissionDate();
+  if (proposal.date < dateInput.min) {
+    showError('La fecha del evento no puede ser anterior a hoy.');
     return;
   }
   let reference;
@@ -622,16 +709,19 @@ eventForm.addEventListener('submit', event => {
     showError('El enlace debe empezar por https:// y ser accesible al público.');
     return;
   }
-  const issue = new URL('https://github.com/igalvez-a11y/folk-agenda/issues/new');
-  issue.searchParams.set('title', 'Propuesta folk: ' + proposal.title);
-  const markdown = ['Ficha pública para revisión. La publicación importa los datos de este bloque.',
-    '', '<!-- folk-agenda-event:v1 -->', '```json', JSON.stringify(proposal, null, 2), '```'].join('\n');
-  issue.searchParams.set('body', markdown);
-  if (issue.href.length > 7800) {
-    showError('Acorta el nombre, la dirección o el enlace para poder enviar la propuesta.');
-    return;
-  }
-  window.location.assign(issue.href);
+  sendForm(eventForm, feedback, {
+    Evento: proposal.title,
+    Tipo: proposal.type,
+    Fecha: proposal.date,
+    ...(proposal.time ? { Hora: proposal.time } : {}),
+    Recinto: proposal.venue,
+    Localidad: proposal.city,
+    Provincia: proposal.province,
+    Enlace: reference.href,
+    'Acordeón diatónico': proposal.diatonic ? 'Sí' : 'No',
+    _subject: 'Agenda Folk · Propuesta de evento',
+    _honey: read('_honey'),
+  }, 'Propuesta enviada para revisión.');
 });
 
 calendarMonth = monthKey(new Date());
@@ -667,6 +757,8 @@ function renderFooterMetadata(updated) {
   $('footer-update').hidden = !hasDate;
   $('footer-meta').hidden = false;
 }
+
+if (window.location.hash === '#contacto') view('contacto');
 
 fetch('events.json?schema=3', { cache: 'no-cache' })
   .then(response => response.json())
