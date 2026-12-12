@@ -260,7 +260,7 @@ body {
   <div class="form-panel">
     <h2 id="submission-title">Añadir un evento folk</h2>
     <p>Propón un concierto, taller, festival u otra actividad de música de raíz en España.</p>
-    <form id="event-submission" class="agenda-form" method="post" action="https://formsubmit.co/441c9f5f6086988cac6dee576d287a95" aria-labelledby="submission-title" aria-describedby="submission-note">
+    <form id="event-submission" class="agenda-form" method="post" action="https://api.web3forms.com/submit" aria-labelledby="submission-title" aria-describedby="submission-note">
       <label class="form-wide">Nombre del evento <input name="Evento" type="text" maxlength="140" required></label>
       <label>Tipo de actividad <select name="Tipo" required>
         <option value="">Selecciona un tipo</option>
@@ -276,12 +276,10 @@ body {
       </select></label>
       <label class="form-wide">Enlace público del evento <input name="Enlace" type="url" maxlength="600" placeholder="https://…" required></label>
       <label class="form-wide submission-check"><input name="Acordeón diatónico" type="checkbox" value="Sí"> La actividad incluye acordeón diatónico</label>
-      <input type="hidden" name="_subject" value="Agenda Folk · Propuesta de evento">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://agendafolk.es/?enviado=evento#fuentes-sociales">
-      <input type="hidden" name="_url" value="https://agendafolk.es/#fuentes-sociales">
-      <div hidden><input name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
+      <input type="hidden" name="access_key" value="835770d1-4ce0-4275-ade3-0aed4188e93b">
+      <input type="hidden" name="subject" value="Agenda Folk · Propuesta de evento">
+      <input type="hidden" name="from_name" value="Agenda Folk">
+      <div hidden><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>
       <p class="form-wide submission-note" id="submission-note">La propuesta se enviará por correo para su revisión antes de publicarla.</p>
       <p class="form-wide submission-feedback" id="submission-feedback" role="status" hidden></p>
       <div class="form-wide"><button type="submit">Enviar propuesta</button></div>
@@ -290,17 +288,15 @@ body {
 </section>
 <section id="contacto" class="form-panel" aria-labelledby="contact-title" hidden>
   <h2 id="contact-title">Contacto</h2>
-  <form id="contact-form" class="agenda-form" method="post" action="https://formsubmit.co/441c9f5f6086988cac6dee576d287a95" aria-labelledby="contact-title">
+  <form id="contact-form" class="agenda-form" method="post" action="https://api.web3forms.com/submit" aria-labelledby="contact-title">
     <label>Nombre <input name="Nombre" type="text" maxlength="100" autocomplete="name" required></label>
     <label>Correo electrónico <input name="email" type="email" maxlength="254" autocomplete="email" required></label>
     <label class="form-wide">Asunto <input name="Asunto" type="text" maxlength="140" required></label>
     <label class="form-wide">Mensaje <textarea name="Mensaje" rows="6" maxlength="3000" required></textarea></label>
-    <input type="hidden" name="_subject" value="Agenda Folk · Mensaje de contacto">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" name="_next" value="https://agendafolk.es/?enviado=contacto#contacto">
-    <input type="hidden" name="_url" value="https://agendafolk.es/#contacto">
-    <div hidden><input name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
+    <input type="hidden" name="access_key" value="835770d1-4ce0-4275-ade3-0aed4188e93b">
+    <input type="hidden" name="subject" value="Agenda Folk · Mensaje de contacto">
+    <input type="hidden" name="from_name" value="Agenda Folk">
+    <div hidden><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>
     <p class="form-wide submission-feedback" id="contact-feedback" role="status" hidden></p>
     <div class="form-wide"><button type="submit">Enviar mensaje</button></div>
   </form>
@@ -645,25 +641,40 @@ function showFormFeedback(feedback, state, message) {
   feedback.hidden = false;
 }
 
-function prepareFormSubmission(event, feedback, validationError) {
-  const button = event.currentTarget.querySelector('button[type="submit"]');
-  if (button.disabled) {
-    event.preventDefault();
-    return;
-  }
+async function submitAgendaForm(event, feedback, fields, validationError, confirmation) {
+  event.preventDefault();
+  const form = event.currentTarget;
+  const button = form.querySelector('button[type="submit"]');
+  if (button.disabled) return;
   if (validationError) {
-    event.preventDefault();
     showFormFeedback(feedback, 'error', validationError);
     return;
   }
   button.disabled = true;
   showFormFeedback(feedback, 'pending', 'Enviando…');
+  try {
+    const response = await fetch(form.action, {
+      method: 'POST',
+      headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+      body: JSON.stringify(Object.fromEntries(fields)),
+      signal: AbortSignal.timeout(25000),
+    });
+    const result = await response.json();
+    if (!response.ok || result.success !== true) throw new Error('El servicio de correo no ha aceptado el envío.');
+    form.reset();
+    showFormFeedback(feedback, 'success', confirmation);
+  } catch {
+    showFormFeedback(feedback, 'error', 'No se ha podido confirmar el envío. El formulario conserva tus datos.');
+  } finally {
+    button.disabled = false;
+  }
 }
 
 contactForm.addEventListener('submit', event => {
   const fields = new FormData(contactForm);
   const incomplete = ['Nombre', 'email', 'Asunto', 'Mensaje'].some(name => !formText(fields, name));
-  prepareFormSubmission(event, contactFeedback, incomplete ? 'Completa todos los campos antes de enviar el mensaje.' : '');
+  const error = incomplete ? 'Completa todos los campos antes de enviar el mensaje.' : '';
+  submitAgendaForm(event, contactFeedback, fields, error, 'Mensaje enviado.');
 });
 
 eventForm.addEventListener('submit', event => {
@@ -679,20 +690,11 @@ eventForm.addEventListener('submit', event => {
   if (incomplete) error = 'Escribe el nombre, el recinto y la localidad del evento.';
   else if (invalidDate) error = 'La fecha del evento no puede ser anterior a hoy.';
   else if (invalidLink) error = 'El enlace debe empezar por https:// y ser accesible al público.';
-  prepareFormSubmission(event, eventFeedback, error);
+  submitAgendaForm(event, eventFeedback, fields, error, 'Propuesta enviada para revisión.');
 });
 
 eventForm.addEventListener('formdata', ({ formData }) => {
   if (!formData.has('Acordeón diatónico')) formData.set('Acordeón diatónico', 'No');
-});
-
-window.addEventListener('pageshow', ({ persisted }) => {
-  if (!persisted) return;
-  for (const [form, feedback] of [[contactForm, contactFeedback], [eventForm, eventFeedback]]) {
-    if (feedback.dataset.state !== 'pending') continue;
-    form.querySelector('button[type="submit"]').disabled = false;
-    feedback.hidden = true;
-  }
 });
 
 calendarMonth = monthKey(new Date());
@@ -729,20 +731,8 @@ function renderFooterMetadata(updated) {
   $('footer-meta').hidden = false;
 }
 
-const currentPage = new URL(window.location.href);
-const sentForm = currentPage.searchParams.get('enviado');
-if (sentForm === 'contacto') {
-  view('contacto');
-  showFormFeedback(contactFeedback, 'success', 'Mensaje enviado.');
-} else if (sentForm === 'evento') {
-  view('fuentes-sociales');
-  showFormFeedback(eventFeedback, 'success', 'Propuesta enviada para revisión.');
-} else if (currentPage.hash === '#contacto' || currentPage.hash === '#fuentes-sociales') {
-  view(currentPage.hash.slice(1));
-}
-if (sentForm === 'contacto' || sentForm === 'evento') {
-  currentPage.searchParams.delete('enviado');
-  window.history.replaceState(null, '', currentPage.href);
+if (window.location.hash === '#contacto' || window.location.hash === '#fuentes-sociales') {
+  view(window.location.hash.slice(1));
 }
 
 fetch('events.json?schema=3', { cache: 'no-cache' })
