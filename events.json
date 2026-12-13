@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "events": [
     {
       "date": "2026-12-11",
@@ -2123,6 +2123,19 @@
       "time": "14:00"
     },
     {
+      "date": "2027-01-10",
+      "title": "Uxía Lambona e a Banda Molona · Eeiii Carballeira!",
+      "city": "Cerceda",
+      "region": "Galicia",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://redecultural.gal/events/eeiii-carballeira-2/",
+      "locality": "Cerceda",
+      "province": "A Coruña",
+      "venue": "Auditorio Municipal de Cerceda",
+      "time": "12:30"
+    },
+    {
       "date": "2027-01-11",
       "title": "DANSETES: Curs de danses tradicionals i de ball de plaça a El Tallaret. Curs 2026/2027 - 2n trimestre",
       "city": "Casal Popular El Tallaret",
@@ -2588,6 +2601,32 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "21:00"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "Taller obert d’iniciació als balls folk · Balls de plaça",
+      "city": "Sant Cugat del Vallès",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://santcugatenc.miram.cloud/MiramModular/buscador/buscador.jsp?c=9902&f=25&g=1&t=CT",
+      "locality": "Sant Cugat del Vallès",
+      "province": "Barcelona",
+      "venue": "Ateneu Santcugatenc · Sala Benestar",
+      "time": "11:30"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "14a Festa de l’Acordió",
+      "city": "Santa Eulàlia de Ronçana",
+      "region": "Cataluña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.ser.cat/actualitat/agenda/14a-festa-de-lacordio.html?lang=ca",
+      "locality": "Santa Eulàlia de Ronçana",
+      "province": "Barcelona",
+      "venue": "Centre Cívic i Cultural La Fàbrica",
+      "time": "19:30"
     },
     {
       "date": "2027-01-24",
@@ -3099,6 +3138,19 @@
       "lon": -4.415
     },
     {
+      "date": "2027-02-06",
+      "title": "Hevia · Basado en hechos reales",
+      "city": "Valladolid",
+      "region": "Castilla y León",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://hevia.es/entradas/valladolid/",
+      "locality": "Valladolid",
+      "province": "Valladolid",
+      "venue": "Teatro Zorrilla",
+      "time": "20:30"
+    },
+    {
       "date": "2027-02-07",
       "title": "La fiesta del trovo · Taller familiar",
       "city": "Murcia",
@@ -3428,6 +3480,19 @@
       "time": "21:00"
     },
     {
+      "date": "2027-02-20",
+      "title": "Xosé Lois Romero & Aliboria · Magma (Rabuña!)",
+      "city": "A Coruña",
+      "region": "Galicia",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://entradas.ataquilla.com/es/ventaentradas/default_category/241-teatro-colon/x3an89pc-ciclo-rabuna21-xose-lois-romero-26-aliboria-presentan-22magma22",
+      "locality": "A Coruña",
+      "province": "A Coruña",
+      "venue": "Teatro Colón",
+      "time": "20:30"
+    },
+    {
       "date": "2027-02-22",
       "title": "DANSETES: Curs de danses tradicionals i de ball de plaça a El Tallaret. Curs 2026/2027 - 2n trimestre",
       "city": "Casal Popular El Tallaret",
@@ -3530,6 +3595,19 @@
       "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-3",
       "locality": "Vic",
       "province": "Barcelona"
+    },
+    {
+      "date": "2027-02-28",
+      "title": "Manoele de Felisa · Cantos de Noso",
+      "city": "Abegondo",
+      "region": "Galicia",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://redecultural.gal/events/cantos-de-noso/",
+      "locality": "Abegondo",
+      "province": "A Coruña",
+      "venue": "Pazo da Cultura de Abegondo",
+      "time": "19:00"
     },
     {
       "date": "2027-03-02",
@@ -5078,6 +5156,18 @@
       "url": "https://www.cioff.es/cioff-espana-eventos.html",
       "feed": "cioff",
       "source": "CIOFF España",
+      "end_date": "2027-07-11"
+    },
+    {
+      "date": "2027-07-09",
+      "title": "Huercasa Country Festival",
+      "city": "Riaza",
+      "region": "Castilla y León",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://huercasacountryfestival.es/",
+      "locality": "Riaza",
+      "province": "Segovia",
       "end_date": "2027-07-11"
     },
     {
