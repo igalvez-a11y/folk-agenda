@@ -39,7 +39,7 @@ section[hidden],.filters[hidden]{display:none!important}header{min-height:180px;
   overflow: hidden;
   display: flex;
   align-items: center;
-  min-height: clamp(108px, 10.1vw, 136px);
+  min-height: clamp(84px, 7.6vw, 112px);
   padding: 12px clamp(17px, 2.8vw, 40px);
   border-radius: 18px;
   background: #17362d;
@@ -81,7 +81,7 @@ section[hidden],.filters[hidden]{display:none!important}header{min-height:180px;
 .folk-cover p { margin: 0; max-width: 64ch; color: #fffaef; font-size: clamp(12px, 1.1vw, 14px); }
 @media (max-width: 650px) {
   .folk-cover {
-    min-height: 90px;
+    min-height: 80px;
     padding: 10px 12px;
     border-radius: 13px;
   }
@@ -99,7 +99,7 @@ html {
   background: #f5eee1;
 }
 body {
-  max-width: 1440px;
+  max-width: 1540px;
   padding: 16px clamp(14px, 1.65vw, 28px) 40px;
   background: transparent;
 }
@@ -145,19 +145,63 @@ body {
   border-radius: 0 0 12px 12px;
   pointer-events: none;
 }
-.folk-masthead nav.tabs { margin: 0; }
-.folk-masthead .filters { padding: 7px 10px; gap: 7px; border-radius: 10px; }
-.folk-masthead .filters > :is(input, select) { min-height: 34px; padding: 5px 8px; font-size: 13px; }
-.folk-masthead .filters label { display: flex; align-items: center; min-height: 34px; gap: 5px; font-size: 13px; }
-#map { height: clamp(235px, calc(100dvh - var(--folk-masthead-height, 236px) - 42px), 780px); }
-@media (max-width: 650px) {
-  .folk-masthead .filters:not([hidden]) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .folk-masthead .filters > :is(input, select) { width: 100%; min-width: 0; font-size: 12px; }
-  .folk-masthead .filters label { font-size: 12px; }
+.folk-masthead nav.tabs {
+  margin: 0;
+  background: #19382e;
+  padding: 3px 8px;
+  border: 0;
+  border-radius: 10px;
 }
-@media (max-width: 650px) {
+.folk-masthead nav.tabs button[data-view] {
+  background: transparent;
+  color: #fff9ee;
+  border: 0;
+  min-height: 36px;
+  border-radius: 6px;
+}
+.folk-masthead nav.tabs .tab-icon { display: none; }
+.folk-masthead nav.tabs button[data-view]:hover { background: #ffffff19; }
+.folk-masthead nav.tabs button[data-view].active {
+  background: #f3c191;
+  color: #24352e;
+}
+.folk-masthead .filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 7px 12px;
+  padding: 8px 10px;
+  background: #fbf7ee;
+  border: 1px solid #dcd1bc;
+  border-radius: 10px;
+}
+#event-filters[hidden] { display: none; }
+#q { width: 100%; min-width: 0; }
+.filter-options, .quick-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+.filter-options > * { min-width: 0; }
+#event-filters :is(input, select, button) { min-height: 35px; padding: 5px 9px; font-size: 13px; }
+.quick-filters { grid-column: 1 / -1; }
+.quick-filters button { border-radius: 999px; border-color: #b6b9aa; background: transparent; }
+.quick-filters button:hover { background: #efe7d9; }
+.quick-filters button[aria-pressed="true"] { border-color: #be8d5d; background: #f5d6b3; color: #23372e; }
+@media (min-width: 1120px) {
+  .folk-masthead .filters { grid-template-columns: minmax(0, 1fr) auto auto; }
+  .quick-filters { grid-column: auto; }
+}
+@media (max-width: 700px) {
   body { --page-top-inset: 10px; }
   .folk-masthead { gap: 5px; padding-bottom: 5px; }
+  .folk-masthead .filters { display: flex; flex-direction: column; align-items: stretch; gap: 5px; }
+  .filter-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .quick-filters { flex-wrap: nowrap; overflow-x: auto; padding: 2px 3px; }
+  .quick-filters button { flex: 0 0 auto; }
+  #event-filters .quick-filters button { padding-inline: 7px; }
+  #event-filters :is(input, select, button) { font-size: 12px; }
+  #event-filters #q { font-size: 16px; }
 }
 @media (max-height: 520px) {
   .folk-masthead .folk-cover { min-height: 72px; padding-block: 7px; }
@@ -173,7 +217,7 @@ body {
   <div class="folk-cover__copy">
     <p class="folk-cover__eyebrow">Música de raíz en España, Francia y Portugal</p>
     <h1>La agenda del <em>folk.</em></h1>
-    <p>Conciertos, bailes y encuentros de música tradicional, con especial atención al acordeón diatónico.</p>
+    <p>Conciertos, bailes y encuentros, con especial atención al acordeón diatónico.</p>
   </div>
 </header><nav class="tabs" aria-label="Vistas de la agenda">
   <button type="button" class="active" data-view="agenda" aria-controls="agenda" aria-pressed="true" onclick="view('agenda')"><span class="tab-icon" aria-hidden="true">☰</span> Agenda</button>
@@ -182,7 +226,20 @@ body {
   <button type="button" data-view="fuentes-sociales" aria-controls="fuentes-sociales" aria-pressed="false" aria-label="Redes sociales // Añadir evento" onclick="view('fuentes-sociales')"><span class="tab-icon" aria-hidden="true">↗</span> <span class="participation-label-full">Redes sociales // Añadir evento</span><span class="participation-label-short" aria-hidden="true">Redes // Añadir evento</span></button>
   <button type="button" data-view="contacto" aria-controls="contacto" aria-pressed="false" onclick="view('contacto')"><span class="tab-icon" aria-hidden="true">✉</span> Contacto</button>
 </nav>
-<div class="filters" id="event-filters"><input aria-label="Buscar eventos" id="q" placeholder="Buscar evento o localidad"><select aria-label="País" id="country"><option value="">Todos los países</option></select><select aria-label="Región" id="region"><option value="">Todas las regiones</option></select><select aria-label="Tipo de evento" id="type"><option value="">Todos los tipos</option></select><label><input type="checkbox" id="dia"> Solo diatónico</label></div>
+<div class="filters" id="event-filters" aria-label="Filtros de eventos">
+  <input type="search" aria-label="Buscar eventos" id="q" placeholder="Buscar evento o localidad">
+  <div class="filter-options">
+    <select aria-label="País" id="country"><option value="">País</option></select>
+    <select aria-label="Región" id="region"><option value="">Región</option></select>
+    <select aria-label="Tipo de evento" id="type"><option value="">Tipo</option></select>
+  </div>
+  <div class="quick-filters" role="group" aria-label="Filtros rápidos">
+    <button type="button" id="weekend" aria-pressed="false" aria-label="Este fin de semana">Fin de semana</button>
+    <button type="button" id="dia" aria-pressed="false">Diatónico</button>
+    <button type="button" data-quick-type="Baile" aria-pressed="false">Bailes</button>
+    <button type="button" data-quick-type="Festival" aria-pressed="false">Festivales</button>
+  </div>
+</div>
 </div>
 <p id="status" role="status" hidden></p><style>
 .participation-label-short { display: none; }
@@ -337,63 +394,144 @@ body {
     <img src="assets/baile-folk-contacto.webp" alt="Baile folk en una plaza de piedra al anochecer" width="1320" height="880" loading="lazy" decoding="async">
   </div>
 </section><style>
-/* Listado de la agenda. El calendario conserva su vista por día. */
-#agenda-table {
-  width: 100%;
-  table-layout: fixed;
-  border-collapse: collapse;
-  background: #fffaf069;
-  font: 400 12px/1.4 Arial, Helvetica, sans-serif;
+/* Agenda editorial y mapa. */
+:root {
+  --folk-title: #18382e;
+  --folk-panel: #fbf7ee;
+  --folk-stroke: #d7cebb;
 }
-#agenda-table col:nth-child(1) { width: 13%; }
-#agenda-table col:nth-child(2) { width: 51%; }
-#agenda-table col:nth-child(3) { width: 27%; }
-#agenda-table col:nth-child(4) { width: 9%; }
-#agenda-table th, #agenda-table td {
-  padding: 9px 8px;
-  text-align: left;
-  border-bottom: 1px solid #d4d8cf;
+.folk-panel {
+  background: var(--folk-panel);
+  border: 1px solid var(--folk-stroke);
+  border-radius: 13px;
+  padding: clamp(12px, 2.2vw, 28px);
 }
-#agenda-table th {
-  color: #435b4c;
-  font-size: 12px;
-  background: #f7f3eacc;
+.folk-panel h2 {
+  margin: 0 0 13px;
+  color: var(--folk-title);
+  font: 700 clamp(21px, 2.4vw, 36px)/1.12 Georgia, serif;
+  letter-spacing: -.035em;
 }
-#agenda-table tbody tr:nth-child(even) { background: #ffffff55; }
-#agenda-table h3 {
+#agenda:not([hidden]) { display: block; }
+.agenda-date-group {
+  display: grid;
+  grid-template-columns: clamp(74px, 9.5vw, 132px) minmax(0, 1fr);
+  border-top: 1px solid var(--folk-stroke);
+}
+.agenda-date {
+  margin: 0;
+  padding: 11px 8px 0 0;
+  color: var(--folk-title);
+  font: 400 12px/1.2 system-ui, sans-serif;
+}
+.agenda-date strong {
+  display: block;
+  font: 700 clamp(28px, 4vw, 48px)/.95 Georgia, serif;
+  letter-spacing: -.05em;
+  margin-bottom: 4px;
+}
+.agenda-date span { display: block; }
+.agenda-items, .map-events { list-style: none; margin: 0; padding: 0; }
+.agenda-items > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr) minmax(3.2rem, auto) auto;
+  align-items: center;
+  gap: 8px 16px;
+  min-height: 61px;
+  padding: 9px 0 9px 14px;
+  border-left: 1px solid var(--folk-stroke);
+}
+.agenda-items > li + li { border-top: 1px solid var(--folk-stroke); }
+.agenda-items h4 {
   margin: 0 0 3px;
-  font: 700 14px/1.3 Arial, Helvetica, sans-serif;
+  color: var(--folk-title);
+  font: 700 clamp(16px, 1.5vw, 21px)/1.12 Georgia, serif;
   overflow-wrap: anywhere;
 }
-#agenda-table time, #agenda-table .agenda-province {
-  color: #50665a;
-  font-size: 12px;
+.event-meta, .event-locality, .event-time { color: #4a6054; font-size: 12px; overflow-wrap: anywhere; }
+.event-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 7px; }
+.event-locality strong, .event-locality span { display: block; }
+.event-locality strong { color: var(--folk-title); font-size: 13px; }
+.event-badge {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #f5d6b3;
+  color: #28372d;
+  font-weight: 650;
 }
-#agenda-table .agenda-province { display: block; }
-#agenda-table .agenda-location { overflow-wrap: anywhere; }
-@media (max-width: 650px) {
-  #agenda-table, #agenda-table tbody { display: block; }
-  #agenda-table thead {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-  }
-  #agenda-table colgroup { display: none; }
-  #agenda-table tbody tr {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 5px 12px;
-    padding: 8px;
-    border-bottom: 1px solid #d4d8cf;
-  }
-  #agenda-table td { border: 0; padding: 0; }
-  #agenda-table td:nth-child(2) { grid-column: 1 / -1; }
-  #agenda-table td:nth-child(4) { align-self: end; }
+.event-link { white-space: nowrap; font-size: 13px; }
+.event-time { font-variant-numeric: tabular-nums; }
+.geo-layout { display: grid; grid-template-columns: minmax(230px, .7fr) minmax(0, 1.3fr); gap: 12px; }
+.geo-layout .folk-panel { padding: clamp(12px, 1.5vw, 20px); }
+.map-list-panel { min-width: 0; }
+#map-events {
+  max-height: clamp(225px, calc(100dvh - var(--folk-masthead-height, 190px) - 115px), 680px);
+  overflow: auto;
+  display: grid;
+  gap: 6px;
+  padding: 3px;
+}
+.map-event {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--folk-stroke);
+  border-radius: 9px;
+  padding: 6px 9px;
+}
+.map-event.is-selected { border-color: #648574; background: #e4ecdd; }
+.map-event button {
+  flex: 1;
+  background: transparent;
+  min-width: 0;
+  padding: 4px 0;
+  border: 0;
+  text-align: left;
+}
+.map-event button:hover strong { text-decoration: underline; }
+.map-event strong { display: block; font: 700 16px/1.15 Georgia, serif; overflow-wrap: anywhere; }
+.map-event button span { display: block; color: #435b4c; font-size: 12px; margin-top: 4px; }
+#map { height: clamp(260px, calc(100dvh - var(--folk-masthead-height, 190px) - 68px), 740px); background: #e6eadf; }
+.map-note { margin: 7px 0 0; font-size: 12px; color: #435b4c; }
+.map-pin {
+  display: grid;
+  place-items: center;
+  background: #23523f;
+  border: 2px solid #fff9ec;
+  color: #fff;
+  border-radius: 50%;
+  font: 700 12px/1 system-ui, sans-serif;
+  box-shadow: 0 1px 5px #1a402f66;
+}
+.map-pin.is-selected { background: #f0bf86; color: #203b32; border-color: #234634; }
+.map-popup h3 { margin: 0; font: 700 18px/1.2 Georgia, serif; }
+.map-popup p { margin: 4px 0; }
+.map-popup + .map-popup { border-top: 1px solid var(--folk-stroke); margin-top: 8px; padding-top: 8px; }
+.map-popup-stack { max-height: min(250px, 42vh); overflow-y: auto; }
+.geo-switch { display: none; }
+@media (max-width: 700px) {
+  .agenda-date-group { grid-template-columns: 58px minmax(0, 1fr); }
+  .agenda-items > li { grid-template-columns: minmax(0, 1fr) auto; gap: 3px 8px; padding-left: 9px; }
+  .agenda-items .event-title { grid-column: 1 / -1; }
+  .agenda-items .event-time { grid-column: 2; grid-row: 2; text-align: right; }
+  .agenda-items .event-link { grid-column: 2; grid-row: 3; text-align: right; align-self: end; }
+  .agenda-items .event-locality { grid-row: 2 / span 2; }
+  .geo-switch { display: flex; gap: 6px; margin: 0 0 8px; }
+  .geo-switch button { min-height: 40px; }
+  .geo-switch button[aria-pressed="true"] { background: #285640; color: #fff; }
+  .geo-layout { display: block; }
+  #geo[data-mobile-view="map"] #map-list-panel,
+  #geo[data-mobile-view="list"] #map-panel { display: none; }
+  #map-events { max-height: none; }
+  #map { height: max(235px, calc(100dvh - var(--folk-masthead-height, 240px) - 110px)); }
 }
 </style>
-<section id="agenda"></section><style>
+<section id="agenda" class="folk-panel" aria-labelledby="agenda-title">
+  <h2 id="agenda-title">Próximas citas</h2>
+  <div id="agenda-results"></div>
+</section>
+<style>
 .calendar-toolbar {
   display: flex;
   align-items: center;
@@ -452,7 +590,34 @@ body {
   </p>
   <div id="calendar"></div>
   <div id="day"></div>
-</section><section id="geo" hidden><div id="map"></div><p>Los marcadores pueden representar el municipio, no el recinto.</p></section><script>let events=[],map,layer,fitMap=true;const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function eventCountry(event) {
+</section>
+<section id="geo" hidden aria-labelledby="geo-title" data-mobile-view="map">
+  <div class="geo-switch" role="group" aria-label="Vista del mapa">
+    <button type="button" data-map-view="map" aria-controls="map-panel" aria-pressed="true">Mapa</button>
+    <button type="button" data-map-view="list" aria-controls="map-list-panel" aria-pressed="false">Listado</button>
+  </div>
+  <div class="geo-layout">
+    <div id="map-list-panel" class="folk-panel map-list-panel">
+      <h2 id="geo-title">Citas en el mapa</h2>
+      <p class="map-note" id="map-results-status" role="status"></p>
+      <ul id="map-events" class="map-events"></ul>
+    </div>
+    <div id="map-panel">
+      <div id="map" aria-label="Mapa de eventos"></div>
+      <p id="map-selection-status" class="map-note" role="status" hidden></p>
+      <p class="map-note">Los marcadores pueden indicar el municipio. El enlace de cada cita lleva a su fuente original.</p>
+    </div>
+  </div>
+</section>
+<script>
+let events = [];
+let activeView = 'agenda';
+let map, layer, selectedMapEvent, weekend;
+let fitMap = true;
+const mapViewport = window.matchMedia('(max-width: 700px)');
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function eventCountry(event) {
   return event.country || 'España';
 }
 function hasCountry(event) {
@@ -462,18 +627,36 @@ function updateRegions() {
   const selector = $('region');
   const current = selector.value;
   const regions = [...new Set(events.filter(hasCountry).map(event => event.region).filter(Boolean))];
-  selector.replaceChildren(new Option('Todas las regiones', ''));
+  selector.replaceChildren(new Option('Región', ''));
   for (const region of regions.sort((a, b) => a.localeCompare(b, 'es'))) selector.add(new Option(region, region));
   selector.value = regions.includes(current) ? current : '';
 }
+function normalizeSearch(value) {
+  return value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+}
+
 function filtered() {
-  const search = $('q').value.toLowerCase();
+  const search = normalizeSearch($('q').value.trim());
   return events.filter(event => hasCountry(event)
     && (!$('region').value || event.region === $('region').value)
     && (!$('type').value || event.type === $('type').value)
-    && (!$('dia').checked || event.diatonic)
-    && (!search || JSON.stringify(event).toLowerCase().includes(search)));
-}function eventIncludesDate(event, date) {
+    && (!filterPressed('dia') || event.diatonic)
+    && (!weekend || (event.date <= weekend.end && (event.end_date || event.date) >= weekend.start))
+    && (!search || normalizeSearch(JSON.stringify(event)).includes(search)));
+}
+
+function filterPressed(id) { return $(id).getAttribute('aria-pressed') === 'true'; }
+
+function weekendRange() {
+  const friday = new Date(submissionDate() + 'T12:00:00Z');
+  const weekday = (friday.getUTCDay() + 6) % 7;
+  friday.setUTCDate(friday.getUTCDate() + 4 - weekday);
+  const sunday = new Date(friday);
+  sunday.setUTCDate(sunday.getUTCDate() + 2);
+  return { start: friday.toISOString().slice(0, 10), end: sunday.toISOString().slice(0, 10) };
+}
+
+function eventIncludesDate(event, date) {
   return event.date <= date && date <= (event.end_date || event.date);
 }
 
@@ -484,7 +667,7 @@ function eventDateMarkup(event) {
     + '">' + esc(event.end_date) + '</time></span>';
 }
 
-function card(event, linkLabel = 'Página de referencia') {
+function card(event, linkLabel = 'Enlace') {
   const title = esc(event.title);
   const marker = event.diatonic ? ' · 🪗 Diatónico' : '';
   const linkName = linkLabel === 'Enlace' ? ' aria-label="Enlace: ' + title + '"' : '';
@@ -568,49 +751,181 @@ function renderSelectedDay(visibleEvents) {
     : '';
 }
 
+const agendaMonth = new Intl.DateTimeFormat('es-ES', { month: 'long', timeZone: 'UTC' });
+const shortDate = new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+
+function eventLink(event) {
+  return '<a class="event-link" target="_blank" rel="noopener" href="' + esc(event.url)
+    + '" aria-label="Enlace: ' + esc(event.title) + '">Enlace <span aria-hidden="true">↗︎</span></a>';
+}
+
 function agendaRow(event) {
   const title = esc(event.title);
-  const marker = event.diatonic ? ' · 🪗 Diatónico' : '';
-  const locality = esc(event.locality || 'Localidad sin confirmar');
-  const area = [event.province || (event.country ? event.region : ''), event.country].filter(Boolean).join(' · ');
-  const province = esc(area || 'Provincia sin confirmar');
-  return '<tr role="row"><td role="cell">' + eventDateMarkup(event)
-    + (event.time ? '<br>' + esc(event.time) : '') + '</td><td role="cell"><h3>' + title + '</h3>' + esc(event.type) + marker
-    + '</td><td role="cell" class="agenda-location"><strong>' + locality
-    + '</strong><span class="agenda-province">' + province + '</span>'
-    + (event.venue ? '<span class="agenda-venue">' + esc(event.venue) + '</span>' : '')
-    + '</td><td role="cell"><a target="_blank" rel="noopener" href="' + esc(event.url)
-    + '" aria-label="Enlace: ' + title + '">Enlace</a></td></tr>';
+  const marker = event.diatonic ? '<span class="event-badge">Diatónico</span>' : '';
+  const end = event.end_date && event.end_date !== event.date
+    ? '<span>Hasta el <time datetime="' + esc(event.end_date) + '">'
+      + shortDate.format(new Date(event.end_date + 'T12:00:00Z')) + '</time></span>'
+    : '';
+  const locality = esc(event.locality || event.city || 'Localidad sin confirmar');
+  const area = [event.province || event.region, event.country].filter(Boolean).join(' · ');
+  return '<li><div class="event-title"><h4>' + title + '</h4><div class="event-meta">'
+    + '<span>' + esc(event.type) + '</span>' + marker + end + '</div></div>'
+    + '<div class="event-locality"><strong>' + locality + '</strong>'
+    + (area ? '<span>' + esc(area) + '</span>' : '')
+    + (event.venue ? '<span>' + esc(event.venue) + '</span>' : '') + '</div>'
+    + '<span class="event-time">' + esc(event.time) + '</span>' + eventLink(event) + '</li>';
 }
 
 function renderAgenda(visibleEvents) {
-  $('agenda').innerHTML = visibleEvents.length
-    ? '<table id="agenda-table" role="table" aria-label="Listado de eventos">'
-      + '<colgroup><col><col><col><col></colgroup><thead role="rowgroup"><tr role="row">'
-      + '<th scope="col">Fecha</th><th scope="col">Evento</th><th scope="col">Localidad y provincia / país</th>'
-      + '<th scope="col">Enlace</th></tr></thead><tbody role="rowgroup">'
-      + visibleEvents.map(agendaRow).join('') + '</tbody></table>'
-    : 'No hay eventos con estos filtros.';
-}
-function render() {
-  const visibleEvents = filtered();
-  renderAgenda(visibleEvents);
-  renderCalendar(visibleEvents);
-  if (!layer) return;
-  layer.clearLayers();
-  const coordinates = [];
+  const days = new Map();
   for (const event of visibleEvents) {
-    if (!Number.isFinite(event.lat) || !Number.isFinite(event.lon)) continue;
-    const point = [event.lat, event.lon];
-    coordinates.push(point);
-    L.marker(point).bindPopup(card(event, 'Enlace')).addTo(layer);
+    if (!days.has(event.date)) days.set(event.date, []);
+    days.get(event.date).push(event);
   }
-  if (fitMap && coordinates.length && !$('geo').hidden) {
-    map.fitBounds(coordinates, { padding: [24, 24], maxZoom: 9 });
+  $('agenda-results').innerHTML = [...days].map(([date, items]) => {
+    const month = agendaMonth.format(new Date(date + 'T12:00:00Z'));
+    return '<section class="agenda-date-group" aria-labelledby="date-' + esc(date) + '">'
+      + '<h3 class="agenda-date" id="date-' + esc(date) + '"><time datetime="' + esc(date) + '">'
+      + '<strong>' + Number(date.slice(-2)) + '</strong><span>' + month + '</span><span>' + esc(date.slice(0, 4))
+      + '</span></time></h3><ul class="agenda-items">' + items.map(agendaRow).join('') + '</ul></section>';
+  }).join('') || '<p role="status">No hay eventos con estos filtros.</p>';
+}
+
+const markerByEvent = new Map();
+const rowByEvent = new Map();
+
+function mapCanShow(event) {
+  return Number.isFinite(event.lat) && Math.abs(event.lat) <= 90
+    && Number.isFinite(event.lon) && Math.abs(event.lon) <= 180;
+}
+
+function mobileMapView(view) {
+  $('geo').dataset.mobileView = view;
+  document.querySelectorAll('[data-map-view]').forEach(button => {
+    button.setAttribute('aria-pressed', String(button.dataset.mapView === view));
+  });
+}
+
+function updateMapSelection(event, revealRow = false) {
+  const previous = selectedMapEvent;
+  selectedMapEvent = event;
+  for (const item of new Set([previous, event])) {
+    const isSelected = !!item && item === event;
+    const row = rowByEvent.get(item);
+    row?.classList.toggle('is-selected', isSelected);
+    row?.querySelector('button').setAttribute('aria-pressed', String(isSelected));
+    markerByEvent.get(item)?.getElement()?.classList.toggle('is-selected', isSelected);
+  }
+  if (revealRow) {
+    const row = rowByEvent.get(event);
+    const list = $('map-events');
+    if (row) {
+      const rowBounds = row.getBoundingClientRect();
+      const bounds = list.getBoundingClientRect();
+      if (rowBounds.bottom > bounds.bottom || rowBounds.top < bounds.top) {
+        list.scrollTop += rowBounds.top - bounds.top;
+      }
+    }
+  }
+}
+
+function mapPopup(event) {
+  return '<div class="map-popup"><h3>' + esc(event.title) + '</h3><p>'
+    + shortDate.format(new Date(event.date + 'T12:00:00Z')) + (event.time ? ' · ' + esc(event.time) : '')
+    + ' · ' + esc(event.locality || event.city) + '</p>' + eventLink(event) + '</div>';
+}
+
+function showMapEvent(event) {
+  const changePanel = mapViewport.matches && $('geo').dataset.mobileView === 'list';
+  if (changePanel) {
+    mobileMapView('map');
+    document.querySelector('[data-map-view="map"]').focus({ preventScroll: true });
+    map?.invalidateSize();
+    if (fitMap) renderMapMarkers();
+  }
+  updateMapSelection(event);
+  const marker = markerByEvent.get(event);
+  if (!marker) return;
+  map.setView(marker.getLatLng(), Math.max(map.getZoom(), 9), { animate: false });
+  marker.setPopupContent(mapPopup(event)).openPopup();
+}
+
+function renderMapList(visibleEvents) {
+  rowByEvent.clear();
+  const list = $('map-events');
+  const rows = visibleEvents.map(event => {
+    const li = document.createElement('li');
+    li.className = 'map-event';
+    li.innerHTML = '<button type="button" aria-pressed="false"><strong>' + esc(event.title)
+      + '</strong><span>' + shortDate.format(new Date(event.date + 'T12:00:00Z')) + ' · '
+      + esc(event.locality || event.city) + '</span></button>' + eventLink(event);
+    li.querySelector('button').addEventListener('click', () => showMapEvent(event));
+    rowByEvent.set(event, li);
+    return li;
+  });
+  list.replaceChildren(...rows);
+}
+
+function renderMapMarkers() {
+  if (!map || (mapViewport.matches && $('geo').dataset.mobileView === 'list')) return;
+  layer.clearLayers();
+  markerByEvent.clear();
+  const groups = new Map();
+  for (const event of rowByEvent.keys()) {
+    const key = event.lat + ',' + event.lon;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(event);
+  }
+  const points = [];
+  for (const group of groups.values()) {
+    const point = [group[0].lat, group[0].lon];
+    points.push(point);
+    const count = group.length;
+    const label = count === 1 ? group[0].title : count + ' eventos en ' + (group[0].locality || group[0].city);
+    const marker = L.marker(point, {
+      icon: L.divIcon({ className: 'map-pin', iconSize: [27, 27], html: String(count) }),
+      title: label,
+      alt: label,
+    }).bindPopup('').addTo(layer);
+    marker.on('click', () => {
+      updateMapSelection(count === 1 ? group[0] : undefined, count === 1);
+      const content = group.map(mapPopup).join('');
+      marker.setPopupContent('<div class="map-popup-stack">' + content + '</div>');
+    });
+    for (const event of group) markerByEvent.set(event, marker);
+  }
+  if (fitMap && points.length) {
+    map.fitBounds(points, { padding: [24, 24], maxZoom: 9 });
     fitMap = false;
   }
+  updateMapSelection(selectedMapEvent);
 }
-function view(activeView) {
+
+function renderGeo(visibleEvents) {
+  const mappable = visibleEvents.filter(mapCanShow);
+  if (!mappable.includes(selectedMapEvent)) updateMapSelection(undefined);
+  renderMapList(mappable);
+  const missing = visibleEvents.length - mappable.length;
+  const count = mappable.length === 1 ? '1 cita localizada.' : mappable.length + ' citas localizadas.';
+  const remainder = missing ? ' Sin marcador: ' + missing + '. Puedes consultarlas en la agenda.' : '';
+  $('map-results-status').textContent = count + remainder;
+  const status = $('map-selection-status');
+  status.textContent = !map ? 'El mapa no ha podido cargarse. Puedes consultar el listado.'
+    : !mappable.length ? 'No hay citas con coordenadas para estos filtros.' : '';
+  status.hidden = !status.textContent;
+  renderMapMarkers();
+  updateMapSelection(selectedMapEvent);
+}
+
+function render() {
+  const visibleEvents = filtered();
+  if (activeView === 'agenda') renderAgenda(visibleEvents);
+  if (activeView === 'cal') renderCalendar(visibleEvents);
+  if (activeView === 'geo') renderGeo(visibleEvents);
+}
+
+function view(nextView) {
+  activeView = nextView;
   for (const button of document.querySelectorAll('nav.tabs [data-view]')) {
     const isActive = button.dataset.view === activeView;
     button.classList.toggle('active', isActive);
@@ -619,15 +934,35 @@ function view(activeView) {
   }
   $('event-filters').hidden = activeView === 'fuentes-sociales' || activeView === 'contacto';
   if (activeView === 'geo') {
-    if (!map) {
+    if (!map && typeof L !== 'undefined') {
       map = L.map('map').setView([43, -2], 5);
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '© OpenStreetMap contributors' }).addTo(map);
       layer = L.layerGroup().addTo(map);
     }
-    map.invalidateSize();
+    map?.invalidateSize();
   }
   render();
 }
+
+for (const button of document.querySelectorAll('[data-map-view]')) {
+  button.addEventListener('click', () => {
+    mobileMapView(button.dataset.mapView);
+    if (button.dataset.mapView === 'map') {
+      map?.invalidateSize();
+      renderMapMarkers();
+      if (selectedMapEvent) showMapEvent(selectedMapEvent);
+    }
+  });
+}
+mapViewport.addEventListener('change', () => {
+  if (activeView === 'geo') {
+    map?.invalidateSize();
+    renderMapMarkers();
+    if (selectedMapEvent && (!mapViewport.matches || $('geo').dataset.mobileView === 'map')) {
+      showMapEvent(selectedMapEvent);
+    }
+  }
+});
 const masthead = document.querySelector('.folk-masthead');
 if ('ResizeObserver' in window) {
   new ResizeObserver(() => {
@@ -739,16 +1074,45 @@ $('prev-month').onclick = () => changeCalendarMonth(-1);
 $('next-month').onclick = () => changeCalendarMonth(1);
 $('month').oninput = () => setCalendarMonth($('month').value);
 $('month').onchange = () => { $('month').value = calendarMonth; };
-const calendarFilterFields = ['q', 'region', 'type'];
-for (const id of [...calendarFilterFields, 'dia']) $(id).oninput = render;
-$('country').oninput = () => {
-  updateRegions();
+const filterFields = ['q', 'region', 'type'];
+const quickTypes = document.querySelectorAll('[data-quick-type]');
+function applyFilters() {
+  for (const button of quickTypes) {
+    button.setAttribute('aria-pressed', String($('type').value === button.dataset.quickType));
+  }
   fitMap = true;
   render();
+}
+for (const id of filterFields) $(id).oninput = applyFilters;
+$('country').oninput = () => {
+  updateRegions();
+  applyFilters();
 };
+$('dia').onclick = () => {
+  $('dia').setAttribute('aria-pressed', String(!filterPressed('dia')));
+  applyFilters();
+};
+$('weekend').onclick = () => {
+  weekend = weekend ? undefined : weekendRange();
+  $('weekend').setAttribute('aria-pressed', String(!!weekend));
+  if (weekend && activeView === 'cal') {
+    calendarMonth = weekend.start.slice(0, 7);
+    $('month').value = calendarMonth;
+    selectedCalendarDate = undefined;
+  }
+  applyFilters();
+};
+for (const button of quickTypes) {
+  button.onclick = () => {
+    const type = button.dataset.quickType;
+    $('type').value = $('type').value === type ? '' : type;
+    applyFilters();
+  };
+}
 $('clear-calendar-filters').onclick = () => {
-  for (const id of [...calendarFilterFields, 'country']) $(id).value = '';
-  $('dia').checked = false;
+  for (const id of [...filterFields, 'country']) $(id).value = '';
+  for (const id of ['dia', 'weekend']) $(id).setAttribute('aria-pressed', 'false');
+  weekend = undefined;
   $('country').oninput();
   $('q').focus();
 };
@@ -780,7 +1144,8 @@ fetch('events.json?schema=3', { cache: 'no-cache' })
       $('country').add(new Option(country, country));
     }
     updateRegions();
-    for (const type of [...new Set(events.map(event => event.type))].sort()) $('type').add(new Option(type, type));
+    const types = new Set([...events.map(event => event.type), ...Array.from(quickTypes, button => button.dataset.quickType)]);
+    for (const type of [...types].sort()) $('type').add(new Option(type, type));
     render();
   })
   .catch(() => {
