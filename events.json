@@ -825,6 +825,20 @@
     },
     {
       "date": "2026-12-20",
+      "title": "Grupo de concertinas da Casa do Povo de Corroios · Aldeia Natal",
+      "city": "Seixal",
+      "locality": "Seixal",
+      "region": "Setúbal",
+      "province": "Setúbal",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.cm-seixal.pt/aldeia-natal-do-seixal/2026/animacao-de-palco",
+      "country": "Portugal",
+      "time": "14:30",
+      "venue": "Praça Mártires da Liberdade"
+    },
+    {
+      "date": "2026-12-20",
       "title": "Fest Deiz à Ploemel",
       "city": "Ploemel",
       "locality": "Ploemel",
@@ -840,20 +854,6 @@
       "country": "Francia",
       "venue": "Salle du Groez Ven",
       "time": "14:30"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Grupo de concertinas da Casa do Povo de Corroios · Aldeia Natal",
-      "city": "Seixal",
-      "locality": "Seixal",
-      "region": "Setúbal",
-      "province": "Setúbal",
-      "type": "Concierto",
-      "diatonic": true,
-      "url": "https://www.cm-seixal.pt/aldeia-natal-do-seixal/2026/animacao-de-palco",
-      "country": "Portugal",
-      "time": "14:30",
-      "venue": "Praça Mártires da Liberdade"
     },
     {
       "date": "2026-12-20",
@@ -1932,6 +1932,20 @@
     },
     {
       "date": "2027-01-09",
+      "title": "Cantar as Janeiras 2027",
+      "city": "Arrentela",
+      "locality": "Arrentela",
+      "region": "Setúbal",
+      "province": "Setúbal",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.cm-seixal.pt/evento/cantar-janeiras-2027",
+      "country": "Portugal",
+      "time": "14:00",
+      "venue": "Quinta da Fidalga"
+    },
+    {
+      "date": "2027-01-09",
       "title": "Stage de Branle d'Ossau et Congo de Captieux",
       "city": "Ahetze",
       "locality": "Ahetze",
@@ -1946,20 +1960,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "14:00"
-    },
-    {
-      "date": "2027-01-09",
-      "title": "Cantar as Janeiras 2027",
-      "city": "Arrentela",
-      "locality": "Arrentela",
-      "region": "Setúbal",
-      "province": "Setúbal",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://www.cm-seixal.pt/evento/cantar-janeiras-2027",
-      "country": "Portugal",
-      "time": "14:00",
-      "venue": "Quinta da Fidalga"
     },
     {
       "date": "2027-01-09",
@@ -3123,6 +3123,20 @@
     },
     {
       "date": "2027-02-06",
+      "title": "Bal trad de la Narse · Trio Hydda et Duo Geoffray-Portefaix",
+      "city": "Valuéjols",
+      "locality": "Valuéjols",
+      "region": "Auvergne-Rhône-Alpes",
+      "province": "Cantal",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://amta.fr/events/bal-trad-de-la-narse",
+      "country": "Francia",
+      "time": "20:30",
+      "venue": "Salle des fêtes"
+    },
+    {
+      "date": "2027-02-06",
       "title": "bal trad",
       "city": "Bordes",
       "locality": "Bordes",
@@ -3137,20 +3151,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "20:30"
-    },
-    {
-      "date": "2027-02-06",
-      "title": "Bal trad de la Narse · Trio Hydda et Duo Geoffray-Portefaix",
-      "city": "Valuéjols",
-      "locality": "Valuéjols",
-      "region": "Auvergne-Rhône-Alpes",
-      "province": "Cantal",
-      "type": "Baile",
-      "diatonic": true,
-      "url": "https://amta.fr/events/bal-trad-de-la-narse",
-      "country": "Francia",
-      "time": "20:30",
-      "venue": "Salle des fêtes"
     },
     {
       "date": "2027-02-06",
@@ -3625,6 +3625,20 @@
     },
     {
       "date": "2027-02-27",
+      "title": "Bal d’hiver du CdMDT 15 · Clume, Ttun et Duo Étienne",
+      "city": "Coltines",
+      "locality": "Coltines",
+      "region": "Auvergne-Rhône-Alpes",
+      "province": "Cantal",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://amta.fr/events/stage-et-bal-dhiver-du-cdmdt-15",
+      "country": "Francia",
+      "time": "20:30",
+      "venue": "Foyer rural de Coltines"
+    },
+    {
+      "date": "2027-02-27",
       "title": "Le Bal Valentin 2027",
       "city": "Ornolac-Ussat-les-Bains",
       "locality": "Ornolac-Ussat-les-Bains",
@@ -3639,20 +3653,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "20:30"
-    },
-    {
-      "date": "2027-02-27",
-      "title": "Bal d’hiver du CdMDT 15 · Clume, Ttun et Duo Étienne",
-      "city": "Coltines",
-      "locality": "Coltines",
-      "region": "Auvergne-Rhône-Alpes",
-      "province": "Cantal",
-      "type": "Baile",
-      "diatonic": true,
-      "url": "https://amta.fr/events/stage-et-bal-dhiver-du-cdmdt-15",
-      "country": "Francia",
-      "time": "20:30",
-      "venue": "Foyer rural de Coltines"
     },
     {
       "date": "2027-02-27",
@@ -5423,6 +5423,19 @@
     },
     {
       "date": "2027-07-23",
+      "title": "Le Grand Bal de l’Europe 2027",
+      "city": "Gennetines",
+      "locality": "Gennetines",
+      "region": "Auvergne-Rhône-Alpes",
+      "province": "Allier",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.gennetines.org/en/2026/11/les-prochaines-rencontres-a-gennetines/",
+      "country": "Francia",
+      "end_date": "2027-08-06"
+    },
+    {
+      "date": "2027-07-23",
       "title": "Nazioarteko Folklore Jaialdia Portugalete",
       "city": "Portugalete",
       "locality": "Portugalete",
@@ -5436,19 +5449,6 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-07-31"
-    },
-    {
-      "date": "2027-07-23",
-      "title": "Le Grand Bal de l’Europe 2027",
-      "city": "Gennetines",
-      "locality": "Gennetines",
-      "region": "Auvergne-Rhône-Alpes",
-      "province": "Allier",
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://www.gennetines.org/en/2026/11/les-prochaines-rencontres-a-gennetines/",
-      "country": "Francia",
-      "end_date": "2027-08-06"
     },
     {
       "date": "2027-07-28",
@@ -5544,6 +5544,18 @@
     },
     {
       "date": "2027-08-16",
+      "title": "45è Ésdansa · Festival de dansa d’arrel tradicional",
+      "city": "Les Preses",
+      "locality": "Les Preses",
+      "region": "Cataluña",
+      "province": "Girona",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://esdansa.cat/",
+      "end_date": "2027-08-22"
+    },
+    {
+      "date": "2027-08-16",
       "title": "Festival Internacional de Música y Danza Popular de Avilés",
       "city": "Avilés",
       "locality": "Avilés",
@@ -5557,18 +5569,6 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-08-21"
-    },
-    {
-      "date": "2027-08-16",
-      "title": "45è Ésdansa · Festival de dansa d’arrel tradicional",
-      "city": "Les Preses",
-      "locality": "Les Preses",
-      "region": "Cataluña",
-      "province": "Girona",
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://esdansa.cat/",
-      "end_date": "2027-08-22"
     },
     {
       "date": "2027-08-18",
