@@ -480,6 +480,7 @@ body {
   border-radius: 9px;
   padding: 6px 9px;
 }
+.map-event[hidden] { display: none; }
 .map-event.is-selected { border-color: #648574; background: #e4ecdd; }
 .map-event button {
   flex: 1;
@@ -793,6 +794,32 @@ function renderAgenda(visibleEvents) {
 
 const markerByEvent = new Map();
 const rowByEvent = new Map();
+let mapBounds, mapUnmappedCount = 0;
+
+function mapPanelVisible() {
+  return activeView === 'geo' && (!mapViewport.matches || $('geo').dataset.mobileView === 'map');
+}
+
+function syncMapList() {
+  if (activeView !== 'geo') return;
+  if (map && mapPanelVisible() && map.getSize().x && map.getSize().y) mapBounds = map.getBounds();
+
+  let shown = 0;
+  for (const [event, row] of rowByEvent) {
+    row.hidden = !!mapBounds && !mapBounds.contains([event.lat, event.lon]);
+    if (!row.hidden) shown++;
+  }
+  if (rowByEvent.get(selectedMapEvent)?.hidden) {
+    map.closePopup();
+    updateMapSelection(undefined);
+  }
+  const count = !map ? shown + ' citas con ubicación.'
+    : !shown ? 'No hay citas en la zona visible.'
+      : shown === 1 ? '1 cita en la zona visible.' : shown + ' citas en la zona visible.';
+  const status = $('map-results-status');
+  const message = count + (mapUnmappedCount ? ' Sin marcador: ' + mapUnmappedCount + '. Consulta la agenda.' : '');
+  if (status.textContent !== message) status.textContent = message;
+}
 
 function mapCanShow(event) {
   return Number.isFinite(event.lat) && Math.abs(event.lat) <= 90
@@ -841,7 +868,7 @@ function showMapEvent(event) {
     mobileMapView('map');
     document.querySelector('[data-map-view="map"]').focus({ preventScroll: true });
     map?.invalidateSize();
-    if (fitMap) renderMapMarkers();
+    renderMapMarkers();
   }
   updateMapSelection(event);
   const marker = markerByEvent.get(event);
@@ -867,7 +894,7 @@ function renderMapList(visibleEvents) {
 }
 
 function renderMapMarkers() {
-  if (!map || (mapViewport.matches && $('geo').dataset.mobileView === 'list')) return;
+  if (!map || !mapPanelVisible()) return;
   layer.clearLayers();
   markerByEvent.clear();
   const groups = new Map();
@@ -895,7 +922,7 @@ function renderMapMarkers() {
     for (const event of group) markerByEvent.set(event, marker);
   }
   if (fitMap && points.length) {
-    map.fitBounds(points, { padding: [24, 24], maxZoom: 9 });
+    map.fitBounds(points, { padding: [24, 24], maxZoom: 9, animate: false });
     fitMap = false;
   }
   updateMapSelection(selectedMapEvent);
@@ -905,15 +932,13 @@ function renderGeo(visibleEvents) {
   const mappable = visibleEvents.filter(mapCanShow);
   if (!mappable.includes(selectedMapEvent)) updateMapSelection(undefined);
   renderMapList(mappable);
-  const missing = visibleEvents.length - mappable.length;
-  const count = mappable.length === 1 ? '1 cita localizada.' : mappable.length + ' citas localizadas.';
-  const remainder = missing ? ' Sin marcador: ' + missing + '. Puedes consultarlas en la agenda.' : '';
-  $('map-results-status').textContent = count + remainder;
+  mapUnmappedCount = visibleEvents.length - mappable.length;
   const status = $('map-selection-status');
   status.textContent = !map ? 'El mapa no ha podido cargarse. Puedes consultar el listado.'
     : !mappable.length ? 'No hay citas con coordenadas para estos filtros.' : '';
   status.hidden = !status.textContent;
   renderMapMarkers();
+  syncMapList();
   updateMapSelection(selectedMapEvent);
 }
 
@@ -938,8 +963,9 @@ function view(nextView) {
       map = L.map('map').setView([43, -2], 5);
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '© OpenStreetMap contributors' }).addTo(map);
       layer = L.layerGroup().addTo(map);
+      map.on('moveend resize', syncMapList);
     }
-    map?.invalidateSize();
+    if (mapPanelVisible()) map?.invalidateSize();
   }
   render();
 }
@@ -950,18 +976,16 @@ for (const button of document.querySelectorAll('[data-map-view]')) {
     if (button.dataset.mapView === 'map') {
       map?.invalidateSize();
       renderMapMarkers();
+      syncMapList();
       if (selectedMapEvent) showMapEvent(selectedMapEvent);
     }
   });
 }
 mapViewport.addEventListener('change', () => {
-  if (activeView === 'geo') {
-    map?.invalidateSize();
-    renderMapMarkers();
-    if (selectedMapEvent && (!mapViewport.matches || $('geo').dataset.mobileView === 'map')) {
-      showMapEvent(selectedMapEvent);
-    }
-  }
+  if (!mapPanelVisible()) return;
+  map?.invalidateSize();
+  renderMapMarkers();
+  syncMapList();
 });
 const masthead = document.querySelector('.folk-masthead');
 if ('ResizeObserver' in window) {
@@ -971,7 +995,7 @@ if ('ResizeObserver' in window) {
     const pageStyle = document.documentElement.style;
     pageStyle.setProperty('--folk-masthead-height', height + 'px');
     pageStyle.scrollPaddingTop = (height + 8) + 'px';
-    if (map && !$('geo').hidden) map.invalidateSize();
+    if (map && mapPanelVisible()) map.invalidateSize();
   }).observe(masthead);
 }
 
@@ -1080,7 +1104,7 @@ function applyFilters() {
   for (const button of quickTypes) {
     button.setAttribute('aria-pressed', String($('type').value === button.dataset.quickType));
   }
-  fitMap = true;
+  if (activeView !== 'geo') fitMap = true;
   render();
 }
 for (const id of filterFields) $(id).oninput = applyFilters;
