@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "events": [
     {
       "date": "2026-12-13",
@@ -530,6 +530,19 @@
     },
     {
       "date": "2026-12-18",
+      "title": "Quico el Célio, el Noi i el Mut de Ferreries · Lo Misteri de Nadal",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.tradicionarius.cat/ca/quico-el-celio_-el-noi-i-el-mut-de-ferreries-i-nadal-al-cat/programacio/2098",
+      "venue": "CAT Tradicionàrius",
+      "time": "20:30"
+    },
+    {
+      "date": "2026-12-18",
       "title": "Fest Noz à Le Rheu",
       "city": "Le Rheu",
       "locality": "Le Rheu",
@@ -830,6 +843,19 @@
     },
     {
       "date": "2026-12-19",
+      "title": "SÜNE · Kutxa Fundazioa Kluba",
+      "city": "Donostia / San Sebastián",
+      "locality": "Donostia / San Sebastián",
+      "region": "País Vasco",
+      "province": "Gipuzkoa",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026111805190297/es_def/index.shtml",
+      "venue": "Kutxa Fundazioa Kluba · Tabakalera",
+      "time": "20:00"
+    },
+    {
+      "date": "2026-12-19",
       "title": "Concert de Noël Arbéost",
       "city": "Arbéost",
       "locality": "Arbéost",
@@ -843,6 +869,19 @@
       "feed": "fr-pyr",
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
+      "time": "20:30"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Els Quatrevents · Nadal a Quatrevents",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://quedeque.barcelona/agenda/els-quatrevents-circuit-folc-2026-trad-tardor26-nadal-quatrevents-dautoedicio-els",
+      "venue": "CAT Tradicionàrius",
       "time": "20:30"
     },
     {
@@ -1042,6 +1081,18 @@
     },
     {
       "date": "2026-12-21",
+      "title": "María do Ceo · Entradiñas de Aninovo",
+      "city": "Poio",
+      "locality": "Poio",
+      "region": "Galicia",
+      "province": "Pontevedra",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.depo.gal/es/web/edepo/detalle-axenda/-/evento/Actividades/entradinas-de-aninovo-maria-do-ceo-poio",
+      "venue": "Mosteiro de San Xoán de Poio"
+    },
+    {
+      "date": "2026-12-21",
       "title": "Concert à Ploemeur",
       "city": "Ploemeur",
       "locality": "Ploemeur",
@@ -1163,6 +1214,58 @@
       "time": "21:00"
     },
     {
+      "date": "2026-12-24",
+      "title": "Cant de la Sibil·la a la Catedral de Barcelona",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://guia.barcelona.cat/es/detall/cant-de-la-sibil-la-i-missa-del-gall-a-la-catedral-de-barcelona_99400029851.html",
+      "venue": "Catedral de Barcelona",
+      "time": "22:30"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Cant de la Sibil·la a la Catedral de Tarragona",
+      "city": "Tarragona",
+      "locality": "Tarragona",
+      "region": "Cataluña",
+      "province": "Tarragona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.tarragona.cat/cultura/agenda/2026/nd26/el-cant-de-la-sibil-la/",
+      "venue": "Catedral de Tarragona",
+      "time": "23:00"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Concert de nadales · Cor Madrigalista",
+      "city": "Mataró",
+      "locality": "Mataró",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.culturamataro.cat/agenda-cultura/2026-concert-de-nadal-cor-madrigalista",
+      "venue": "Parròquia de Sant Josep",
+      "time": "20:00"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Concert de Sardanes de Nadal · Cobla Sant Jordi",
+      "city": "Terrassa",
+      "locality": "Terrassa",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://terrassanadal.terrassa.cat/esdeveniment/concert-de-sardanes-de-nadal-cobla-sant-jordi-ciutat-de-barcelona/",
+      "venue": "Auditori de Terrassa",
+      "time": "20:30"
+    },
+    {
       "date": "2026-12-26",
       "title": "Yende · Folk de Invierno",
       "city": "Ruiloba",
@@ -1175,6 +1278,19 @@
       "region": "Cantabria",
       "lat": 43.3809,
       "lon": -4.2521
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Ballada de Sardanes de Sant Esteve · Cobla Jovenívola de Sabadell",
+      "city": "Santa Perpètua de Mogoda",
+      "locality": "Santa Perpètua de Mogoda",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.staperpetua.cat/actualitat/agenda/ballada-de-sardanes-de-sant-esteve-2026.html",
+      "venue": "Plaça Francesc Macià",
+      "time": "11:30"
     },
     {
       "date": "2026-12-26",
@@ -1229,6 +1345,19 @@
       "country": "Portugal",
       "venue": "Sintra",
       "time": "18:00"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Uxía Senlle · Será por flores",
+      "city": "Mos",
+      "locality": "Mos",
+      "region": "Galicia",
+      "province": "Pontevedra",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.depo.gal/es/web/edepo/detalle-axenda/-/evento/Actividades/entradinas-de-aninovo-sera-por-flores-uxia-senlle",
+      "venue": "Auditorio del Centro Dotacional de Torroso",
+      "time": "19:00"
     },
     {
       "date": "2026-12-26",
@@ -1289,6 +1418,19 @@
     },
     {
       "date": "2026-12-27",
+      "title": "Ballada de sardanes nadalenques · La Principal de la Bisbal",
+      "city": "Girona",
+      "locality": "Girona",
+      "region": "Cataluña",
+      "province": "Girona",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://web.girona.cat/documents/d/guest/programa-nadal-26-27#page=10",
+      "venue": "Plaça del Vi",
+      "time": "11:00"
+    },
+    {
+      "date": "2026-12-27",
       "title": "Fest Deiz à Bourbriac",
       "city": "Bourbriac",
       "locality": "Bourbriac",
@@ -1343,6 +1485,32 @@
     },
     {
       "date": "2026-12-27",
+      "title": "La xerinola de Nadal",
+      "city": "Olot",
+      "locality": "Olot",
+      "region": "Cataluña",
+      "province": "Girona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.olotcultura.cat/agenda/acte/la-xerinola-de-nadal/",
+      "venue": "Sala El Torín",
+      "time": "18:00"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Anna Roig i Carles Belda · Passar-la bé",
+      "city": "La Selva del Camp",
+      "locality": "La Selva del Camp",
+      "region": "Cataluña",
+      "province": "Tarragona",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.animat.cat/esdeveniments/elclub_26-carles-belda-i-anna-roig%E2%80%89/",
+      "venue": "Ca Flassada",
+      "time": "18:30"
+    },
+    {
+      "date": "2026-12-27",
       "title": "Carlos Núñez",
       "city": "Zaragoza",
       "venue": "Teatro de las Esquinas",
@@ -1355,6 +1523,19 @@
       "region": "Aragón",
       "lat": 41.6562,
       "lon": -0.8773
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Festradi · Nit de folk amb Calcetes Tradis, Folkugat i Eskamot",
+      "city": "Sant Cugat del Vallès",
+      "locality": "Sant Cugat del Vallès",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.cugat.cat/agenda/quinto-de-nadal-nit-de-folk-i-cultura-popular-2/",
+      "venue": "Pavelló II de la ZEM Rambla del Celler",
+      "time": "22:00"
     },
     {
       "date": "2026-12-28",
@@ -1533,6 +1714,19 @@
       "time": "19:00"
     },
     {
+      "date": "2027-01-02",
+      "title": "Os reis seguen a estrela · Loli Crespo e Luis Santana",
+      "city": "Cerdedo-Cotobade",
+      "locality": "Cerdedo-Cotobade",
+      "region": "Galicia",
+      "province": "Pontevedra",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.depo.gal/gl/w/noticia-entradinas-de-aninovo-2026-2027-04-12-2026",
+      "venue": "Auditorio municipal de Cerdedo",
+      "time": "19:30"
+    },
+    {
       "date": "2027-01-03",
       "title": "Yende · Folk de Invierno",
       "city": "Terán",
@@ -1545,6 +1739,19 @@
       "region": "Cantabria",
       "lat": 43.2266,
       "lon": -4.3015
+    },
+    {
+      "date": "2027-01-03",
+      "title": "Coral Polifónica Queixumes do Hío · Entradiñas de Aninovo",
+      "city": "Cangas",
+      "locality": "Cangas",
+      "region": "Galicia",
+      "province": "Pontevedra",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.depo.gal/gl/w/noticia-entradinas-de-aninovo-2026-2027-04-12-2026",
+      "venue": "Excolexiada de Santiago de Cangas",
+      "time": "12:00"
     },
     {
       "date": "2027-01-03",
@@ -2143,6 +2350,20 @@
     },
     {
       "date": "2027-01-16",
+      "title": "Stage d’accordéon diatonique · Musiques du Quercy avec Mickaël Vidal",
+      "city": "Toulouse",
+      "locality": "Toulouse",
+      "region": "Occitanie",
+      "province": "Haute-Garonne",
+      "type": "Taller",
+      "diatonic": true,
+      "url": "https://www.comdt.org/evenement/accordeon-diatonique-2/",
+      "venue": "COMDT",
+      "end_date": "2027-01-17",
+      "country": "Francia"
+    },
+    {
+      "date": "2027-01-16",
       "title": "Stage de Fandango",
       "city": "Ahetze",
       "locality": "Ahetze",
@@ -2454,6 +2675,18 @@
       "province": "Barcelona",
       "lat": 41.5558021,
       "lon": 2.1023369
+    },
+    {
+      "date": "2027-01-27",
+      "title": "Loratzen · Banda Municipal de Txistularis de Bilbao",
+      "city": "Bilbao",
+      "locality": "Bilbao",
+      "region": "País Vasco",
+      "province": "Bizkaia",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.kulturklik.euskadi.eus/evento/2027/01/27/banda-municipal-de-txistularis-de-bilbao-loratzen-/webkklik00-detalle/es/",
+      "venue": "Palacio Euskalduna · Hall II"
     },
     {
       "date": "2027-01-29",
@@ -3271,6 +3504,19 @@
       "province": "Barcelona",
       "lat": 41.5558021,
       "lon": 2.1023369
+    },
+    {
+      "date": "2027-02-25",
+      "title": "16è Rubrifolkum · Festival de música d’arrel",
+      "city": "Sant Boi de Llobregat",
+      "locality": "Sant Boi de Llobregat",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://tickety.es/event/abonament-rubrifolkum-2027",
+      "venue": "Cal Ninyo",
+      "end_date": "2027-02-27"
     },
     {
       "date": "2027-02-26",
