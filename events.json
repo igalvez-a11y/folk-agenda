@@ -843,6 +843,20 @@
     },
     {
       "date": "2026-12-20",
+      "title": "Grupo de concertinas da Casa do Povo de Corroios · Aldeia Natal",
+      "city": "Seixal",
+      "locality": "Seixal",
+      "region": "Setúbal",
+      "province": "Setúbal",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.cm-seixal.pt/aldeia-natal-do-seixal/2026/animacao-de-palco",
+      "country": "Portugal",
+      "time": "14:30",
+      "venue": "Praça Mártires da Liberdade"
+    },
+    {
+      "date": "2026-12-20",
       "title": "Fest Deiz à Paimpol",
       "city": "Paimpol",
       "locality": "Paimpol",
@@ -1013,6 +1027,19 @@
       "feed": "eus",
       "source": "Kulturklik",
       "venue": "Conservatorio de Música Jesús Guridi"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Cançons de Nadal i esperança · Duet Ítaca",
+      "city": "Mataró",
+      "locality": "Mataró",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://fundacioiluro.cat/agenda/cancons-de-nadal-i-esperanca/",
+      "time": "18:30",
+      "venue": "Ateneu Centre Cultural"
     },
     {
       "date": "2026-12-23",
@@ -1663,6 +1690,19 @@
     },
     {
       "date": "2027-01-06",
+      "title": "Cantar das Janeiras 2027",
+      "city": "Gouveia",
+      "locality": "Gouveia",
+      "region": "Guarda",
+      "province": "Guarda",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.cm-gouveia.pt/noticias/cantar-das-janeiras-2027/",
+      "country": "Portugal",
+      "venue": "Teatro Cine de Gouveia"
+    },
+    {
+      "date": "2027-01-06",
       "title": "Atelier de danses traditionnelles d'Ariège et occitanes",
       "city": "Le Fossat",
       "locality": "Le Fossat",
@@ -1729,6 +1769,20 @@
       "type": "Concierto",
       "locality": "Barañáin",
       "province": "Navarra"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "Cantar as Janeiras",
+      "city": "Tortosendo",
+      "locality": "Tortosendo",
+      "region": "Castelo Branco",
+      "province": "Castelo Branco",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.jf-tortosendo.pt/agenda-eventos/125",
+      "country": "Portugal",
+      "time": "18:00",
+      "venue": "Praça da Liberdade"
     },
     {
       "date": "2027-01-08",
@@ -1895,6 +1949,20 @@
     },
     {
       "date": "2027-01-09",
+      "title": "Cantar as Janeiras 2027",
+      "city": "Arrentela",
+      "locality": "Arrentela",
+      "region": "Setúbal",
+      "province": "Setúbal",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.cm-seixal.pt/evento/cantar-janeiras-2027",
+      "country": "Portugal",
+      "time": "14:00",
+      "venue": "Quinta da Fidalga"
+    },
+    {
+      "date": "2027-01-09",
       "title": "Carlos Núñez",
       "city": "Salamanca",
       "venue": "Teatro Liceo",
@@ -1927,6 +1995,19 @@
     },
     {
       "date": "2027-01-10",
+      "title": "Baile de Reis · Filippo Gambetta",
+      "city": "Lisboa",
+      "locality": "Lisboa",
+      "region": "Lisboa",
+      "province": "Lisboa",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://www.filippogambetta.com/agenda/filippo-gambetta-105/",
+      "country": "Portugal",
+      "venue": "Casa do Concelho de Castanheira de Pêra"
+    },
+    {
+      "date": "2027-01-10",
       "title": "Uxía Lambona e a Banda Molona · Eeiii Carballeira!",
       "city": "Cerceda",
       "region": "Galicia",
@@ -1954,6 +2035,19 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "14:00"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "XL Encontro de Cantadores de Reis do Concelho de Fafe",
+      "city": "Fafe",
+      "locality": "Fafe",
+      "region": "Braga",
+      "province": "Braga",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.cm-fafe.pt/noticia/XL-Encontro-de-Cantadores-de-Reis-do-concelho-de-Fafe",
+      "country": "Portugal",
+      "time": "15:00"
     },
     {
       "date": "2027-01-11",
@@ -1995,6 +2089,19 @@
       "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-105",
       "locality": "Terrassa",
       "province": "Barcelona"
+    },
+    {
+      "date": "2027-01-14",
+      "title": "Trad’Hivernales 2027",
+      "city": "Sommières",
+      "locality": "Sommières",
+      "region": "Occitanie",
+      "province": "Gard",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://sommieres.fr/trad.hivernales.2027-43-1143.php",
+      "country": "Francia",
+      "end_date": "2027-01-17"
     },
     {
       "date": "2027-01-14",
@@ -2210,6 +2317,18 @@
     },
     {
       "date": "2027-01-16",
+      "title": "Taller de danses i ball vermut amb Josep Mas · Festes de Sant Raimon",
+      "city": "Vilafranca del Penedès",
+      "locality": "Vilafranca del Penedès",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.turismevilafranca.com/agenda/fsr2027-taller-de-danses-i-ball-vermut",
+      "time": "11:00"
+    },
+    {
+      "date": "2027-01-16",
       "title": "Stage de Fandango",
       "city": "Ahetze",
       "locality": "Ahetze",
@@ -2273,6 +2392,18 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "21:00"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "Ball de gralles amb Els Quatrevents · Festes de Sant Raimon",
+      "city": "Vilafranca del Penedès",
+      "locality": "Vilafranca del Penedès",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.turismevilafranca.com/agenda/fsr2027-ball-de-gralles",
+      "time": "23:45"
     },
     {
       "date": "2027-01-17",
@@ -2404,6 +2535,19 @@
     },
     {
       "date": "2027-01-23",
+      "title": "Concert de Sant Raimon · Escola Municipal de Música M. Dolors Calvet",
+      "city": "Vilafranca del Penedès",
+      "locality": "Vilafranca del Penedès",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.turismevilafranca.com/agenda/fsr2027-concert-de-sant-raimon",
+      "time": "19:00",
+      "venue": "Auditori Municipal"
+    },
+    {
+      "date": "2027-01-23",
       "title": "14a Festa de l’Acordió",
       "city": "Santa Eulàlia de Ronçana",
       "region": "Cataluña",
@@ -2474,6 +2618,19 @@
       "type": "Concierto",
       "locality": "Cieza",
       "province": "Murcia"
+    },
+    {
+      "date": "2027-01-24",
+      "title": "Biella Nuei · Ciclo de Introducción a la Música",
+      "city": "Zaragoza",
+      "locality": "Zaragoza",
+      "region": "Aragón",
+      "province": "Zaragoza",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://auditoriozaragoza.com/programacion/biella-nuei/",
+      "time": "11:30",
+      "venue": "Sala Mozart · Auditorio de Zaragoza"
     },
     {
       "date": "2027-01-24",
@@ -2983,6 +3140,20 @@
     },
     {
       "date": "2027-02-06",
+      "title": "Bal trad de la Narse · Trio Hydda et Duo Geoffray-Portefaix",
+      "city": "Valuéjols",
+      "locality": "Valuéjols",
+      "region": "Auvergne-Rhône-Alpes",
+      "province": "Cantal",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://amta.fr/events/bal-trad-de-la-narse",
+      "country": "Francia",
+      "time": "20:30",
+      "venue": "Salle des fêtes"
+    },
+    {
+      "date": "2027-02-06",
       "title": "Rodrigo Cuevas",
       "city": "Málaga",
       "venue": "Sala Paris 15",
@@ -2995,6 +3166,33 @@
       "region": "Andalucía",
       "lat": 36.7203,
       "lon": -4.415
+    },
+    {
+      "date": "2027-02-07",
+      "title": "Entrudanças 2027",
+      "city": "Entradas",
+      "locality": "Entradas",
+      "region": "Beja",
+      "province": "Beja",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://pedexumbo.com/o-entrudancas-em-2027-sera-de-7-a-9-de-fevereiro-e-ja-esta-confirmada-a-presenca-de-la-man-encantada-o-duo-prata-e-caballero-e-muito-mais-espreita-aqui/",
+      "country": "Portugal",
+      "end_date": "2027-02-09"
+    },
+    {
+      "date": "2027-02-07",
+      "title": "Stage d’accordéon diatonique avec Anne Niepold",
+      "city": "Sénéchas",
+      "locality": "Sénéchas",
+      "region": "Occitanie",
+      "province": "Gard",
+      "type": "Taller",
+      "diatonic": true,
+      "url": "https://www.compagniebalagan.com/stages-a-th%C3%A8mes",
+      "country": "Francia",
+      "end_date": "2027-02-13",
+      "venue": "Compagnie Balagan · Hameau de Chalap"
     },
     {
       "date": "2027-02-07",
@@ -3352,6 +3550,19 @@
       "lon": 2.1023369
     },
     {
+      "date": "2027-02-23",
+      "title": "Rosalía Cantareira · Jara Ortiz",
+      "city": "Dodro",
+      "locality": "Dodro",
+      "region": "Galicia",
+      "province": "A Coruña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://redecultural.gal/events/rosalia-cantareira-3/",
+      "time": "11:30",
+      "venue": "Casa da Cultura · Tallós"
+    },
+    {
       "date": "2027-02-25",
       "title": "16è Rubrifolkum · Festival de música d’arrel",
       "city": "Sant Boi de Llobregat",
@@ -3431,6 +3642,20 @@
     },
     {
       "date": "2027-02-27",
+      "title": "Bal d’hiver du CdMDT 15 · Clume, Ttun et Duo Étienne",
+      "city": "Coltines",
+      "locality": "Coltines",
+      "region": "Auvergne-Rhône-Alpes",
+      "province": "Cantal",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://amta.fr/events/stage-et-bal-dhiver-du-cdmdt-15",
+      "country": "Francia",
+      "time": "20:30",
+      "venue": "Foyer rural de Coltines"
+    },
+    {
+      "date": "2027-02-27",
       "title": "Rodrigo Cuevas",
       "city": "Zaragoza",
       "venue": "Auditorio de Zaragoza · Sala Multiusos",
@@ -3454,6 +3679,19 @@
       "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-3",
       "locality": "Vic",
       "province": "Barcelona"
+    },
+    {
+      "date": "2027-02-28",
+      "title": "P’tit Bal amb Balensoirs",
+      "city": "Bordères-sur-l’Échez",
+      "locality": "Bordères-sur-l’Échez",
+      "region": "Occitanie",
+      "province": "Hautes-Pyrénées",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://agendatrad.org/e_2027-02/tit-bal.kx2pxvxh",
+      "country": "Francia",
+      "time": "15:00"
     },
     {
       "date": "2027-02-28",
@@ -3783,6 +4021,20 @@
       "region": "Cataluña",
       "lat": 41.9748,
       "lon": 2.7927
+    },
+    {
+      "date": "2027-03-06",
+      "title": "Festibal de musiques traditionnelles",
+      "city": "Villefranche-de-Rouergue",
+      "locality": "Villefranche-de-Rouergue",
+      "region": "Occitanie",
+      "province": "Aveyron",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-03/festibal-de-musiques-traditionnelles.fnpd9t8b",
+      "country": "Francia",
+      "time": "21:00",
+      "venue": "Salle des fêtes"
     },
     {
       "date": "2027-03-07",
@@ -4200,6 +4452,19 @@
     },
     {
       "date": "2027-03-26",
+      "title": "Le P’tit Bal de printemps",
+      "city": "Gennetines",
+      "locality": "Gennetines",
+      "region": "Auvergne-Rhône-Alpes",
+      "province": "Allier",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.gennetines.org/en/ptit-bal-de-printemps/",
+      "country": "Francia",
+      "end_date": "2027-03-29"
+    },
+    {
+      "date": "2027-03-26",
       "title": "Bal trad",
       "city": "Samsons-Lion",
       "locality": "Samsons-Lion",
@@ -4432,6 +4697,20 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "12:30"
+    },
+    {
+      "date": "2027-04-18",
+      "title": "Stage d’accordéon diatonique pour débutants avec Valérie Aubard",
+      "city": "Sénéchas",
+      "locality": "Sénéchas",
+      "region": "Occitanie",
+      "province": "Gard",
+      "type": "Taller",
+      "diatonic": true,
+      "url": "https://www.compagniebalagan.com/stages-a-th%C3%A8mes",
+      "country": "Francia",
+      "end_date": "2027-04-24",
+      "venue": "Compagnie Balagan · Hameau de Chalap"
     },
     {
       "date": "2027-04-23",
@@ -5030,6 +5309,20 @@
       "end_date": "2027-07-11"
     },
     {
+      "date": "2027-07-10",
+      "title": "Le Son Continu 2027",
+      "city": "Lourouer-Saint-Laurent",
+      "locality": "Lourouer-Saint-Laurent",
+      "region": "Centre-Val de Loire",
+      "province": "Indre",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.lesoncontinu.fr/",
+      "country": "Francia",
+      "end_date": "2027-07-13",
+      "venue": "Château d’Ars"
+    },
+    {
       "date": "2027-07-13",
       "title": "Festival Folklórico Internacional de Extremadura (Badajoz)",
       "city": "Badajoz",
@@ -5145,6 +5438,19 @@
       "end_date": "2027-07-31"
     },
     {
+      "date": "2027-07-23",
+      "title": "Le Grand Bal de l’Europe 2027",
+      "city": "Gennetines",
+      "locality": "Gennetines",
+      "region": "Auvergne-Rhône-Alpes",
+      "province": "Allier",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.gennetines.org/en/2026/11/les-prochaines-rencontres-a-gennetines/",
+      "country": "Francia",
+      "end_date": "2027-08-06"
+    },
+    {
       "date": "2027-07-28",
       "end_date": "2027-08-01",
       "title": "54.º Festival Folklórico de los Pirineos",
@@ -5251,6 +5557,18 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-08-21"
+    },
+    {
+      "date": "2027-08-16",
+      "title": "45è Ésdansa · Festival de dansa d’arrel tradicional",
+      "city": "Les Preses",
+      "locality": "Les Preses",
+      "region": "Cataluña",
+      "province": "Girona",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://esdansa.cat/",
+      "end_date": "2027-08-22"
     },
     {
       "date": "2027-08-18",
@@ -5447,6 +5765,18 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "21:00"
+    },
+    {
+      "date": "2027-10-14",
+      "title": "30a Fira Mediterrània de Manresa",
+      "city": "Manresa",
+      "locality": "Manresa",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://firamediterrania.cat/professionals/convocatoria-artistica-2027",
+      "end_date": "2027-10-17"
     },
     {
       "date": "2027-10-15",
