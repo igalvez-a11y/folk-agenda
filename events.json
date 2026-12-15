@@ -264,6 +264,19 @@
     },
     {
       "date": "2026-12-18",
+      "title": "Els Divendres a la Plaça del Rei - A la menta",
+      "city": "a la Plaça del Rei",
+      "region": "Cataluña",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/els-divendres-a-la-placa-del-rei-a-la-menta",
+      "locality": "Barcelona",
+      "province": "Barcelona",
+      "lat": 41.3841563,
+      "lon": 2.1773945332046045
+    },
+    {
+      "date": "2026-12-18",
       "title": "Rencontre Musicien-nes-Danseureuses",
       "city": "Massat",
       "locality": "Massat",
@@ -2229,8 +2242,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b1137774c74d6cd6aa7972c",
-      "lat": 43.35713990000001,
-      "lon": -2.8494763,
+      "lat": 43.35441,
+      "lon": -2.846714,
       "locality": "Mungia",
       "province": "Bizkaia"
     },
@@ -2509,7 +2522,7 @@
     },
     {
       "date": "2027-01-17",
-      "title": "Balalafriche du 17 janvier 2027",
+      "title": "Balalafriche - 17 janvier 2027 - Los Trebucqs",
       "city": "Oloron-Sainte-Marie",
       "locality": "Oloron-Sainte-Marie",
       "province": "Pyrénées-Atlantiques",
@@ -2518,7 +2531,7 @@
       "lon": -0.5954,
       "type": "Baile",
       "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-01/balalafriche-du-17-janvier-2027.vx6h7v26",
+      "url": "https://agendatrad.org/e_2027-01/balalafriche-17-janvier-2027-los-trebucqs.vx6h7v26",
       "feed": "fr-pyr",
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
@@ -2568,6 +2581,19 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
+    },
+    {
+      "date": "2027-01-22",
+      "title": "Korrontzi: \"Mundua dantzan\"",
+      "city": "Santurtzi",
+      "region": "País Vasco",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b2108c94c74d6cd6aa84ae2",
+      "lat": 43.328711,
+      "lon": -3.031772,
+      "locality": "Santurtzi",
+      "province": "Bizkaia"
     },
     {
       "date": "2027-01-22",
@@ -3531,8 +3557,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-13-de-febrero-2027-bec-6a460ce3511090d08ca79501",
-      "lat": 43.287902,
-      "lon": -2.989424,
+      "lat": 43.296826,
+      "lon": -2.985259,
       "locality": "Barakaldo",
       "province": "Bizkaia"
     },
@@ -3612,7 +3638,7 @@
     },
     {
       "date": "2027-02-14",
-      "title": "Balalafriche carnavalesque du 14 février 2027",
+      "title": "Balalafriche carnavalesque - 14 février 2027 - M A T A G Ò T",
       "city": "Oloron-Sainte-Marie",
       "locality": "Oloron-Sainte-Marie",
       "province": "Pyrénées-Atlantiques",
@@ -3621,7 +3647,7 @@
       "lon": -0.5954,
       "type": "Baile",
       "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-02/balalafriche-carnavalesque-du-14-fevrier-2027.zwtgzq7m",
+      "url": "https://agendatrad.org/e_2027-02/balalafriche-carnavalesque-14-fevrier-2027.zwtgzq7m",
       "feed": "fr-pyr",
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
