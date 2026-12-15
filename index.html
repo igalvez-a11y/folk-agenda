@@ -413,9 +413,75 @@ body {
   letter-spacing: -.035em;
 }
 #agenda:not([hidden]) { display: block; }
+#agenda { padding: clamp(12px, 1.7vw, 23px); }
+#agenda h2 {
+  margin-bottom: 10px;
+  font-size: clamp(19px, 1.9vw, 27px);
+}
+.agenda-featured { margin-bottom: 18px; }
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.featured-grid > li { min-width: 0; }
+.featured-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid var(--folk-stroke);
+  border-bottom: 3px solid #bc8758;
+  border-radius: 9px;
+  background: #fffaf0;
+  color: var(--folk-title);
+  font-weight: 400;
+  text-decoration: none;
+}
+.featured-card:hover {
+  border-color: #895b38;
+  background: #fff5e7;
+}
+.featured-photo {
+  display: block;
+  height: clamp(61px, 7vw, 96px);
+  border-radius: 8px 8px 0 0;
+  background: #234634 center / cover no-repeat;
+}
+.featured-diatonic .featured-photo {
+  background-image: linear-gradient(90deg, #17362d4d, transparent 70%), url("assets/portada.webp");
+  background-position: 70% 50%;
+}
+.featured-dance .featured-photo {
+  background-image: linear-gradient(90deg, #17362d22, transparent 75%), url("assets/baile-folk-contacto.webp");
+  background-position: center 62%;
+}
+.featured-festival .featured-photo {
+  background-image: linear-gradient(90deg, #17362d33, transparent 75%), url("assets/fondo-fiesta-folk.webp");
+  background-position: center 30%;
+}
+.featured-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-content: start;
+  gap: 2px 6px;
+  padding: 7px 10px 9px;
+}
+.featured-card h3 {
+  grid-column: 1;
+  margin: 0;
+  font: 700 clamp(14px, 1.25vw, 17px)/1.18 Georgia, serif;
+  overflow-wrap: anywhere;
+}
+.featured-date, .featured-place { grid-column: 1; font-size: 12px; }
+.featured-date { color: #825535; font-weight: 700; }
+.featured-place { color: #435b4c; overflow-wrap: anywhere; }
+.featured-arrow { grid-column: 2; grid-row: 2; align-self: center; font-size: 13px; }
 .agenda-date-group {
   display: grid;
-  grid-template-columns: clamp(74px, 9.5vw, 132px) minmax(0, 1fr);
+  grid-template-columns: clamp(65px, 7vw, 100px) minmax(0, 1fr);
   border-top: 1px solid var(--folk-stroke);
 }
 .agenda-date {
@@ -426,7 +492,7 @@ body {
 }
 .agenda-date strong {
   display: block;
-  font: 700 clamp(28px, 4vw, 48px)/.95 Georgia, serif;
+  font: 700 clamp(23px, 2.45vw, 34px)/1 Georgia, serif;
   letter-spacing: -.05em;
   margin-bottom: 4px;
 }
@@ -437,15 +503,15 @@ body {
   grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr) minmax(3.2rem, auto) auto;
   align-items: center;
   gap: 8px 16px;
-  min-height: 61px;
-  padding: 9px 0 9px 14px;
+  min-height: 50px;
+  padding: 7px 0 7px 12px;
   border-left: 1px solid var(--folk-stroke);
 }
 .agenda-items > li + li { border-top: 1px solid var(--folk-stroke); }
 .agenda-items h4 {
   margin: 0 0 3px;
   color: var(--folk-title);
-  font: 700 clamp(16px, 1.5vw, 21px)/1.12 Georgia, serif;
+  font: 650 clamp(14px, 1.18vw, 16px)/1.25 system-ui, sans-serif;
   overflow-wrap: anywhere;
 }
 .event-meta, .event-locality, .event-time { color: #4a6054; font-size: 12px; overflow-wrap: anywhere; }
@@ -512,6 +578,15 @@ body {
 .map-popup-stack { max-height: min(250px, 42vh); overflow-y: auto; }
 .geo-switch { display: none; }
 @media (max-width: 700px) {
+  .featured-grid {
+    grid-template-columns: none;
+    grid-auto-columns: minmax(190px, 78%);
+    grid-auto-flow: column;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 4px 3px 7px;
+  }
+  .featured-grid > li { scroll-snap-align: start; }
   .agenda-date-group { grid-template-columns: 58px minmax(0, 1fr); }
   .agenda-items > li { grid-template-columns: minmax(0, 1fr) auto; gap: 3px 8px; padding-left: 9px; }
   .agenda-items .event-title { grid-column: 1 / -1; }
@@ -528,7 +603,11 @@ body {
   #map { height: max(235px, calc(100dvh - var(--folk-masthead-height, 240px) - 110px)); }
 }
 </style>
-<section id="agenda" class="folk-panel" aria-labelledby="agenda-title">
+<section id="agenda" class="folk-panel" aria-label="Agenda">
+  <section id="agenda-featured" class="agenda-featured" aria-labelledby="featured-title" hidden>
+    <h2 id="featured-title">Eventos destacados</h2>
+    <ul class="featured-grid" id="featured-events"></ul>
+  </section>
   <h2 id="agenda-title">Próximas citas</h2>
   <div id="agenda-results"></div>
 </section>
@@ -777,7 +856,48 @@ function agendaRow(event) {
     + '<span class="event-time">' + esc(event.time) + '</span>' + eventLink(event) + '</li>';
 }
 
+function renderFeaturedEvents(visibleEvents) {
+  const section = $('agenda-featured');
+  const hasFilters = weekend || filterPressed('dia')
+    || ['q', 'country', 'region', 'type'].some(id => $(id).value.trim());
+  if (hasFilters) {
+    section.hidden = true;
+    return;
+  }
+
+  const today = submissionDate();
+  const through = new Date(today + 'T12:00:00Z');
+  through.setUTCDate(through.getUTCDate() + 60);
+  const lastDate = through.toISOString().slice(0, 10);
+  const upcoming = visibleEvents.filter(event => (event.end_date || event.date) >= today
+    && event.date <= lastDate && /^https?:\/\//i.test(event.url ?? ''));
+  const slots = [
+    { style: 'diatonic', match: event => event.diatonic && event.type !== 'Festival' },
+    { style: 'dance', match: event => event.type === 'Baile' },
+    { style: 'festival', match: event => event.type === 'Festival' },
+  ];
+  const selected = new Set();
+  const cards = slots.map(({ style, match }) => {
+    const event = upcoming.find(item => !selected.has(item) && match(item));
+    if (!event) return '';
+    selected.add(event);
+    const date = shortDate.format(new Date(event.date + 'T12:00:00Z'));
+    const end = event.end_date && event.end_date !== event.date
+      ? ' – ' + shortDate.format(new Date(event.end_date + 'T12:00:00Z')) : '';
+    const place = [event.locality || event.city, event.country || event.province].filter(Boolean).join(' · ');
+    return '<li><a class="featured-card featured-' + style + '" target="_blank" rel="noopener" href="'
+      + esc(event.url) + '"><span class="featured-photo" aria-hidden="true"></span>'
+      + '<div class="featured-content"><span class="featured-date">' + date + end
+      + ' · ' + esc(event.diatonic ? 'Diatónico' : event.type) + '</span>'
+      + '<h3>' + esc(event.title) + '</h3><span class="featured-place">' + esc(place)
+      + '</span><span class="featured-arrow" aria-hidden="true">↗︎</span></div></a></li>';
+  }).join('');
+  $('featured-events').innerHTML = cards;
+  section.hidden = !cards;
+}
+
 function renderAgenda(visibleEvents) {
+  renderFeaturedEvents(visibleEvents);
   const days = new Map();
   for (const event of visibleEvents) {
     if (!days.has(event.date)) days.set(event.date, []);
