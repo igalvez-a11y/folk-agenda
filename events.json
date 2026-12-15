@@ -298,6 +298,20 @@
     },
     {
       "date": "2026-12-18",
+      "title": "Irish Trad Session · Lisbon Irish Session",
+      "city": "Sintra",
+      "locality": "Sintra",
+      "region": "Lisboa",
+      "province": "Lisboa",
+      "type": "Encuentro",
+      "diatonic": true,
+      "url": "https://casadofauno.pt/pt/events/%F0%9F%8E%BB-irish-trad-session-6/",
+      "country": "Portugal",
+      "time": "20:00",
+      "venue": "Casa do Fauno"
+    },
+    {
+      "date": "2026-12-18",
       "title": "Dançarém Dezembro",
       "city": "Vila Nova da Barquinha",
       "locality": "Vila Nova da Barquinha",
@@ -313,20 +327,6 @@
       "country": "Portugal",
       "venue": "Bombeiros Voluntarios Vila Nova Da Barquinha",
       "time": "20:00"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Irish Trad Session · Lisbon Irish Session",
-      "city": "Sintra",
-      "locality": "Sintra",
-      "region": "Lisboa",
-      "province": "Lisboa",
-      "type": "Encuentro",
-      "diatonic": true,
-      "url": "https://casadofauno.pt/pt/events/%F0%9F%8E%BB-irish-trad-session-6/",
-      "country": "Portugal",
-      "time": "20:00",
-      "venue": "Casa do Fauno"
     },
     {
       "date": "2026-12-18",
@@ -538,6 +538,19 @@
     },
     {
       "date": "2026-12-19",
+      "title": "46è Concert tradicional de Nadal · Coral Englantina i Coral Tossenca",
+      "city": "Vilassar de Mar",
+      "locality": "Vilassar de Mar",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://vilassardemar.cat/actualitat/agenda-activitats/46e-concert-tradicional-de-nadal-de-la-coral-englantina",
+      "time": "18:00",
+      "venue": "Sala Cultural Maria Roser Carrau"
+    },
+    {
+      "date": "2026-12-19",
       "title": "IV concierto de villancicos tradicionales",
       "city": "Madrid",
       "locality": "Madrid",
@@ -570,19 +583,6 @@
       "country": "Francia",
       "venue": "Salle des fêtes",
       "time": "18:00"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "46è Concert tradicional de Nadal · Coral Englantina i Coral Tossenca",
-      "city": "Vilassar de Mar",
-      "locality": "Vilassar de Mar",
-      "region": "Cataluña",
-      "province": "Barcelona",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://vilassardemar.cat/actualitat/agenda-activitats/46e-concert-tradicional-de-nadal-de-la-coral-englantina",
-      "time": "18:00",
-      "venue": "Sala Cultural Maria Roser Carrau"
     },
     {
       "date": "2026-12-19",
@@ -699,6 +699,20 @@
     },
     {
       "date": "2026-12-19",
+      "title": "Bal folk · Projet Rustik et ArchetYpe",
+      "city": "Villac",
+      "locality": "Villac",
+      "region": "Nouvelle-Aquitaine",
+      "province": "Dordogne",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2026-12/bal-rustik-et-archetype-de-villac.dyywcvvh",
+      "country": "Francia",
+      "time": "20:30",
+      "venue": "Salle des fêtes de Villac"
+    },
+    {
+      "date": "2026-12-19",
       "title": "Concert de Noël Arbéost",
       "city": "Arbéost",
       "locality": "Arbéost",
@@ -713,20 +727,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "20:30"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Bal folk · Projet Rustik et ArchetYpe",
-      "city": "Villac",
-      "locality": "Villac",
-      "region": "Nouvelle-Aquitaine",
-      "province": "Dordogne",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://agendatrad.org/e_2026-12/bal-rustik-et-archetype-de-villac.dyywcvvh",
-      "country": "Francia",
-      "time": "20:30",
-      "venue": "Salle des fêtes de Villac"
     },
     {
       "date": "2026-12-19",
@@ -2229,8 +2229,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b1137774c74d6cd6aa7972c",
-      "lat": 43.35441,
-      "lon": -2.846714,
+      "lat": 43.35713990000001,
+      "lon": -2.8494763,
       "locality": "Mungia",
       "province": "Bizkaia"
     },
@@ -3531,8 +3531,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-13-de-febrero-2027-bec-6a460ce3511090d08ca79501",
-      "lat": 43.296826,
-      "lon": -2.985259,
+      "lat": 43.287902,
+      "lon": -2.989424,
       "locality": "Barakaldo",
       "province": "Bizkaia"
     },
@@ -5816,6 +5816,19 @@
     },
     {
       "date": "2027-07-23",
+      "title": "Estivada · Festival de cultura occitana",
+      "city": "Sébazac-Concourès",
+      "locality": "Sébazac-Concourès",
+      "region": "Occitanie",
+      "province": "Aveyron",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.felco-creo.org/rejoignez-laventure-estivada-juillet-2027-sebazac-12/",
+      "country": "Francia",
+      "end_date": "2027-07-25"
+    },
+    {
+      "date": "2027-07-23",
       "title": "Nazioarteko Folklore Jaialdia Portugalete",
       "city": "Portugalete",
       "locality": "Portugalete",
@@ -5829,19 +5842,6 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-07-31"
-    },
-    {
-      "date": "2027-07-23",
-      "title": "Estivada · Festival de cultura occitana",
-      "city": "Sébazac-Concourès",
-      "locality": "Sébazac-Concourès",
-      "region": "Occitanie",
-      "province": "Aveyron",
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://www.felco-creo.org/rejoignez-laventure-estivada-juillet-2027-sebazac-12/",
-      "country": "Francia",
-      "end_date": "2027-07-25"
     },
     {
       "date": "2027-07-28",
