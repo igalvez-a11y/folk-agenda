@@ -1,32 +1,6 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "events": [
-    {
-      "date": "2026-12-14",
-      "title": "ATENEU SANTCUGATENC: Taller \"Balls folk - Balls de plaça\"",
-      "city": "Ateneu Santcugatenc",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/ateneu-santcugatenc-taller-balls-folk-balls-de-placa-4",
-      "locality": "Sant Cugat del Vallès",
-      "province": "Barcelona",
-      "lat": 41.4676998,
-      "lon": 2.083941694727744
-    },
-    {
-      "date": "2026-12-14",
-      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
-      "city": "Centre Cívic Sant Narcís",
-      "region": "Cataluña",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-56",
-      "locality": "Girona",
-      "province": "Girona",
-      "lat": 41.9750448,
-      "lon": 2.8115403
-    },
     {
       "date": "2026-12-15",
       "title": "La Relliscada - balls folk/tradi a Reus",
@@ -809,6 +783,23 @@
     },
     {
       "date": "2026-12-20",
+      "title": "CONCIERTO DE NAVIDAD",
+      "city": "Ávila",
+      "locality": "Ávila",
+      "province": "Ávila",
+      "region": "Castilla y León",
+      "lat": 40.65631,
+      "lon": -4.69573,
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://cultura.jcyl.es/web/jcyl/Cultura/es/Plantilla100Detalle/1284282053297/Evento/1285706661279/Comunicacion",
+      "feed": "cyl",
+      "source": "Agenda de Castilla y León",
+      "venue": "Museo de Ávila",
+      "time": "12:00"
+    },
+    {
+      "date": "2026-12-20",
       "title": "Zambomba",
       "city": "Madrid",
       "locality": "Madrid",
@@ -1444,6 +1435,23 @@
       "source": "Tamm-Kreiz",
       "country": "Francia",
       "time": "19:00"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Concert à Melgven",
+      "city": "Melgven",
+      "locality": "Melgven",
+      "province": "",
+      "region": "",
+      "lat": 47.9063,
+      "lon": -3.83503,
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://tamm-kreiz.bzh/evenement/78281/evenement",
+      "feed": "fr-tk",
+      "source": "Tamm-Kreiz",
+      "country": "Francia",
+      "time": "18:00"
     },
     {
       "date": "2026-12-30",
