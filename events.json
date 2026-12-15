@@ -316,6 +316,20 @@
     },
     {
       "date": "2026-12-18",
+      "title": "Irish Trad Session · Lisbon Irish Session",
+      "city": "Sintra",
+      "locality": "Sintra",
+      "region": "Lisboa",
+      "province": "Lisboa",
+      "type": "Encuentro",
+      "diatonic": true,
+      "url": "https://casadofauno.pt/pt/events/%F0%9F%8E%BB-irish-trad-session-6/",
+      "country": "Portugal",
+      "time": "20:00",
+      "venue": "Casa do Fauno"
+    },
+    {
+      "date": "2026-12-18",
       "title": "Quico el Célio, el Noi i el Mut de Ferreries · Lo Misteri de Nadal",
       "city": "Barcelona",
       "locality": "Barcelona",
@@ -559,6 +573,19 @@
     },
     {
       "date": "2026-12-19",
+      "title": "46è Concert tradicional de Nadal · Coral Englantina i Coral Tossenca",
+      "city": "Vilassar de Mar",
+      "locality": "Vilassar de Mar",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://vilassardemar.cat/actualitat/agenda-activitats/46e-concert-tradicional-de-nadal-de-la-coral-englantina",
+      "time": "18:00",
+      "venue": "Sala Cultural Maria Roser Carrau"
+    },
+    {
+      "date": "2026-12-19",
       "title": "Dòba de Nadau",
       "city": "Lescar",
       "locality": "Lescar",
@@ -689,6 +716,20 @@
     },
     {
       "date": "2026-12-19",
+      "title": "Bal folk · Projet Rustik et ArchetYpe",
+      "city": "Villac",
+      "locality": "Villac",
+      "region": "Nouvelle-Aquitaine",
+      "province": "Dordogne",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2026-12/bal-rustik-et-archetype-de-villac.dyywcvvh",
+      "country": "Francia",
+      "time": "20:30",
+      "venue": "Salle des fêtes de Villac"
+    },
+    {
+      "date": "2026-12-19",
       "title": "Carlos Núñez",
       "city": "Pontevedra",
       "venue": "Auditorio do Pazo da Cultura",
@@ -763,6 +804,19 @@
       "region": "Cantabria",
       "lat": 43.3747,
       "lon": -4.4877
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Concertinas Medijovem · Mercadinho de Natal",
+      "city": "Percelada",
+      "locality": "Percelada",
+      "region": "Coimbra",
+      "province": "Coimbra",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://cm-tabua.pt/eventos/mercadinho-de-natal-em-percelada/",
+      "country": "Portugal",
+      "venue": "Comissão de Melhoramentos de Percelada"
     },
     {
       "date": "2026-12-20",
@@ -924,6 +978,19 @@
       "diatonic": false,
       "url": "https://www.depo.gal/es/web/edepo/detalle-axenda/-/evento/Actividades/entradinas-de-aninovo-maria-do-ceo-poio",
       "venue": "Mosteiro de San Xoán de Poio"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Canta Gran · Espardenya blanca al peu",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://guia.barcelona.cat/ca/detall/_99400783295.html",
+      "time": "18:00",
+      "venue": "L’Auditori · Sala 1 Pau Casals"
     },
     {
       "date": "2026-12-21",
@@ -2337,6 +2404,19 @@
     },
     {
       "date": "2027-01-16",
+      "title": "Balls de plaça: folk i festes d’arréu",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://guia.barcelona.cat/ca/detall/taller-balls-de-placa-folk-i-festes-d-arreu_99400792677.html",
+      "time": "11:00",
+      "venue": "Centre Cultural Albareda"
+    },
+    {
+      "date": "2027-01-16",
       "title": "Stage de Fandango",
       "city": "Ahetze",
       "locality": "Ahetze",
@@ -2415,6 +2495,20 @@
     },
     {
       "date": "2027-01-17",
+      "title": "Stage d’accordéon diatonique avec Yann-Fañch Perroches",
+      "city": "Quéven",
+      "locality": "Quéven",
+      "region": "Bretagne",
+      "province": "Morbihan",
+      "type": "Taller",
+      "diatonic": true,
+      "url": "https://www.infolocale.fr/associations/organisme-courants-dairs-506770/evenement-queven-activite-de-loisirs-stage-d-accordeon-diatonique-accompagnement-et-rythmiques-8965155",
+      "country": "Francia",
+      "time": "14:00",
+      "venue": "École Anatole France"
+    },
+    {
+      "date": "2027-01-17",
       "title": "Balalafriche du 17 janvier 2027",
       "city": "Oloron-Sainte-Marie",
       "locality": "Oloron-Sainte-Marie",
@@ -2474,6 +2568,19 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
+    },
+    {
+      "date": "2027-01-22",
+      "title": "Korrontzi · Mundua Dantzan",
+      "city": "Santurtzi",
+      "locality": "Santurtzi",
+      "region": "País Vasco",
+      "province": "Bizkaia",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.serantes.com/agenda/korrontzi-munduan-dantzan/",
+      "time": "20:00",
+      "venue": "Serantes Kultur Aretoa"
     },
     {
       "date": "2027-01-23",
@@ -2566,6 +2673,19 @@
       "province": "Barcelona",
       "venue": "Centre Cívic i Cultural La Fàbrica",
       "time": "19:30"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "Raúl Rodríguez · 3F Power Trio",
+      "city": "Olot",
+      "locality": "Olot",
+      "region": "Cataluña",
+      "province": "Girona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.olotcultura.cat/agenda/acte/raul-rodriguez/",
+      "time": "20:00",
+      "venue": "Sala El Torín"
     },
     {
       "date": "2027-01-23",
@@ -2688,6 +2808,19 @@
       "lon": 2.1023369
     },
     {
+      "date": "2027-01-25",
+      "title": "Canta Gran · Espardenya blanca al peu",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://guia.barcelona.cat/ca/detall/_99400783295.html",
+      "time": "18:30",
+      "venue": "L’Auditori · Sala 1 Pau Casals"
+    },
+    {
       "date": "2027-01-27",
       "title": "Loratzen · Banda Municipal de Txistularis de Bilbao",
       "city": "Bilbao",
@@ -2731,6 +2864,19 @@
     },
     {
       "date": "2027-01-29",
+      "title": "Audición de música tradicional · Escola Municipal de Música",
+      "city": "A Coruña",
+      "locality": "A Coruña",
+      "region": "Galicia",
+      "province": "A Coruña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.coruna.gal/tourism/en/event-calendar/evento/audicion-de-musica-tradicional/suceso/1453870589636?argIdioma=gl",
+      "time": "19:30",
+      "venue": "Aula Magna da Escola Municipal de Música"
+    },
+    {
+      "date": "2027-01-29",
       "title": "Malvariche · FolkFest",
       "city": "Barranda",
       "venue": "Centro Cultural Pepe Salcedo",
@@ -2743,6 +2889,19 @@
       "region": "Murcia",
       "lat": 38.1077,
       "lon": -1.8599
+    },
+    {
+      "date": "2027-01-30",
+      "title": "Balls de plaça: folk i festes d’arréu",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://guia.barcelona.cat/ca/detall/taller-balls-de-placa-folk-i-festes-d-arreu_99400792677.html",
+      "time": "11:00",
+      "venue": "Centre Cultural Albareda"
     },
     {
       "date": "2027-01-30",
@@ -3073,6 +3232,19 @@
     },
     {
       "date": "2027-02-06",
+      "title": "Garrotxinàrius · Taller de dansa amb Christos Barbas Quartet",
+      "city": "Olot",
+      "locality": "Olot",
+      "region": "Cataluña",
+      "province": "Girona",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://www.olotcultura.cat/agenda/acte/garrotxinarius-6/",
+      "time": "17:00",
+      "venue": "Sala El Torín"
+    },
+    {
+      "date": "2027-02-06",
       "title": "Mesa redonda sobre luthieres de guitarros murcianos · FolkFest",
       "city": "Murcia",
       "venue": "Auditorio Víctor Villegas",
@@ -3100,6 +3272,20 @@
       "region": "Cataluña",
       "lat": 41.6741,
       "lon": 2.792
+    },
+    {
+      "date": "2027-02-06",
+      "title": "Tous en Bal #3 · OSSO et Platane",
+      "city": "Sauveterre-de-Guyenne",
+      "locality": "Sauveterre-de-Guyenne",
+      "region": "Nouvelle-Aquitaine",
+      "province": "Gironde",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.helloasso.com/associations/musiques-en-bastide/evenements/tous-en-bam-3",
+      "country": "Francia",
+      "time": "19:00",
+      "venue": "Salle de concert Simone Veil"
     },
     {
       "date": "2027-02-06",
@@ -3174,6 +3360,19 @@
       "region": "Andalucía",
       "lat": 36.7203,
       "lon": -4.415
+    },
+    {
+      "date": "2027-02-06",
+      "title": "Garrotxinàrius · Ball i concert amb Càsum i Christos Barbas Quartet",
+      "city": "Olot",
+      "locality": "Olot",
+      "region": "Cataluña",
+      "province": "Girona",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://www.olotcultura.cat/agenda/acte/garrotxinarius-duplicate-1/",
+      "time": "22:00",
+      "venue": "Sala El Torín"
     },
     {
       "date": "2027-02-07",
@@ -3354,6 +3553,19 @@
     },
     {
       "date": "2027-02-13",
+      "title": "Balls de plaça: folk i festes d’arréu",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://guia.barcelona.cat/ca/detall/taller-balls-de-placa-folk-i-festes-d-arreu_99400792677.html",
+      "time": "11:00",
+      "venue": "Centre Cultural Albareda"
+    },
+    {
+      "date": "2027-02-13",
       "title": "Stage de Mazurka et Scottish",
       "city": "Ahetze",
       "locality": "Ahetze",
@@ -3383,6 +3595,20 @@
       "region": "Cataluña",
       "lat": 41.6147,
       "lon": 0.6267
+    },
+    {
+      "date": "2027-02-14",
+      "title": "Stage d’accordéon diatonique avec Yann-Fañch Perroches",
+      "city": "Quéven",
+      "locality": "Quéven",
+      "region": "Bretagne",
+      "province": "Morbihan",
+      "type": "Taller",
+      "diatonic": true,
+      "url": "https://www.infolocale.fr/associations/organisme-courants-dairs-506770/evenement-queven-activite-de-loisirs-stage-d-accordeon-diatonique-accompagnement-et-rythmiques-8965155",
+      "country": "Francia",
+      "time": "14:00",
+      "venue": "École Anatole France"
     },
     {
       "date": "2027-02-14",
@@ -3559,6 +3785,18 @@
     },
     {
       "date": "2027-02-23",
+      "title": "Concert folk · Julià Martinez i Joan Pastor",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.atrapalo.com/entradas/concert-folk-julia-martinez-joan-pastor-acordio-diatonic-percussio_e4957799/",
+      "venue": "La Casa dels Contes"
+    },
+    {
+      "date": "2027-02-23",
       "title": "Rosalía Cantareira · Jara Ortiz",
       "city": "Dodro",
       "locality": "Dodro",
@@ -3601,6 +3839,20 @@
       "time": "17:00"
     },
     {
+      "date": "2027-02-26",
+      "title": "Balèti En esperant l’Estivada · Les Jongleurs d’Accordéons",
+      "city": "Sébazac-Concourès",
+      "locality": "Sébazac-Concourès",
+      "region": "Occitanie",
+      "province": "Aveyron",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.vivop.fr/ville/sebazac-concoures-12264/evenement/baleti-en-esperant-lestivada/OAT_19141106",
+      "country": "Francia",
+      "time": "20:30",
+      "venue": "La Doline"
+    },
+    {
       "date": "2027-02-27",
       "title": "Fetén Fetén",
       "city": "Madrid",
@@ -3612,6 +3864,19 @@
       "type": "Concierto",
       "locality": "Madrid",
       "province": "Madrid"
+    },
+    {
+      "date": "2027-02-27",
+      "title": "Balls de plaça: folk i festes d’arréu",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://guia.barcelona.cat/ca/detall/taller-balls-de-placa-folk-i-festes-d-arreu_99400792677.html",
+      "time": "11:00",
+      "venue": "Centre Cultural Albareda"
     },
     {
       "date": "2027-02-27",
@@ -4222,6 +4487,19 @@
     },
     {
       "date": "2027-03-13",
+      "title": "Balls de plaça: folk i festes d’arréu",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://guia.barcelona.cat/ca/detall/taller-balls-de-placa-folk-i-festes-d-arreu_99400792677.html",
+      "time": "11:00",
+      "venue": "Centre Cultural Albareda"
+    },
+    {
+      "date": "2027-03-13",
       "title": "CoraSons Festival · Rodrigo Cuevas, Fillas de Cassandra y Caamaño & Ameixeiras",
       "city": "Santiago de Compostela",
       "venue": "Multiusos Fontes do Sar",
@@ -4268,6 +4546,20 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "21:00"
+    },
+    {
+      "date": "2027-03-14",
+      "title": "Stage d’accordéon diatonique avec Yann-Fañch Perroches",
+      "city": "Quéven",
+      "locality": "Quéven",
+      "region": "Bretagne",
+      "province": "Morbihan",
+      "type": "Taller",
+      "diatonic": true,
+      "url": "https://www.infolocale.fr/associations/organisme-courants-dairs-506770/evenement-queven-activite-de-loisirs-stage-d-accordeon-diatonique-accompagnement-et-rythmiques-8965155",
+      "country": "Francia",
+      "time": "14:00",
+      "venue": "École Anatole France"
     },
     {
       "date": "2027-03-14",
@@ -4440,6 +4732,20 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "19:30"
+    },
+    {
+      "date": "2027-03-20",
+      "title": "Bal avec Çubrana",
+      "city": "Bordères-sur-l’Échez",
+      "locality": "Bordères-sur-l’Échez",
+      "region": "Occitanie",
+      "province": "Hautes-Pyrénées",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://openagenda.com/fr/agendatrad/events/32540609_bal-avec-cubrana",
+      "country": "Francia",
+      "time": "20:30",
+      "venue": "Ancien centre de loisirs de Bours"
     },
     {
       "date": "2027-03-21",
@@ -4690,6 +4996,46 @@
       "url": "https://escolafolkdelpirineu.tradicionarius.cat/inici/tallers-en-caps-de-setmana/grup-dacordions-diat%C3%B2nics"
     },
     {
+      "date": "2027-04-11",
+      "title": "Stage d’accordéon diatonique avec Yann-Fañch Perroches",
+      "city": "Quéven",
+      "locality": "Quéven",
+      "region": "Bretagne",
+      "province": "Morbihan",
+      "type": "Taller",
+      "diatonic": true,
+      "url": "https://www.infolocale.fr/associations/organisme-courants-dairs-506770/evenement-queven-activite-de-loisirs-stage-d-accordeon-diatonique-accompagnement-et-rythmiques-8965155",
+      "country": "Francia",
+      "time": "14:00",
+      "venue": "École Anatole France"
+    },
+    {
+      "date": "2027-04-12",
+      "title": "La Tuta du Dahu · Stage de musique et de danse gasconnes",
+      "city": "Germ",
+      "locality": "Germ",
+      "region": "Occitanie",
+      "province": "Hautes-Pyrénées",
+      "type": "Taller",
+      "diatonic": true,
+      "url": "https://www.helloasso.com/associations/dahu-collectif/evenements/la-tuta-de-dahu-2027-stage-d-immersion-gascon-2",
+      "country": "Francia",
+      "end_date": "2027-04-16",
+      "venue": "Chez Lily"
+    },
+    {
+      "date": "2027-04-14",
+      "title": "Luar Na Lubre · 40 aniversario",
+      "city": "Málaga",
+      "locality": "Málaga",
+      "region": "Andalucía",
+      "province": "Málaga",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://teatrodelsoho.com/evento/luar-na-lubre-40-aniversario/",
+      "venue": "Teatro del Soho CaixaBank"
+    },
+    {
       "date": "2027-04-15",
       "title": "Trad E NHac",
       "city": "Pau",
@@ -4764,6 +5110,19 @@
       "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-4",
       "locality": "Vic",
       "province": "Barcelona"
+    },
+    {
+      "date": "2027-04-25",
+      "title": "OMAC · Pau",
+      "city": "Olot",
+      "locality": "Olot",
+      "region": "Cataluña",
+      "province": "Girona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.olotcultura.cat/agenda/acte/orquestra-de-musiques-darrel-de-catalunya-omac-2/",
+      "time": "18:00",
+      "venue": "Teatre Principal d’Olot"
     },
     {
       "date": "2027-04-28",
@@ -5331,6 +5690,19 @@
       "venue": "Château d’Ars"
     },
     {
+      "date": "2027-07-12",
+      "title": "FFIAM · Festival de Folclore Internacional Alto Minho",
+      "city": "Viana do Castelo",
+      "locality": "Viana do Castelo",
+      "region": "Viana do Castelo",
+      "province": "Viana do Castelo",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.org/festival/portugal/4209",
+      "country": "Portugal",
+      "end_date": "2027-07-18"
+    },
+    {
       "date": "2027-07-13",
       "title": "Festival Folklórico Internacional de Extremadura (Badajoz)",
       "city": "Badajoz",
@@ -5459,6 +5831,19 @@
       "end_date": "2027-07-31"
     },
     {
+      "date": "2027-07-23",
+      "title": "Estivada · Festival de cultura occitana",
+      "city": "Sébazac-Concourès",
+      "locality": "Sébazac-Concourès",
+      "region": "Occitanie",
+      "province": "Aveyron",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.felco-creo.org/rejoignez-laventure-estivada-juillet-2027-sebazac-12/",
+      "country": "Francia",
+      "end_date": "2027-07-25"
+    },
+    {
       "date": "2027-07-28",
       "end_date": "2027-08-01",
       "title": "54.º Festival Folklórico de los Pirineos",
@@ -5487,6 +5872,19 @@
       "lon": 2.3648
     },
     {
+      "date": "2027-08-02",
+      "title": "FAMAFOLK · Festival Internacional de Folclore de Famalicão",
+      "city": "Vila Nova de Famalicão",
+      "locality": "Vila Nova de Famalicão",
+      "region": "Braga",
+      "province": "Braga",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.org/festival/portugal/4215",
+      "country": "Portugal",
+      "end_date": "2027-08-09"
+    },
+    {
       "date": "2027-08-05",
       "title": "Muestra Folclórica Popular Internacional de Viveiro",
       "city": "Viveiro",
@@ -5501,6 +5899,18 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-08-08"
+    },
+    {
+      "date": "2027-08-07",
+      "title": "Festival Internacional de Folclore de Gouveia",
+      "city": "Gouveia",
+      "locality": "Gouveia",
+      "region": "Guarda",
+      "province": "Guarda",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.org/festival/portugal/4217",
+      "country": "Portugal"
     },
     {
       "date": "2027-08-09",
@@ -5658,6 +6068,19 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-08-31"
+    },
+    {
+      "date": "2027-08-30",
+      "title": "Festival Celestino Graça",
+      "city": "Santarém",
+      "locality": "Santarém",
+      "region": "Santarém",
+      "province": "Santarém",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.org/festival/portugal/4204",
+      "country": "Portugal",
+      "end_date": "2027-09-06"
     },
     {
       "date": "2027-09-01",
