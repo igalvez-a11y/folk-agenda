@@ -605,7 +605,7 @@ body {
 </style>
 <section id="agenda" class="folk-panel" aria-label="Agenda">
   <section id="agenda-featured" class="agenda-featured" aria-labelledby="featured-title" hidden>
-    <h2 id="featured-title">Eventos destacados</h2>
+    <h2 id="featured-title">Eventos destacados en Cataluña</h2>
     <ul class="featured-grid" id="featured-events"></ul>
   </section>
   <h2 id="agenda-title">Próximas citas</h2>
@@ -869,8 +869,12 @@ function renderFeaturedEvents(visibleEvents) {
   const through = new Date(today + 'T12:00:00Z');
   through.setUTCDate(through.getUTCDate() + 60);
   const lastDate = through.toISOString().slice(0, 10);
-  const upcoming = visibleEvents.filter(event => (event.end_date || event.date) >= today
-    && event.date <= lastDate && /^https?:\/\//i.test(event.url ?? ''));
+  through.setUTCDate(through.getUTCDate() + 30);
+  const lastFestivalDate = through.toISOString().slice(0, 10);
+  const upcoming = visibleEvents.filter(event => eventCountry(event) === 'España' && event.region === 'Cataluña'
+    && (event.end_date || event.date) >= today
+    && event.date <= (event.type === 'Festival' ? lastFestivalDate : lastDate)
+    && /^https?:\/\//i.test(event.url ?? ''));
   const slots = [
     { style: 'diatonic', match: event => event.diatonic && event.type !== 'Festival' },
     { style: 'dance', match: event => event.type === 'Baile' },
