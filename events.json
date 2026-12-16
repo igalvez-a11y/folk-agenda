@@ -1504,6 +1504,20 @@
     },
     {
       "date": "2026-12-27",
+      "title": "Concerto do Grupo de Cavaquinhos de Ferreirim",
+      "city": "Lamego",
+      "locality": "Lamego",
+      "region": "Viseu",
+      "province": "Viseu",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.lamegoon.pt/pt/agenda/lamego-vive-natal-encantado",
+      "time": "15:00",
+      "venue": "Avenida Dr. Alfredo de Sousa",
+      "country": "Portugal"
+    },
+    {
+      "date": "2026-12-27",
       "title": "Fest-deiz ha noz à Poullaouen",
       "city": "Poullaouen",
       "locality": "Poullaouen",
@@ -1519,20 +1533,6 @@
       "country": "Francia",
       "venue": "Salle polyvalente",
       "time": "15:00"
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Concerto do Grupo de Cavaquinhos de Ferreirim",
-      "city": "Lamego",
-      "locality": "Lamego",
-      "region": "Viseu",
-      "province": "Viseu",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.lamegoon.pt/pt/agenda/lamego-vive-natal-encantado",
-      "time": "15:00",
-      "venue": "Avenida Dr. Alfredo de Sousa",
-      "country": "Portugal"
     },
     {
       "date": "2026-12-27",
@@ -1981,7 +1981,7 @@
       "date": "2027-01-05",
       "title": "De festa cos Viqueiras · Os Viqueiras de Ordes",
       "city": "Santiso",
-      "locality": "Visantoña",
+      "locality": "Santiso",
       "region": "Galicia",
       "province": "A Coruña",
       "type": "Concierto",
@@ -2311,6 +2311,20 @@
     },
     {
       "date": "2027-01-09",
+      "title": "Cantar dos Reis",
+      "city": "Ponte de Lima",
+      "locality": "Ponte de Lima",
+      "region": "Viana do Castelo",
+      "province": "Viana do Castelo",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://aquiha.pt/ponte-de-lima/eventos/natal-vila-2026/cantar-reis-jan-2027/",
+      "time": "21:00",
+      "venue": "Pavilhão de Feiras e Exposições",
+      "country": "Portugal"
+    },
+    {
+      "date": "2027-01-09",
       "title": "Bal trad",
       "city": "Montastruc",
       "locality": "Montastruc",
@@ -2325,20 +2339,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "21:00"
-    },
-    {
-      "date": "2027-01-09",
-      "title": "Cantar dos Reis",
-      "city": "Ponte de Lima",
-      "locality": "Ponte de Lima",
-      "region": "Viana do Castelo",
-      "province": "Viana do Castelo",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://aquiha.pt/ponte-de-lima/eventos/natal-vila-2026/cantar-reis-jan-2027/",
-      "time": "21:00",
-      "venue": "Pavilhão de Feiras e Exposições",
-      "country": "Portugal"
     },
     {
       "date": "2027-01-10",
@@ -5087,6 +5087,20 @@
     },
     {
       "date": "2027-03-13",
+      "title": "Bal occitan",
+      "city": "Terre-de-Bancalié",
+      "locality": "Ronel",
+      "region": "Occitanie",
+      "province": "Tarn",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.vivop.fr/ville/terre-de-bancalie-81233/evenement/bal-occitan/OAT_86468555",
+      "time": "21:00",
+      "venue": "Salle polyvalente de Ronel",
+      "country": "Francia"
+    },
+    {
+      "date": "2027-03-13",
       "title": "Bal Gascon",
       "city": "Sault-de-Navailles",
       "locality": "Sault-de-Navailles",
@@ -5118,20 +5132,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "21:00"
-    },
-    {
-      "date": "2027-03-13",
-      "title": "Bal occitan",
-      "city": "Terre-de-Bancalié",
-      "locality": "Ronel",
-      "region": "Occitanie",
-      "province": "Tarn",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://www.vivop.fr/ville/terre-de-bancalie-81233/evenement/bal-occitan/OAT_86468555",
-      "time": "21:00",
-      "venue": "Salle polyvalente de Ronel",
-      "country": "Francia"
     },
     {
       "date": "2027-03-14",
@@ -6481,22 +6481,6 @@
     },
     {
       "date": "2027-07-23",
-      "title": "Nazioarteko Folklore Jaialdia Portugalete",
-      "city": "Portugalete",
-      "locality": "Portugalete",
-      "province": "Bizkaia",
-      "region": "País Vasco",
-      "lat": 43.3213,
-      "lon": -3.0172,
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://www.cioff.es/cioff-espana-eventos.html",
-      "feed": "cioff",
-      "source": "CIOFF España",
-      "end_date": "2027-07-31"
-    },
-    {
-      "date": "2027-07-23",
       "title": "Festival Internacional de Folclore RIO",
       "city": "Barcelinhos",
       "locality": "Barcelinhos",
@@ -6520,6 +6504,22 @@
       "url": "https://www.cioff.org/festival/portugal/4216",
       "end_date": "2027-07-30",
       "country": "Portugal"
+    },
+    {
+      "date": "2027-07-23",
+      "title": "Nazioarteko Folklore Jaialdia Portugalete",
+      "city": "Portugalete",
+      "locality": "Portugalete",
+      "province": "Bizkaia",
+      "region": "País Vasco",
+      "lat": 43.3213,
+      "lon": -3.0172,
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.es/cioff-espana-eventos.html",
+      "feed": "cioff",
+      "source": "CIOFF España",
+      "end_date": "2027-07-31"
     },
     {
       "date": "2027-07-27",
