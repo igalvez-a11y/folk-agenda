@@ -1,36 +1,6 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "events": [
-    {
-      "date": "2026-12-15",
-      "title": "La Relliscada - balls folk/tradi a Reus",
-      "city": "La Palma - Reus",
-      "region": "Cataluña",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/la-relliscada-balls-folktradi-a-reus-162",
-      "locality": "Reus",
-      "province": "Tarragona",
-      "lat": 41.1610314,
-      "lon": 1.1035919
-    },
-    {
-      "date": "2026-12-15",
-      "title": "atelier danses trad folk à MOULIN-NEUF 09",
-      "city": "Moulin-Neuf",
-      "locality": "Moulin-Neuf",
-      "province": "Ariège",
-      "region": "Occitanie",
-      "lat": 43.0716,
-      "lon": 1.948,
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://agendatrad.org/e_2026-12/atelier-danses-trad-folk-moulin-neuf.qrf8krgy",
-      "feed": "fr-pyr",
-      "source": "AgendaTrad · Pirineos franceses",
-      "country": "Francia",
-      "time": "18:30"
-    },
     {
       "date": "2026-12-16",
       "title": "CURS DE DANSES DEL MÓN",
@@ -1025,6 +995,19 @@
     },
     {
       "date": "2026-12-22",
+      "title": "La Relliscada - balls folk/tradi a Reus",
+      "city": "La Palma - Reus",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/la-relliscada-balls-folktradi-a-reus-163",
+      "locality": "Reus",
+      "province": "Tarragona",
+      "lat": 41.1610314,
+      "lon": 1.1035919
+    },
+    {
+      "date": "2026-12-22",
       "title": "Concert et spectacle à Saint-Thégonnec",
       "city": "Saint-Thégonnec",
       "locality": "Saint-Thégonnec",
@@ -1075,6 +1058,17 @@
     {
       "date": "2026-12-23",
       "title": "TREUREBALL - TERRASSA - Taller de danses del món",
+      "city": "Local Acondicionament - Sala Gran",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-103",
+      "locality": "Terrassa",
+      "province": "Barcelona"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "AVUI NO HI HA TREUREBALL!! - TERRASSA ",
       "city": "Local Acondicionament - Sala Gran",
       "region": "Cataluña",
       "type": "Taller",
@@ -1543,6 +1537,53 @@
       "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-104",
       "locality": "Terrassa",
       "province": "Barcelona"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "AVUI NO HI HA TREUREBALL!! - TERRASSA",
+      "city": "Local Acondicionament - Sala Gran",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-104",
+      "locality": "Terrassa",
+      "province": "Barcelona"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Concert à Saint-Brieuc",
+      "city": "Saint-Brieuc",
+      "locality": "Saint-Brieuc",
+      "province": "Côtes-d’Armor",
+      "region": "Bretagne",
+      "lat": 48.5143,
+      "lon": -2.76397,
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://tamm-kreiz.bzh/evenement/78282/evenement",
+      "feed": "fr-tk",
+      "source": "Tamm-Kreiz",
+      "country": "Francia",
+      "venue": "Cathédrale St Etienne",
+      "time": "17:00"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Concert et spectacle à Saint-Brieuc",
+      "city": "Saint-Brieuc",
+      "locality": "Saint-Brieuc",
+      "province": "Côtes-d’Armor",
+      "region": "Bretagne",
+      "lat": 48.5143,
+      "lon": -2.76397,
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://tamm-kreiz.bzh/evenement/78298/evenement",
+      "feed": "fr-tk",
+      "source": "Tamm-Kreiz",
+      "country": "Francia",
+      "venue": "Cathédrale St Etienne",
+      "time": "17:00"
     },
     {
       "date": "2026-12-30",
@@ -2083,6 +2124,17 @@
     },
     {
       "date": "2027-01-10",
+      "title": "AVUI NO HI HA Treureball -Ballem al GASTA-SOLES el dissabte 9/1/27 - TERRASSA",
+      "city": "Parc de Sant Jordi - TERRASSA",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/avui-no-hi-ha-treureball-terrassa",
+      "locality": "Terrassa",
+      "province": "Barcelona"
+    },
+    {
+      "date": "2027-01-10",
       "title": "Baile de Reis · Filippo Gambetta",
       "city": "Lisboa",
       "locality": "Lisboa",
@@ -2177,6 +2229,23 @@
       "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-105",
       "locality": "Terrassa",
       "province": "Barcelona"
+    },
+    {
+      "date": "2027-01-13",
+      "title": "Stage de danse Branle d'Ossau",
+      "city": "Bernadets-Dessus",
+      "locality": "Bernadets-Dessus",
+      "province": "Hautes-Pyrénées",
+      "region": "Occitanie",
+      "lat": 43.2133,
+      "lon": 0.2959,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/stage-de-danse-branle-ossau.wg7v6666",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "21:00"
     },
     {
       "date": "2027-01-14",
@@ -2676,6 +2745,23 @@
     },
     {
       "date": "2027-01-23",
+      "title": "Dançarém Janeiro",
+      "city": "Santarém",
+      "locality": "Santarém",
+      "province": "Santarém",
+      "region": "Santarém",
+      "lat": 39.32588,
+      "lon": -8.72817,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://facebook.com/events/s/dancarem-janeiro-santarem/965134569723269/",
+      "feed": "pt-fl",
+      "source": "Folk Lisboa · calendario de Portugal",
+      "country": "Portugal",
+      "time": "16:00"
+    },
+    {
+      "date": "2027-01-23",
       "title": "Concert de Sant Raimon · Escola Municipal de Música M. Dolors Calvet",
       "city": "Vilafranca del Penedès",
       "locality": "Vilafranca del Penedès",
@@ -2859,6 +2945,17 @@
       "venue": "Palacio Euskalduna · Hall II"
     },
     {
+      "date": "2027-01-27",
+      "title": "TREUREBALL - TERRASSA - Taller de danses del món",
+      "city": "Local Acondicionament - Sala Gran",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-107",
+      "locality": "Terrassa",
+      "province": "Barcelona"
+    },
+    {
       "date": "2027-01-29",
       "title": "Abraham Cupeiro",
       "city": "A Coruña",
@@ -3035,6 +3132,17 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
+    },
+    {
+      "date": "2027-02-03",
+      "title": "TREUREBALL - TERRASSA - Taller de danses del món",
+      "city": "Local Acondicionament - Sala Gran",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-108",
+      "locality": "Terrassa",
+      "province": "Barcelona"
     },
     {
       "date": "2027-02-03",
@@ -3504,6 +3612,15 @@
     },
     {
       "date": "2027-02-10",
+      "title": "AVUI NO HI HA TREUREBALL - TERRASSA - Ens trobem a l'enterrament del Carnestoltes",
+      "city": "Sortida de la rua mortuòria des del Raval de Montserrat",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/avui-no-hi-ha-treureball-terrassa-ens-trobem-a-lenterrament-del-carnestoltes-1"
+    },
+    {
+      "date": "2027-02-10",
       "title": "Atelier de danses traditionnelles d'Ariège et occitanes",
       "city": "Le Fossat",
       "locality": "Le Fossat",
@@ -3671,6 +3788,17 @@
       "time": "18:30"
     },
     {
+      "date": "2027-02-17",
+      "title": "TREUREBALL - TERRASSA - Taller de danses del món",
+      "city": "Local Acondicionament - Sala Gran",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-109",
+      "locality": "Terrassa",
+      "province": "Barcelona"
+    },
+    {
       "date": "2027-02-18",
       "title": "Trad E NHac",
       "city": "Pau",
@@ -3833,6 +3961,17 @@
       "url": "https://redecultural.gal/events/rosalia-cantareira-3/",
       "time": "11:30",
       "venue": "Casa da Cultura · Tallós"
+    },
+    {
+      "date": "2027-02-24",
+      "title": "TREUREBALL - TERRASSA - Taller de danses del món",
+      "city": "Local Acondicionament - Sala Gran",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-110",
+      "locality": "Terrassa",
+      "province": "Barcelona"
     },
     {
       "date": "2027-02-25",
@@ -4021,6 +4160,17 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
+    },
+    {
+      "date": "2027-03-03",
+      "title": "TREUREBALL - TERRASSA - Taller de danses del món",
+      "city": "Local Acondicionament - Sala Gran",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-111",
+      "locality": "Terrassa",
+      "province": "Barcelona"
     },
     {
       "date": "2027-03-03",
@@ -4447,6 +4597,17 @@
       "time": "18:30"
     },
     {
+      "date": "2027-03-10",
+      "title": "TREUREBALL - TERRASSA - Taller de danses del món",
+      "city": "Local Acondicionament - Sala Gran",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-112",
+      "locality": "Terrassa",
+      "province": "Barcelona"
+    },
+    {
       "date": "2027-03-12",
       "title": "Atelier danses trad & folk",
       "city": "Varilhes",
@@ -4620,6 +4781,17 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
+    },
+    {
+      "date": "2027-03-17",
+      "title": "TREUREBALL - TERRASSA - Taller de danses del món",
+      "city": "Local Acondicionament - Sala Gran",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-113",
+      "locality": "Terrassa",
+      "province": "Barcelona"
     },
     {
       "date": "2027-03-17",
@@ -6016,7 +6188,7 @@
     },
     {
       "date": "2027-08-18",
-      "title": "Balalahikou",
+      "title": "Balalahikou 2027",
       "city": "Alzen",
       "locality": "Alzen",
       "province": "Ariège",
@@ -6025,7 +6197,7 @@
       "lon": 1.4539,
       "type": "Festival",
       "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-08/balalahikou.7nkb87zp",
+      "url": "https://agendatrad.org/e_2027-08/balalahikou-2027.7nkb87zp",
       "feed": "fr-pyr",
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
