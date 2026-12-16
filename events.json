@@ -207,6 +207,36 @@
       "lon": -6.5907
     },
     {
+      "date": "2026-12-17",
+      "title": "Azarbe · Murcia por Navidad",
+      "city": "Murcia",
+      "locality": "Murcia",
+      "province": "Murcia",
+      "region": "Murcia",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.instagram.com/p/Dg9rPS6tDDh/",
+      "country": "España",
+      "venue": "Plaza de La Torrecilla",
+      "time": "19:30",
+      "source": "Instagram · @surefolkmusica"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Zubizarreta ahizpak · Presentación del libro-disco con trikitilaris",
+      "city": "Elgoibar",
+      "locality": "Elgoibar",
+      "province": "Gipuzkoa",
+      "region": "País Vasco",
+      "type": "Encuentro",
+      "diatonic": true,
+      "url": "https://trikitixa.eus/events/zubizarreta-ahizpak-liburu-aurkezpena-elgoibar/",
+      "country": "España",
+      "venue": "Aita Agirre Kulturgunea",
+      "time": "18:30",
+      "source": "Trikitixa Elkartea · Instagram"
+    },
+    {
       "date": "2026-12-18",
       "title": "Taller de dansa catalana",
       "city": "Casinet d'Hostafrancs",
@@ -376,6 +406,36 @@
       "country": "Portugal",
       "venue": "Fábrica Braço de Prata",
       "time": "22:00"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "A última foliada (do ano)",
+      "city": "Lugo",
+      "locality": "Lugo",
+      "province": "Lugo",
+      "region": "Galicia",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.instagram.com/p/Dg-_YWPRyPN/",
+      "country": "España",
+      "venue": "Sala FaCeLa · Ronda da Muralla, 165",
+      "time": "21:00",
+      "source": "Instagram · @oxeito.xabi"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Goig, especial de Nadal · Coral Contratemps",
+      "city": "Vic",
+      "locality": "Vic",
+      "province": "Barcelona",
+      "region": "Cataluña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.esdeveniments.cat/e/goig-especial-de-nadal-18-de-desembre-del-2026-b7269588-d165-47c9-bcae-a7a0a76d2130",
+      "country": "España",
+      "venue": "Espai ETC",
+      "time": "20:00",
+      "source": "Instagram · @fem.goig / Esdeveniments.cat"
     },
     {
       "date": "2026-12-19",
@@ -727,6 +787,36 @@
       "lon": -8.6469
     },
     {
+      "date": "2026-12-19",
+      "title": "Zubizarreta ahizpak · Kalejira abierta y presentación del libro-disco",
+      "city": "Zestoa",
+      "locality": "Zestoa",
+      "province": "Gipuzkoa",
+      "region": "País Vasco",
+      "type": "Encuentro",
+      "diatonic": true,
+      "url": "https://trikitixa.eus/events/zubizarreta-ahizpak-liburu-aurkezpena-zestoa/",
+      "country": "España",
+      "venue": "Herriko plaza · Udal Liburutegia",
+      "time": "12:00",
+      "source": "Trikitixa Elkartea · Instagram"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "L’arannà · Turmarí (Barcelona Festival de Nadal)",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "province": "Barcelona",
+      "region": "Cataluña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/l-aranna-99400680144",
+      "country": "España",
+      "venue": "Plaça de Catalunya",
+      "time": "19:00",
+      "source": "Instagram · @l_aranna / Ajuntament de Barcelona"
+    },
+    {
       "date": "2026-12-20",
       "title": "Ball amb Bauma",
       "city": "Plaça de la Vila (Santa Coloma de Gramenet)",
@@ -949,6 +1039,36 @@
       "feed": "mad",
       "source": "Agenda de Madrid",
       "time": "19:30"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "L’arannà · Turmarí (Barcelona Festival de Nadal)",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "province": "Barcelona",
+      "region": "Cataluña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/l-aranna-99400680144",
+      "country": "España",
+      "venue": "Plaça de Catalunya",
+      "time": "19:00",
+      "source": "Instagram · @l_aranna / Ajuntament de Barcelona"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Nadal amb Pinces · Vermut i nadales amb instruments",
+      "city": "Igualada",
+      "locality": "Igualada",
+      "province": "Barcelona",
+      "region": "Cataluña",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.instagram.com/p/Dg-zH1ZRkI6/",
+      "country": "España",
+      "venue": "Local del barri de Xauxa",
+      "time": "12:00",
+      "source": "Instagram · @folkigualada"
     },
     {
       "date": "2026-12-21",
@@ -1786,6 +1906,21 @@
       "lon": -4.7233
     },
     {
+      "date": "2027-01-03",
+      "title": "Día de las Reinas Magas · Encuentro de panderetas, jam y concierto de La Mala Hierba",
+      "city": "Pedreña",
+      "locality": "Pedreña",
+      "province": "Cantabria",
+      "region": "Cantabria",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.instagram.com/p/Dg78KX1DaEo/",
+      "country": "España",
+      "venue": "Espacio Jándala · Calle Evaristo Lavín, 140B",
+      "time": "13:00",
+      "source": "Instagram · @espaciojandala"
+    },
+    {
       "date": "2027-01-04",
       "title": "Rodrigo Cuevas",
       "city": "Pamplona",
@@ -2190,6 +2325,21 @@
       "time": "15:00"
     },
     {
+      "date": "2027-01-10",
+      "title": "L’arannà · Turmarí",
+      "city": "Eivissa",
+      "locality": "Eivissa",
+      "province": "Illes Balears",
+      "region": "Islas Baleares",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://laranna.com/concerts/",
+      "country": "España",
+      "venue": "Auditori de Cas Serres",
+      "time": "19:00",
+      "source": "Instagram · @l_aranna / web oficial"
+    },
+    {
       "date": "2027-01-11",
       "title": "DANSETES: Curs de danses tradicionals i de ball de plaça a El Tallaret. Curs 2026/2027 - 2n trimestre",
       "city": "Casal Popular El Tallaret",
@@ -2289,6 +2439,20 @@
       "province": "Bizkaia",
       "venue": "Cotton Club",
       "time": "20:00"
+    },
+    {
+      "date": "2027-01-14",
+      "title": "Taller de violí amb Marc Xarau · Inici del curs",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "province": "Barcelona",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://www.instagram.com/p/Dg-QuK8hfN1/",
+      "country": "España",
+      "venue": "CAT Tradicionàrius",
+      "source": "Instagram · @marcxarau / @tradicionarius"
     },
     {
       "date": "2027-01-15",
@@ -3738,6 +3902,21 @@
       "region": "Cataluña",
       "lat": 41.6147,
       "lon": 0.6267
+    },
+    {
+      "date": "2027-02-13",
+      "title": "L’arannà · Turmarí (Refugi Sonor)",
+      "city": "Tarragona",
+      "locality": "Tarragona",
+      "province": "Tarragona",
+      "region": "Cataluña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://bankrobber.net/concerts/",
+      "country": "España",
+      "venue": "Claustre del Seminari",
+      "time": "19:00",
+      "source": "Instagram · @l_aranna / Bankrobber"
     },
     {
       "date": "2027-02-14",
