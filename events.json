@@ -1040,6 +1040,19 @@
     },
     {
       "date": "2026-12-20",
+      "title": "Penalba & Gené · D’un temps, d’un país. 30 anys",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://barnasants.com/esdeveniments/penalba-gene-4/",
+      "time": "18:00",
+      "venue": "Teatre l’Aliança del Poblenou"
+    },
+    {
+      "date": "2026-12-20",
       "title": "Carlos Núñez",
       "city": "Ferrol",
       "venue": "Teatro Jofre",
@@ -1979,6 +1992,18 @@
     },
     {
       "date": "2027-01-05",
+      "title": "Cantar dos Reis",
+      "city": "Funchal",
+      "locality": "Funchal",
+      "region": "Madeira",
+      "province": "Madeira",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://visitmadeira.com/pt/a-acontecer/eventos/festas-de-natal-e-fim-de-ano/",
+      "country": "Portugal"
+    },
+    {
+      "date": "2027-01-05",
       "title": "De festa cos Viqueiras · Os Viqueiras de Ordes",
       "city": "Santiso",
       "locality": "Santiso",
@@ -2293,6 +2318,20 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "14:00"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "7e Nuit du Trad en Périgord · Accordéon diatonique et bal",
+      "city": "Périgueux",
+      "locality": "Périgueux",
+      "region": "Nouvelle-Aquitaine",
+      "province": "Dordogne",
+      "type": "Encuentro",
+      "diatonic": true,
+      "url": "https://www.helloasso.com/associations/lo-bornat-dau-perigord/evenements/billetterie-7eme-nuit-du-trad-en-perigord",
+      "time": "14:00",
+      "venue": "Salle de la Filature",
+      "country": "Francia"
     },
     {
       "date": "2027-01-09",
@@ -2621,6 +2660,19 @@
     },
     {
       "date": "2027-01-15",
+      "title": "Bèc, Diluvienne, Bal del Lòp, Duo Plodocus et Chopska · Trad’Hivernales",
+      "city": "Sommières",
+      "locality": "Sommières",
+      "region": "Occitanie",
+      "province": "Gard",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://www.tradhivernales.com/programme/",
+      "time": "18:30",
+      "country": "Francia"
+    },
+    {
+      "date": "2027-01-15",
       "title": "Divés Trad",
       "city": "Lons",
       "locality": "Lons",
@@ -2735,6 +2787,34 @@
     },
     {
       "date": "2027-01-16",
+      "title": "Nativo · Tiago Manuel Soares",
+      "city": "Lamego",
+      "locality": "Lamego",
+      "region": "Viseu",
+      "province": "Viseu",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.e-cultura.pt/evento/57324",
+      "venue": "Teatro Ribeiro Conceição",
+      "country": "Portugal"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "Stage d’accordéon diatonique avec Bill Vétillard",
+      "city": "Sillé-le-Guillaume",
+      "locality": "Sillé-le-Guillaume",
+      "region": "Pays de la Loire",
+      "province": "Sarthe",
+      "type": "Taller",
+      "diatonic": true,
+      "url": "https://www.sarthetourisme.com/agenda/stage-daccordeon-diatonique/",
+      "end_date": "2027-01-17",
+      "time": "10:00",
+      "venue": "Maison de la Musique",
+      "country": "Francia"
+    },
+    {
+      "date": "2027-01-16",
       "title": "Taller de danses i ball vermut amb Josep Mas · Festes de Sant Raimon",
       "city": "Vilafranca del Penedès",
       "locality": "Vilafranca del Penedès",
@@ -2757,6 +2837,20 @@
       "url": "https://guia.barcelona.cat/ca/detall/taller-balls-de-placa-folk-i-festes-d-arreu_99400792677.html",
       "time": "11:00",
       "venue": "Centre Cultural Albareda"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "Atelier d’accordéon diatonique avec Clément Bobinet",
+      "city": "Gif-sur-Yvette",
+      "locality": "Gif-sur-Yvette",
+      "region": "Île-de-France",
+      "province": "Essonne",
+      "type": "Taller",
+      "diatonic": true,
+      "url": "https://www.tamm-kreiz.bzh/stage/2599/",
+      "time": "13:00",
+      "venue": "Maison du parc",
+      "country": "Francia"
     },
     {
       "date": "2027-01-16",
@@ -3004,6 +3098,18 @@
       "lat": 37.98351,
       "lon": -1.11359,
       "social_url": "https://www.instagram.com/p/Dgz3QdLABMh/"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "Nativo · Tiago Manuel Soares",
+      "city": "Mondim de Basto",
+      "locality": "Mondim de Basto",
+      "region": "Vila Real",
+      "province": "Vila Real",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.e-cultura.pt/evento/57324",
+      "country": "Portugal"
     },
     {
       "date": "2027-01-23",
@@ -3289,6 +3395,33 @@
     },
     {
       "date": "2027-01-29",
+      "title": "Sorguen · Muntanya avall",
+      "city": "La Seu d’Urgell",
+      "locality": "La Seu d’Urgell",
+      "region": "Cataluña",
+      "province": "Lleida",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.apropacultura.org/ca/event/concert-de-sorguen",
+      "time": "20:00",
+      "venue": "Sala Sant Domènec"
+    },
+    {
+      "date": "2027-01-29",
+      "title": "Ducasse",
+      "city": "Dinan",
+      "locality": "Dinan",
+      "region": "Bretagne",
+      "province": "Côtes-d’Armor",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.dinan-agglomeration.fr/agenda/ducasse/",
+      "time": "20:30",
+      "venue": "Le Labo",
+      "country": "Francia"
+    },
+    {
+      "date": "2027-01-29",
       "title": "Malvariche · FolkFest",
       "city": "Barranda",
       "venue": "Centro Cultural Pepe Salcedo",
@@ -3376,6 +3509,20 @@
       "province": "Madrid",
       "venue": "Teatro Adolfo Marsillach",
       "time": "20:00"
+    },
+    {
+      "date": "2027-01-30",
+      "title": "Bia Maria · Square",
+      "city": "Braga",
+      "locality": "Braga",
+      "region": "Braga",
+      "province": "Braga",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://theatrocirco.com/event/square-estudo-do-meio-bia-maria/",
+      "time": "22:00",
+      "venue": "Theatro Circo · Sala Principal",
+      "country": "Portugal"
     },
     {
       "date": "2027-01-31",
@@ -3646,6 +3793,18 @@
       "type": "Concierto",
       "locality": "Vitoria-Gasteiz",
       "province": "Araba/Álava"
+    },
+    {
+      "date": "2027-02-06",
+      "title": "Nativo · Tiago Manuel Soares",
+      "city": "São João da Madeira",
+      "locality": "São João da Madeira",
+      "region": "Aveiro",
+      "province": "Aveiro",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.e-cultura.pt/evento/57324",
+      "country": "Portugal"
     },
     {
       "date": "2027-02-06",
@@ -3967,6 +4126,18 @@
     },
     {
       "date": "2027-02-12",
+      "title": "Adelante 6tet! · Guillaume Lopez",
+      "city": "Boucau",
+      "locality": "Boucau",
+      "region": "Nouvelle-Aquitaine",
+      "province": "Pyrénées-Atlantiques",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.guillaume-lopez.fr/agenda/",
+      "country": "Francia"
+    },
+    {
+      "date": "2027-02-12",
       "title": "Dancejada",
       "city": "Pau",
       "locality": "Pau",
@@ -4085,6 +4256,19 @@
     },
     {
       "date": "2027-02-14",
+      "title": "Foliadas e Alboradas · No Cómbaro Tradicional",
+      "city": "Paderne",
+      "locality": "Samede",
+      "region": "Galicia",
+      "province": "A Coruña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://redecultural.gal/events/foliadas-e-alboradas/",
+      "time": "13:00",
+      "venue": "Campo da festa de Samede"
+    },
+    {
+      "date": "2027-02-14",
       "title": "Stage d’accordéon diatonique avec Yann-Fañch Perroches",
       "city": "Quéven",
       "locality": "Quéven",
@@ -4176,6 +4360,18 @@
     },
     {
       "date": "2027-02-19",
+      "title": "Foliada e Fest-Noz · Rabuña!",
+      "city": "A Coruña",
+      "locality": "A Coruña",
+      "region": "Galicia",
+      "province": "A Coruña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.coruna.gal/web/gl/actualidade/novas/nova/o-concello-impulsa-rabuna-un-novo-ciclo-para-converter-a-coruna-nun-referente-da-musica-tradicional/suceso/1453936418870",
+      "venue": "Fórum Metropolitano"
+    },
+    {
+      "date": "2027-02-19",
       "title": "Rencontre Musicien-nes-Danseureuses",
       "city": "Massat",
       "locality": "Massat",
@@ -4237,6 +4433,18 @@
       "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-4",
       "locality": "Vic",
       "province": "Barcelona"
+    },
+    {
+      "date": "2027-02-20",
+      "title": "Nativo · Tiago Manuel Soares",
+      "city": "Coimbra",
+      "locality": "Coimbra",
+      "region": "Coimbra",
+      "province": "Coimbra",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.e-cultura.pt/evento/57324",
+      "country": "Portugal"
     },
     {
       "date": "2027-02-20",
@@ -4501,6 +4709,19 @@
       "url": "https://agendatrad.org/e_2027-02/tit-bal.kx2pxvxh",
       "country": "Francia",
       "time": "15:00"
+    },
+    {
+      "date": "2027-02-28",
+      "title": "Pau · Orquestra de Músiques d’Arrel de Catalunya (OMAC)",
+      "city": "Figueres",
+      "locality": "Figueres",
+      "region": "Cataluña",
+      "province": "Girona",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.figueresaescena.cat/ca/programacio/c/844-pau.html",
+      "time": "18:00",
+      "venue": "Teatre Municipal el Jardí"
     },
     {
       "date": "2027-02-28",
@@ -4979,6 +5200,31 @@
       "province": "Barcelona"
     },
     {
+      "date": "2027-03-11",
+      "title": "Adelante! · Barnasants",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://barnasants.com/esdeveniments/adelante-bs-catalunya/",
+      "time": "20:00",
+      "venue": "Teatre l’Aliança del Poblenou"
+    },
+    {
+      "date": "2027-03-12",
+      "title": "Brúa + BÖJ · Ducia e Pico",
+      "city": "Boiro",
+      "locality": "Boiro",
+      "region": "Galicia",
+      "province": "A Coruña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.cultura.gal/gl/nova/129240",
+      "venue": "A Pousada da Galiza Imaxinaria"
+    },
+    {
       "date": "2027-03-12",
       "title": "Atelier danses trad & folk",
       "city": "Varilhes",
@@ -5208,6 +5454,18 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
+    },
+    {
+      "date": "2027-03-18",
+      "title": "Minifundio · Anti & Lucas (Rabuña!)",
+      "city": "A Coruña",
+      "locality": "A Coruña",
+      "region": "Galicia",
+      "province": "A Coruña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.coruna.gal/web/gl/actualidade/novas/nova/o-concello-impulsa-rabuna-un-novo-ciclo-para-converter-a-coruna-nun-referente-da-musica-tradicional/suceso/1453936418870",
+      "venue": "Fórum Metropolitano"
     },
     {
       "date": "2027-03-18",
@@ -5506,6 +5764,19 @@
       "country": "Francia"
     },
     {
+      "date": "2027-04-02",
+      "title": "Delameseta",
+      "city": "Oviedo",
+      "locality": "Oviedo",
+      "region": "Asturias",
+      "province": "Asturias",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://tickety.es/event/delameseta-en-oviedo",
+      "time": "21:00",
+      "venue": "Lata de Zinc"
+    },
+    {
       "date": "2027-04-03",
       "title": "Sauts à la Halla",
       "city": "Pau",
@@ -5710,6 +5981,18 @@
     },
     {
       "date": "2027-04-24",
+      "title": "Tánea · Rabuña!",
+      "city": "A Coruña",
+      "locality": "A Coruña",
+      "region": "Galicia",
+      "province": "A Coruña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.coruna.gal/web/gl/actualidade/novas/nova/o-concello-impulsa-rabuna-un-novo-ciclo-para-converter-a-coruna-nun-referente-da-musica-tradicional/suceso/1453936418870",
+      "venue": "Fórum Metropolitano"
+    },
+    {
+      "date": "2027-04-24",
       "title": "Bal à Artix",
       "city": "Artix",
       "locality": "Artix",
@@ -5735,6 +6018,20 @@
       "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-4",
       "locality": "Vic",
       "province": "Barcelona"
+    },
+    {
+      "date": "2027-04-25",
+      "title": "Stage de chant à danser avec Guillaume Lopez",
+      "city": "Miramont-de-Comminges",
+      "locality": "Miramont-de-Comminges",
+      "region": "Occitanie",
+      "province": "Haute-Garonne",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-04/stage-chant-danser-guillaume-lopez-gaudens.8wbqzjws",
+      "time": "10:00",
+      "venue": "Salle Bougez bougez",
+      "country": "Francia"
     },
     {
       "date": "2027-04-25",
@@ -5897,6 +6194,19 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "19:00"
+    },
+    {
+      "date": "2027-05-16",
+      "title": "Lo Bal del Lòp",
+      "city": "Saint-Sever-de-Rustan",
+      "locality": "Saint-Sever-de-Rustan",
+      "region": "Occitanie",
+      "province": "Hautes-Pyrénées",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.guillaume-lopez.fr/agenda/",
+      "venue": "Abbaye de Saint-Sever-de-Rustan",
+      "country": "Francia"
     },
     {
       "date": "2027-05-19",
@@ -6401,6 +6711,18 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-07-16"
+    },
+    {
+      "date": "2027-07-15",
+      "title": "Nativo · Tiago Manuel Soares (Drumdão)",
+      "city": "Santa Comba Dão",
+      "locality": "Santa Comba Dão",
+      "region": "Viseu",
+      "province": "Viseu",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.e-cultura.pt/evento/57324",
+      "country": "Portugal"
     },
     {
       "date": "2027-07-16",
