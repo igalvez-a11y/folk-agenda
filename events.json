@@ -176,6 +176,20 @@
     },
     {
       "date": "2026-12-17",
+      "title": "Concerto do Grupo de Cavaquinhos da Universidade Sénior Jerónimo Cardoso",
+      "city": "Lamego",
+      "locality": "Lamego",
+      "region": "Viseu",
+      "province": "Viseu",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.lamegoon.pt/pt/agenda/lamego-vive-natal-encantado",
+      "time": "15:00",
+      "venue": "Avenida Dr. Alfredo de Sousa",
+      "country": "Portugal"
+    },
+    {
+      "date": "2026-12-17",
       "title": "Zubizarreta ahizpak · Presentación del libro-disco con trikitilaris",
       "city": "Elgoibar",
       "locality": "Elgoibar",
@@ -1508,6 +1522,20 @@
     },
     {
       "date": "2026-12-27",
+      "title": "Concerto do Grupo de Cavaquinhos de Ferreirim",
+      "city": "Lamego",
+      "locality": "Lamego",
+      "region": "Viseu",
+      "province": "Viseu",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.lamegoon.pt/pt/agenda/lamego-vive-natal-encantado",
+      "time": "15:00",
+      "venue": "Avenida Dr. Alfredo de Sousa",
+      "country": "Portugal"
+    },
+    {
+      "date": "2026-12-27",
       "title": "Concert à Pont-l'Abbé",
       "city": "Pont-l'Abbé",
       "locality": "Pont-l'Abbé",
@@ -1820,6 +1848,20 @@
     },
     {
       "date": "2027-01-02",
+      "title": "Cantar das Janeiras · Grupo de Cantares de Janeiras de Lalim",
+      "city": "Lamego",
+      "locality": "Lamego",
+      "region": "Viseu",
+      "province": "Viseu",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.lamegoon.pt/pt/agenda/lamego-vive-natal-encantado",
+      "time": "15:00",
+      "venue": "Avenida Dr. Alfredo de Sousa",
+      "country": "Portugal"
+    },
+    {
+      "date": "2027-01-02",
       "title": "'Entre Nochebuena y Reyes' (LA BAZANCA)",
       "city": "Renedo de Esgueva",
       "locality": "Renedo de Esgueva",
@@ -1937,6 +1979,19 @@
     },
     {
       "date": "2027-01-05",
+      "title": "De festa cos Viqueiras · Os Viqueiras de Ordes",
+      "city": "Santiso",
+      "locality": "Visantoña",
+      "region": "Galicia",
+      "province": "A Coruña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://redecultural.gal/events/de-festa-cos-viqueiras-2/",
+      "time": "18:00",
+      "venue": "Pavillón de Visantoña"
+    },
+    {
+      "date": "2027-01-05",
       "title": "atelier danses trad folk",
       "city": "Mirepoix",
       "locality": "Mirepoix",
@@ -1964,6 +2019,20 @@
       "url": "https://www.cm-gouveia.pt/noticias/cantar-das-janeiras-2027/",
       "country": "Portugal",
       "venue": "Teatro Cine de Gouveia"
+    },
+    {
+      "date": "2027-01-06",
+      "title": "Cantar os Reis · Grupo de Cavaquinhos da Universidade Sénior Jerónimo Cardoso",
+      "city": "Lamego",
+      "locality": "Lamego",
+      "region": "Viseu",
+      "province": "Viseu",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.lamegoon.pt/pt/agenda/lamego-vive-natal-encantado",
+      "time": "15:00",
+      "venue": "Avenida Dr. Alfredo de Sousa",
+      "country": "Portugal"
     },
     {
       "date": "2027-01-06",
@@ -2258,6 +2327,20 @@
       "time": "21:00"
     },
     {
+      "date": "2027-01-09",
+      "title": "Cantar dos Reis",
+      "city": "Ponte de Lima",
+      "locality": "Ponte de Lima",
+      "region": "Viana do Castelo",
+      "province": "Viana do Castelo",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://aquiha.pt/ponte-de-lima/eventos/natal-vila-2026/cantar-reis-jan-2027/",
+      "time": "21:00",
+      "venue": "Pavilhão de Feiras e Exposições",
+      "country": "Portugal"
+    },
+    {
       "date": "2027-01-10",
       "title": "AVUI NO HI HA Treureball -Ballem al GASTA-SOLES el dissabte 9/1/27 - TERRASSA",
       "city": "Parc de Sant Jordi - TERRASSA",
@@ -2323,6 +2406,20 @@
       "url": "https://www.cm-fafe.pt/noticia/XL-Encontro-de-Cantadores-de-Reis-do-concelho-de-Fafe",
       "country": "Portugal",
       "time": "15:00"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "Encontro de Cantadores de Janeiras · Rancho Regional de Fafel",
+      "city": "Lamego",
+      "locality": "Lamego",
+      "region": "Viseu",
+      "province": "Viseu",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.lamegoon.pt/pt/agenda/lamego-vive-natal-encantado",
+      "time": "16:00",
+      "venue": "Teatro Ribeiro Conceição",
+      "country": "Portugal"
     },
     {
       "date": "2027-01-10",
@@ -2694,6 +2791,20 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "16:30"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "Vamos Cantar as Janeiras 2027",
+      "city": "Sobreda",
+      "locality": "Sobreda",
+      "region": "Setúbal",
+      "province": "Setúbal",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.cm-almada.pt/vamos-cantar-as-janeiras-2027",
+      "time": "18:00",
+      "venue": "Solar dos Zagallos",
+      "country": "Portugal"
     },
     {
       "date": "2027-01-16",
@@ -3151,6 +3262,20 @@
     },
     {
       "date": "2027-01-29",
+      "title": "Bal d’hiver de la Calandreta de Gaillac",
+      "city": "Gaillac",
+      "locality": "Gaillac",
+      "region": "Occitanie",
+      "province": "Tarn",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.helloasso.com/associations/calandreta-del-galhagues/evenements/bal-d-hiver-avec-karpostal-et-loop-trad-et-emmaus-29-janvier-2027-mjc-gaillac",
+      "time": "19:00",
+      "venue": "MJC de Gaillac",
+      "country": "Francia"
+    },
+    {
+      "date": "2027-01-29",
       "title": "Audición de música tradicional · Escola Municipal de Música",
       "city": "A Coruña",
       "locality": "A Coruña",
@@ -3340,6 +3465,18 @@
     },
     {
       "date": "2027-02-04",
+      "title": "Carnestoltes tradicional · Escola Folk del Pirineu, Moixons del Segre i Gra de Palla",
+      "city": "Bellver de Cerdanya",
+      "locality": "Bellver de Cerdanya",
+      "region": "Cataluña",
+      "province": "Lleida",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://guiaactivitats.aralleida.cat/events/carnestoltes-tradicional-bellver-de-cerdanya-cerdanya-3/",
+      "end_date": "2027-02-10"
+    },
+    {
+      "date": "2027-02-04",
       "title": "Trad E NHac",
       "city": "Pau",
       "locality": "Pau",
@@ -3457,6 +3594,20 @@
       "lon": -1.1302
     },
     {
+      "date": "2027-02-05",
+      "title": "Balèti avec ZaMic",
+      "city": "Cuxac-Cabardès",
+      "locality": "Cuxac-Cabardès",
+      "region": "Occitanie",
+      "province": "Aude",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-02/baleti.8m28rqwh",
+      "time": "20:30",
+      "venue": "Salle des Fêtes",
+      "country": "Francia"
+    },
+    {
       "date": "2027-02-06",
       "title": "Alosa",
       "city": "Sant Cugat del Vallès",
@@ -3540,6 +3691,20 @@
       "url": "https://www.olotcultura.cat/agenda/acte/garrotxinarius-6/",
       "time": "17:00",
       "venue": "Sala El Torín"
+    },
+    {
+      "date": "2027-02-06",
+      "title": "Lurodei · Festival Détours de chant",
+      "city": "Toulouse",
+      "locality": "Toulouse",
+      "region": "Occitanie",
+      "province": "Haute-Garonne",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.comdt.org/evenement/lurodei-festival-detours-de-chant/",
+      "time": "17:00",
+      "venue": "COMDT",
+      "country": "Francia"
     },
     {
       "date": "2027-02-06",
@@ -4075,6 +4240,19 @@
     },
     {
       "date": "2027-02-20",
+      "title": "Pau · Orquestra de Músiques d’Arrel de Catalunya (OMAC)",
+      "city": "Mataró",
+      "locality": "Mataró",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.culturamataro.cat/agenda-cultura/2027-pau-orquestra-de-musiques-darrel-de-catalunya-omac",
+      "time": "20:00",
+      "venue": "Teatre Monumental"
+    },
+    {
+      "date": "2027-02-20",
       "title": "Xosé Lois Romero & Aliboria · Magma (Rabuña!)",
       "city": "A Coruña",
       "region": "Galicia",
@@ -4164,6 +4342,20 @@
       "url": "https://tickety.es/event/abonament-rubrifolkum-2027",
       "venue": "Cal Ninyo",
       "end_date": "2027-02-27"
+    },
+    {
+      "date": "2027-02-25",
+      "title": "Serada musicaire·as dançaire·as amb Bèc",
+      "city": "Toulouse",
+      "locality": "Toulouse",
+      "region": "Occitanie",
+      "province": "Haute-Garonne",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://www.comdt.org/evenement/serada-musicaire%C2%B7as-dancaire%C2%B7as-rencontres-musicien%C2%B7nes-danseur%C2%B7ses-2/",
+      "time": "20:30",
+      "venue": "COMDT",
+      "country": "Francia"
     },
     {
       "date": "2027-02-26",
@@ -4822,6 +5014,20 @@
     },
     {
       "date": "2027-03-12",
+      "title": "Bèc · Concert-bal occitan",
+      "city": "Toulouse",
+      "locality": "Toulouse",
+      "region": "Occitanie",
+      "province": "Haute-Garonne",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.comdt.org/evenement/bec/",
+      "time": "20:00",
+      "venue": "COMDT",
+      "country": "Francia"
+    },
+    {
+      "date": "2027-03-12",
       "title": "Ruthie Foster · MUD Festival Músiques Disperses",
       "city": "Lleida",
       "region": "Cataluña",
@@ -4912,6 +5118,20 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "21:00"
+    },
+    {
+      "date": "2027-03-13",
+      "title": "Bal occitan",
+      "city": "Terre-de-Bancalié",
+      "locality": "Ronel",
+      "region": "Occitanie",
+      "province": "Tarn",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.vivop.fr/ville/terre-de-bancalie-81233/evenement/bal-occitan/OAT_86468555",
+      "time": "21:00",
+      "venue": "Salle polyvalente de Ronel",
+      "country": "Francia"
     },
     {
       "date": "2027-03-14",
@@ -5075,6 +5295,19 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "09:30"
+    },
+    {
+      "date": "2027-03-20",
+      "title": "La Baula · Cicle d’Arrel",
+      "city": "Manresa",
+      "locality": "Manresa",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.kursaal.cat/programacio/acte/la-baula",
+      "time": "18:00",
+      "venue": "Kursaal · Sala Petita"
     },
     {
       "date": "2027-03-20",
@@ -5256,6 +5489,21 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:00"
+    },
+    {
+      "date": "2027-04-02",
+      "title": "Week-end trad de Galaor · Stages d’accordéon diatonique et bal",
+      "city": "Rouen",
+      "locality": "Rouen",
+      "region": "Normandie",
+      "province": "Seine-Maritime",
+      "type": "Encuentro",
+      "diatonic": true,
+      "url": "https://www.galaor.com/node/4256",
+      "end_date": "2027-04-04",
+      "time": "20:00",
+      "venue": "MJC Rouen rive gauche / École de musique de Rouen",
+      "country": "Francia"
     },
     {
       "date": "2027-04-03",
@@ -5729,6 +5977,19 @@
       "url": "https://escolafolkdelpirineu.tradicionarius.cat/inici/tallers-en-caps-de-setmana/grup-dacordions-diat%C3%B2nics"
     },
     {
+      "date": "2027-05-22",
+      "title": "Tonades populars i d’arrel · Cor d’Adults de l’Esclat i Botònics",
+      "city": "Manresa",
+      "locality": "Manresa",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.kursaal.cat/programacio/acte/cor-dadults-de-lesclat-i-botonics",
+      "time": "18:00",
+      "venue": "Kursaal · Sala Petita"
+    },
+    {
       "country": "Francia",
       "diatonic": false,
       "locality": "Tarbes",
@@ -5888,6 +6149,20 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "12:30"
+    },
+    {
+      "date": "2027-06-21",
+      "title": "Fête de la musique · Bals traditionnels du COMDT",
+      "city": "Toulouse",
+      "locality": "Toulouse",
+      "region": "Occitanie",
+      "province": "Haute-Garonne",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.comdt.org/evenement/fete-de-la-musique-6/",
+      "time": "19:00",
+      "venue": "Jardin Raymond VI",
+      "country": "Francia"
     },
     {
       "date": "2027-06-23",
@@ -6221,6 +6496,45 @@
       "end_date": "2027-07-31"
     },
     {
+      "date": "2027-07-23",
+      "title": "Festival Internacional de Folclore RIO",
+      "city": "Barcelinhos",
+      "locality": "Barcelinhos",
+      "region": "Braga",
+      "province": "Braga",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.org/festival/portugal/4214",
+      "end_date": "2027-08-01",
+      "country": "Portugal"
+    },
+    {
+      "date": "2027-07-23",
+      "title": "Moreira Folkfest · Festival Internacional de Folclore da Maia",
+      "city": "Maia",
+      "locality": "Maia",
+      "region": "Porto",
+      "province": "Porto",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.org/festival/portugal/4216",
+      "end_date": "2027-07-30",
+      "country": "Portugal"
+    },
+    {
+      "date": "2027-07-27",
+      "title": "Festifolk Ponte Sor",
+      "city": "Ponte de Sor",
+      "locality": "Ponte de Sor",
+      "region": "Portalegre",
+      "province": "Portalegre",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.org/festival/portugal/4210",
+      "end_date": "2027-08-01",
+      "country": "Portugal"
+    },
+    {
       "date": "2027-07-28",
       "end_date": "2027-08-01",
       "title": "54.º Festival Folklórico de los Pirineos",
@@ -6233,6 +6547,19 @@
       "lon": -0.5495,
       "locality": "Jaca",
       "province": "Huesca"
+    },
+    {
+      "date": "2027-07-30",
+      "title": "Folk Cinfães · Art’s & Danças do Mundo",
+      "city": "Cinfães",
+      "locality": "Cinfães",
+      "region": "Viseu",
+      "province": "Viseu",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.org/festival/portugal/4202",
+      "end_date": "2027-08-08",
+      "country": "Portugal"
     },
     {
       "date": "2027-08-02",
