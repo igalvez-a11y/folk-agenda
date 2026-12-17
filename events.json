@@ -5260,6 +5260,19 @@
     },
     {
       "date": "2027-03-05",
+      "title": "La Violinada",
+      "city": "Argelaguer",
+      "locality": "Argelaguer",
+      "venue": "Argelaguer",
+      "province": "Girona",
+      "region": "Cataluña",
+      "country": "España",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://laviolinada.cat/"
+    },
+    {
+      "date": "2027-03-05",
       "title": "Folkestoltes 2027 - Qrambla - Girona",
       "city": "Factoria Cultural Coma Cros, Salt",
       "region": "Cataluña",
@@ -5349,19 +5362,6 @@
       "region": "Cataluña",
       "lat": 41.9748,
       "lon": 2.7927
-    },
-    {
-      "date": "2027-03-05",
-      "title": "La Violinada",
-      "city": "Argelaguer",
-      "locality": "Argelaguer",
-      "venue": "Argelaguer",
-      "province": "Girona",
-      "region": "Cataluña",
-      "country": "España",
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://laviolinada.cat/"
     },
     {
       "date": "2027-03-06",
