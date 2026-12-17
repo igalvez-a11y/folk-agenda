@@ -110,6 +110,19 @@
     },
     {
       "date": "2026-12-17",
+      "title": "Festa final dels tallers del CAT · Concert i ball folk",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/2026/tr%C3%A0d-tardor26/festa-final-dels-tallers-del-cat",
+      "time": "20:00",
+      "venue": "CAT Tradicionàrius · Auditori Jordi Fàbregas"
+    },
+    {
+      "date": "2026-12-17",
       "title": "Stage de branle du Haut-Agenais et de rondeau de Samatan",
       "city": "Anères",
       "locality": "Anères",
@@ -124,19 +137,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "20:00"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Festa final dels tallers del CAT · Concert i ball folk",
-      "city": "Barcelona",
-      "locality": "Barcelona",
-      "region": "Cataluña",
-      "province": "Barcelona",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://traddigital.tradicionarius.cat/traddigital/2026/tr%C3%A0d-tardor26/festa-final-dels-tallers-del-cat",
-      "time": "20:00",
-      "venue": "CAT Tradicionàrius · Auditori Jordi Fàbregas"
     },
     {
       "date": "2026-12-17",
@@ -2170,6 +2170,20 @@
     },
     {
       "date": "2027-01-06",
+      "title": "Cantos de Janeiras",
+      "city": "Évora",
+      "locality": "Évora",
+      "region": "Évora",
+      "province": "Évora",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.cm-evora.pt/eventos/programacao-natal-2026/",
+      "country": "Portugal",
+      "time": "18:30",
+      "end_date": "2027-01-08"
+    },
+    {
+      "date": "2027-01-06",
       "title": "Atelier de danses traditionnelles d'Ariège et occitanes",
       "city": "Le Fossat",
       "locality": "Le Fossat",
@@ -2184,20 +2198,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
-    },
-    {
-      "date": "2027-01-06",
-      "title": "Cantos de Janeiras",
-      "city": "Évora",
-      "locality": "Évora",
-      "region": "Évora",
-      "province": "Évora",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://www.cm-evora.pt/eventos/programacao-natal-2026/",
-      "country": "Portugal",
-      "time": "18:30",
-      "end_date": "2027-01-08"
     },
     {
       "date": "2027-01-07",
@@ -4868,6 +4868,20 @@
     },
     {
       "date": "2027-02-20",
+      "title": "AlulA · Concert-bal folk",
+      "city": "Crolles",
+      "locality": "Crolles",
+      "region": "Auvergne-Rhône-Alpes",
+      "province": "Isère",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://cmtra.org/agenda/agenda/3873/Concert-balALULA",
+      "country": "Francia",
+      "time": "20:30",
+      "venue": "Le Projo"
+    },
+    {
+      "date": "2027-02-20",
       "title": "Bal trad avec le Bal aux doigts",
       "city": "Saint-Quentin-la-Tour",
       "locality": "Saint-Quentin-la-Tour",
@@ -4882,20 +4896,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "20:30"
-    },
-    {
-      "date": "2027-02-20",
-      "title": "AlulA · Concert-bal folk",
-      "city": "Crolles",
-      "locality": "Crolles",
-      "region": "Auvergne-Rhône-Alpes",
-      "province": "Isère",
-      "type": "Baile",
-      "diatonic": true,
-      "url": "https://cmtra.org/agenda/agenda/3873/Concert-balALULA",
-      "country": "Francia",
-      "time": "20:30",
-      "venue": "Le Projo"
     },
     {
       "date": "2027-02-20",
@@ -7202,7 +7202,7 @@
       "date": "2027-07-03",
       "title": "59a Cantada d’Havaneres de Calella de Palafrugell",
       "city": "Palafrugell",
-      "locality": "Calella de Palafrugell",
+      "locality": "Palafrugell",
       "region": "Cataluña",
       "province": "Girona",
       "type": "Concierto",
