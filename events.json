@@ -5351,6 +5351,19 @@
       "lon": 2.7927
     },
     {
+      "date": "2027-03-05",
+      "title": "La Violinada",
+      "city": "Argelaguer",
+      "locality": "Argelaguer",
+      "venue": "Argelaguer",
+      "province": "Girona",
+      "region": "Cataluña",
+      "country": "España",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://laviolinada.cat/"
+    },
+    {
       "date": "2027-03-06",
       "title": "Curs de Ball de Bot a Osona",
       "city": "Centre cívic de la Guixa, Vic",
