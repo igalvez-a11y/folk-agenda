@@ -854,6 +854,23 @@
     },
     {
       "date": "2026-12-20",
+      "title": "Sigue en directo la Final del Campeonato de Bertsolaris de Euskal Herria 2026",
+      "city": "Pamplona/Iruña",
+      "locality": "Pamplona/Iruña",
+      "province": "Navarra",
+      "region": "Navarra",
+      "lat": 42.79539,
+      "lon": -1.63471,
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026121609030432/es_def/index.shtml",
+      "feed": "eus",
+      "source": "Kulturklik",
+      "venue": "Navarra Arena",
+      "time": "10:35"
+    },
+    {
+      "date": "2026-12-20",
       "title": "Final del Campeonato de Bertsolaris de Euskal Herria 2026",
       "city": "Pamplona/Iruña",
       "locality": "Pamplona/Iruña",
