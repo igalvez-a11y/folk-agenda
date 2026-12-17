@@ -127,6 +127,19 @@
     },
     {
       "date": "2026-12-17",
+      "title": "Festa final dels tallers del CAT · Concert i ball folk",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/2026/tr%C3%A0d-tardor26/festa-final-dels-tallers-del-cat",
+      "time": "20:00",
+      "venue": "CAT Tradicionàrius · Auditori Jordi Fàbregas"
+    },
+    {
+      "date": "2026-12-17",
       "title": "Carlos Núñez",
       "city": "Ponferrada",
       "venue": "Teatro Municipal Bergidum",
@@ -978,6 +991,20 @@
     },
     {
       "date": "2026-12-20",
+      "title": "Cante ao Menino · Grupo Cantares de Évora",
+      "city": "Évora",
+      "locality": "Évora",
+      "region": "Évora",
+      "province": "Évora",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.cm-evora.pt/eventos/programacao-natal-2026/",
+      "country": "Portugal",
+      "time": "18:00",
+      "venue": "Igreja de São Francisco"
+    },
+    {
+      "date": "2026-12-20",
       "title": "Carlos Núñez",
       "city": "Ferrol",
       "venue": "Teatro Jofre",
@@ -1443,6 +1470,20 @@
       "region": "Cantabria",
       "lat": 43.2986,
       "lon": -4.2093
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Le P’tit Bal d’hiver · Ballaveu et bals trad",
+      "city": "Gennetines",
+      "locality": "Gennetines",
+      "region": "Auvergne-Rhône-Alpes",
+      "province": "Allier",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.gennetines.org/en/ptit-bal-dhiver/",
+      "country": "Francia",
+      "end_date": "2026-12-31",
+      "time": "10:45"
     },
     {
       "date": "2026-12-27",
@@ -2145,6 +2186,20 @@
       "time": "18:30"
     },
     {
+      "date": "2027-01-06",
+      "title": "Cantos de Janeiras",
+      "city": "Évora",
+      "locality": "Évora",
+      "region": "Évora",
+      "province": "Évora",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.cm-evora.pt/eventos/programacao-natal-2026/",
+      "country": "Portugal",
+      "time": "18:30",
+      "end_date": "2027-01-08"
+    },
+    {
       "date": "2027-01-07",
       "title": "Luar na Lubre",
       "city": "Madrid",
@@ -2195,6 +2250,18 @@
       "type": "Concierto",
       "locality": "Barañáin",
       "province": "Navarra"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "Arthur Coates & Kerran Cotterell · Camina Cantabria",
+      "city": "Laredo",
+      "locality": "Laredo",
+      "region": "Cantabria",
+      "province": "Cantabria",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://escenariosantander.com/caminacantabria/",
+      "venue": "Iglesia de Santa María"
     },
     {
       "date": "2027-01-08",
@@ -2311,6 +2378,18 @@
     },
     {
       "date": "2027-01-09",
+      "title": "La Solana · Camina Cantabria",
+      "city": "San Vicente de la Barquera",
+      "locality": "San Vicente de la Barquera",
+      "region": "Cantabria",
+      "province": "Cantabria",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://escenariosantander.com/caminacantabria/",
+      "venue": "Iglesia de Santa María de los Ángeles"
+    },
+    {
+      "date": "2027-01-09",
       "title": "Stage de clarinette",
       "city": "Tarbes",
       "locality": "Tarbes",
@@ -2340,6 +2419,20 @@
       "time": "10:00",
       "venue": "Escola Folk del Pirineu · Tallers d’Arsèguel",
       "url": "https://escolafolkdelpirineu.tradicionarius.cat/inici/tallers-en-caps-de-setmana/grup-dacordions-diat%C3%B2nics"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Apresentação de Janeiras com Encontro de Grupos de Cante",
+      "city": "Évora",
+      "locality": "Évora",
+      "region": "Évora",
+      "province": "Évora",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.cm-evora.pt/eventos/programacao-natal-2026/",
+      "country": "Portugal",
+      "time": "11:00",
+      "venue": "Praça de Sertório"
     },
     {
       "date": "2027-01-09",
@@ -2555,6 +2648,33 @@
     },
     {
       "date": "2027-01-10",
+      "title": "Cantares das Janeiras",
+      "city": "Sernancelhe",
+      "locality": "Sernancelhe",
+      "region": "Viseu",
+      "province": "Viseu",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.cm-sernancelhe.pt/viver/comunicacao/atividades/evento/cantares-das-janeiras",
+      "country": "Portugal",
+      "time": "14:30",
+      "venue": "Exposalão de Sernancelhe"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "XXIII Encontro de Cantadores de Reis",
+      "city": "Vinhais",
+      "locality": "Vinhais",
+      "region": "Bragança",
+      "province": "Bragança",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://portugalevents.eu/evento/xxiii-encontro-de-cantadores-de-reis-2027-01-10-31945/",
+      "country": "Portugal",
+      "time": "14:30"
+    },
+    {
+      "date": "2027-01-10",
       "title": "XL Encontro de Cantadores de Reis do Concelho de Fafe",
       "city": "Fafe",
       "locality": "Fafe",
@@ -2579,6 +2699,19 @@
       "time": "16:00",
       "venue": "Teatro Ribeiro Conceição",
       "country": "Portugal"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "Arthur Coates & Kerran Cotterell · Clausura de Camina Cantabria",
+      "city": "Potes",
+      "locality": "Potes",
+      "region": "Cantabria",
+      "province": "Cantabria",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://escenariosantander.com/caminacantabria/",
+      "time": "17:00",
+      "venue": "Centro de Estudios Lebaniegos"
     },
     {
       "date": "2027-01-10",
@@ -3125,6 +3258,19 @@
     },
     {
       "date": "2027-01-20",
+      "title": "Ball del Ciri amb la Cobla Genisenca",
+      "city": "Taradell",
+      "locality": "Taradell",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.taradell.cat/actualitat/agenda/festa-major-dhivern-2026-ball-del-ciri-de-taradell-100.html",
+      "time": "12:15",
+      "venue": "Plaça de les Eres"
+    },
+    {
+      "date": "2027-01-20",
       "title": "Atelier de danses traditionnelles d'Ariege et occitanes",
       "city": "Le Fossat",
       "locality": "Le Fossat",
@@ -3294,6 +3440,20 @@
       "source": "Folk Lisboa · calendario de Portugal",
       "country": "Portugal",
       "time": "16:00"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "Bal folk de Le Dépliant · Didier Laloy, Bruno Le Tron et Mamoutte",
+      "city": "Saint-Nazaire",
+      "locality": "Saint-Nazaire",
+      "region": "Pays de la Loire",
+      "province": "Loire-Atlantique",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://www.saintnazaireagglo.fr/agenda/bal-folk/",
+      "country": "Francia",
+      "time": "18:30",
+      "venue": "Alvéole 12"
     },
     {
       "date": "2027-01-23",
@@ -3705,6 +3865,34 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "14:00"
+    },
+    {
+      "date": "2027-01-31",
+      "title": "Encontro de Cantares de Janeiras · Terras do Neiva",
+      "city": "Viana do Castelo",
+      "locality": "Mujães",
+      "region": "Viana do Castelo",
+      "province": "Viana do Castelo",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://aquiha.pt/viana-do-castelo/eventos/encontro-cantares-janeiras-jan-2027/",
+      "country": "Portugal",
+      "time": "15:00",
+      "venue": "Centro Paroquial de Mujães"
+    },
+    {
+      "date": "2027-01-31",
+      "title": "Encontro de Janeiras · Associação Cultural e Recreativa de Deocriste",
+      "city": "Viana do Castelo",
+      "locality": "Deocriste",
+      "region": "Viana do Castelo",
+      "province": "Viana do Castelo",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://aquiha.pt/viana-do-castelo/eventos/encontro-janeiras-acrd-jan-2027/",
+      "country": "Portugal",
+      "time": "15:00",
+      "venue": "Sede da Associação Cultural e Recreativa de Deocriste"
     },
     {
       "date": "2027-02-02",
@@ -4697,6 +4885,20 @@
     },
     {
       "date": "2027-02-20",
+      "title": "AlulA · Concert-bal folk",
+      "city": "Crolles",
+      "locality": "Crolles",
+      "region": "Auvergne-Rhône-Alpes",
+      "province": "Isère",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://cmtra.org/agenda/agenda/3873/Concert-balALULA",
+      "country": "Francia",
+      "time": "20:30",
+      "venue": "Le Projo"
+    },
+    {
+      "date": "2027-02-20",
       "title": "Bal trad",
       "city": "Sère-Rustaing",
       "locality": "Sère-Rustaing",
@@ -5459,6 +5661,18 @@
     },
     {
       "date": "2027-03-11",
+      "title": "MUD · Festival Músiques Disperses",
+      "city": "Lleida",
+      "locality": "Lleida",
+      "region": "Cataluña",
+      "province": "Lleida",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://musiquesdisperses.com/",
+      "end_date": "2027-03-14"
+    },
+    {
+      "date": "2027-03-11",
       "title": "Adelante! · Barnasants",
       "city": "Barcelona",
       "locality": "Barcelona",
@@ -5590,6 +5804,19 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "14:00"
+    },
+    {
+      "date": "2027-03-13",
+      "title": "Affra · Al trenzar mis penas",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.barcelona.cat/culturapopular/en/detall/concert-affra-al-trenzar-mis-penas_99400770305.html",
+      "time": "18:00",
+      "venue": "Centre Cívic Navas"
     },
     {
       "date": "2027-03-13",
@@ -5875,6 +6102,19 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "19:30"
+    },
+    {
+      "date": "2027-03-20",
+      "title": "Luar Na Lubre · 40 anys",
+      "city": "El Vendrell",
+      "locality": "El Vendrell",
+      "region": "Cataluña",
+      "province": "Tarragona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://luarnalubre.com/concertos/",
+      "time": "20:00",
+      "venue": "Auditori Pau Casals"
     },
     {
       "date": "2027-03-20",
@@ -6303,6 +6543,20 @@
       "country": "Francia",
       "end_date": "2027-04-24",
       "venue": "Compagnie Balagan · Hameau de Chalap"
+    },
+    {
+      "date": "2027-04-23",
+      "title": "Festival Pyrénées Breizh",
+      "city": "Bagnères-de-Luchon",
+      "locality": "Bagnères-de-Luchon",
+      "region": "Occitanie",
+      "province": "Haute-Garonne",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.pyrenees31.com/fete-manifestation/FMAMID031V50OS43-festival-pyrenees-breizh",
+      "country": "Francia",
+      "end_date": "2027-04-25",
+      "venue": "Complexe du Casino"
     },
     {
       "date": "2027-04-23",
@@ -6945,6 +7199,19 @@
       "time": "18:00"
     },
     {
+      "date": "2027-07-03",
+      "title": "59a Cantada d’Havaneres de Calella de Palafrugell",
+      "city": "Palafrugell",
+      "locality": "Calella de Palafrugell",
+      "region": "Cataluña",
+      "province": "Girona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.havanerescalella.cat/programa/59a-cantada-havaneres/",
+      "time": "22:15",
+      "venue": "Plaça del Port Bo"
+    },
+    {
       "date": "2027-07-07",
       "title": "Festival Internacional do Mundo Celta",
       "city": "Ortigueira",
@@ -7262,6 +7529,19 @@
       "country": "Portugal"
     },
     {
+      "date": "2027-07-31",
+      "title": "Festarte · Festival Internacional de Artes e Tradição Cultural de Matosinhos",
+      "city": "Matosinhos",
+      "locality": "Matosinhos",
+      "region": "Porto",
+      "province": "Porto",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.org/festival/portugal/4203",
+      "country": "Portugal",
+      "end_date": "2027-08-08"
+    },
+    {
       "date": "2027-08-02",
       "title": "Alosa",
       "city": "Camprodon",
@@ -7285,6 +7565,19 @@
       "type": "Festival",
       "diatonic": false,
       "url": "https://www.cioff.org/festival/portugal/4215",
+      "country": "Portugal",
+      "end_date": "2027-08-09"
+    },
+    {
+      "date": "2027-08-02",
+      "title": "Fest’In Folk Corredoura",
+      "city": "Guimarães",
+      "locality": "Guimarães",
+      "region": "Braga",
+      "province": "Braga",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.org/festival/portugal/4205",
       "country": "Portugal",
       "end_date": "2027-08-09"
     },
@@ -7315,6 +7608,19 @@
       "diatonic": false,
       "url": "https://www.cioff.org/festival/portugal/4217",
       "country": "Portugal"
+    },
+    {
+      "date": "2027-08-08",
+      "title": "Folk Azores · Festival Internacional de Folclore",
+      "city": "Angra do Heroísmo",
+      "locality": "Angra do Heroísmo",
+      "region": "Açores",
+      "province": "Açores",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.org/festival/portugal/4208",
+      "country": "Portugal",
+      "end_date": "2027-08-15"
     },
     {
       "date": "2027-08-09",
