@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "events": [
     {
       "date": "2026-12-16",
@@ -1466,9 +1466,11 @@
       "region": "Cataluña",
       "type": "Baile",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/punt-de-trobada-oca-rosa-1",
+      "url": "https://www.instagram.com/p/DhAbLH_hFWM/",
       "locality": "Vic",
-      "province": "Barcelona"
+      "province": "Barcelona",
+      "time": "11:30",
+      "venue": "Plaça de l’Estudiant (Don Miquel de Clariana). En cas de pluja: Can Pau Raba, c. del Raval Cortines, 24."
     },
     {
       "date": "2026-12-27",
@@ -5860,6 +5862,19 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "21:00"
+    },
+    {
+      "date": "2027-04-09",
+      "end_date": "2027-04-11",
+      "title": "El Festivalino · 20 aniversario",
+      "city": "Pescueza",
+      "locality": "Pescueza",
+      "province": "Cáceres",
+      "region": "Extremadura",
+      "country": "España",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.instagram.com/p/DhBO5i8AnCk/"
     },
     {
       "date": "2027-04-10",
