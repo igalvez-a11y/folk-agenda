@@ -238,6 +238,7 @@ body {
     <button type="button" id="dia" aria-pressed="false">Diatónico</button>
     <button type="button" data-quick-type="Baile" aria-pressed="false">Bailes</button>
     <button type="button" data-quick-type="Festival" aria-pressed="false">Festivales</button>
+    <button type="button" id="multi-day" aria-pressed="false">Varios días</button>
   </div>
 </div>
 </div>
@@ -355,7 +356,9 @@ body {
         <option>Concierto</option><option>Taller</option><option>Festival</option><option>Feria</option>
         <option>Encuentro</option><option>Baile</option><option>Otro</option>
       </select></label>
-      <label>Fecha <input name="Fecha" type="date" required></label>
+      <label>Fecha de inicio <input name="Fecha" type="date" required></label>
+      <label>Fecha de fin (opcional) <input name="Fecha de fin" type="date"></label>
+      <p class="form-wide submission-note">Si el evento dura varios días, indica la fecha de finalización. Si dura un solo día, déjala vacía.</p>
       <label>Hora de inicio (opcional) <input name="Hora" type="time"></label>
       <label>Recinto o dirección <input name="Recinto" type="text" maxlength="140" required></label>
       <label>Localidad <input name="Localidad" type="text" maxlength="100" placeholder="Ej. Terrassa" required></label>
@@ -721,6 +724,7 @@ function filtered() {
     && (!$('region').value || event.region === $('region').value)
     && (!$('type').value || event.type === $('type').value)
     && (!filterPressed('dia') || event.diatonic)
+    && (!filterPressed('multi-day') || (event.end_date || event.date) > event.date)
     && (!weekend || (event.date <= weekend.end && (event.end_date || event.date) >= weekend.start))
     && (!search || normalizeSearch(JSON.stringify(event)).includes(search)));
 }
@@ -858,7 +862,7 @@ function agendaRow(event) {
 
 function renderFeaturedEvents(visibleEvents) {
   const section = $('agenda-featured');
-  const hasFilters = weekend || filterPressed('dia')
+  const hasFilters = weekend || filterPressed('dia') || filterPressed('multi-day')
     || ['q', 'country', 'region', 'type'].some(id => $(id).value.trim());
   if (hasFilters) {
     section.hidden = true;
@@ -1208,6 +1212,7 @@ eventForm.addEventListener('submit', event => {
   let error = '';
   if (incomplete) error = 'Escribe el nombre, el recinto y la localidad del evento.';
   else if (invalidDate) error = 'La fecha del evento no puede ser anterior a hoy.';
+  else if (formText(fields, 'Fecha de fin') && formText(fields, 'Fecha de fin') < formText(fields, 'Fecha')) error = 'La fecha de fin no puede ser anterior a la de inicio.';
   else if (invalidLink) error = 'El enlace debe empezar por https:// y ser accesible al público.';
   submitAgendaForm(event, eventFeedback, fields, error, 'Propuesta enviada para revisión.');
 });
@@ -1240,6 +1245,10 @@ $('dia').onclick = () => {
   $('dia').setAttribute('aria-pressed', String(!filterPressed('dia')));
   applyFilters();
 };
+$('multi-day').onclick = () => {
+  $('multi-day').setAttribute('aria-pressed', String(!filterPressed('multi-day')));
+  applyFilters();
+};
 $('weekend').onclick = () => {
   weekend = weekend ? undefined : weekendRange();
   $('weekend').setAttribute('aria-pressed', String(!!weekend));
@@ -1259,7 +1268,7 @@ for (const button of quickTypes) {
 }
 $('clear-calendar-filters').onclick = () => {
   for (const id of [...filterFields, 'country']) $(id).value = '';
-  for (const id of ['dia', 'weekend']) $(id).setAttribute('aria-pressed', 'false');
+  for (const id of ['dia', 'weekend', 'multi-day']) $(id).setAttribute('aria-pressed', 'false');
   weekend = undefined;
   $('country').oninput();
   $('q').focus();
