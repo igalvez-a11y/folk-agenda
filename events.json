@@ -2,20 +2,6 @@
   "updated": "2026-12-19",
   "events": [
     {
-      "date": "2026-12-18",
-      "title": "Taller de dansa catalana",
-      "city": "Casinet d'Hostafrancs",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/taller-de-dansa-catalana-12",
-      "end_date": "2026-12-19",
-      "locality": "Barcelona",
-      "province": "Barcelona",
-      "lat": 41.3778285,
-      "lon": 2.1432192
-    },
-    {
       "date": "2026-12-19",
       "title": "ATENEU SANTCUGATENC: Taller monogràfic de Danses d'Euskal Herria",
       "city": "Ateneu Santcugatenc",
