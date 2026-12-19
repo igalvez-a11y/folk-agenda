@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "events": [
     {
       "date": "2026-12-18",
@@ -2151,6 +2151,18 @@
     },
     {
       "date": "2027-01-06",
+      "title": "Vamos Cantar as Janeiras",
+      "city": "Portimão",
+      "locality": "Portimão",
+      "region": "Faro",
+      "province": "Faro",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.jf-portimao.pt/agenda/vamos-cantar-as-janeiras/",
+      "country": "Portugal"
+    },
+    {
+      "date": "2027-01-06",
       "title": "Cantar os Reis · Grupo de Cavaquinhos da Universidade Sénior Jerónimo Cardoso",
       "city": "Lamego",
       "locality": "Lamego",
@@ -2542,6 +2554,20 @@
     },
     {
       "date": "2027-01-09",
+      "title": "Encontro de Cantares de Janeiras · Cantar os Reis",
+      "city": "Lagoa",
+      "locality": "Lagoa",
+      "region": "Faro",
+      "province": "Faro",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.cm-lagoa.pt/conhecer/eventos/evento/encontro-de-cantares-de-janeiras-cantar-os-reis-2027",
+      "country": "Portugal",
+      "venue": "Auditório Carlos do Carmo",
+      "time": "15:30"
+    },
+    {
+      "date": "2027-01-09",
       "title": "'Lázaro de Tormes' (CARLOS ALBA)",
       "city": "Boñar",
       "locality": "Boñar",
@@ -2618,6 +2644,20 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "21:00"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "XXXI Encontro Nacional de Janeiras",
+      "city": "Gondomar",
+      "locality": "Gondomar",
+      "region": "Porto",
+      "province": "Porto",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.cm-gondomar.pt/eventos/xxxi-encontro-nacional-de-janeiras-cidade-de-gondomar/",
+      "country": "Portugal",
+      "venue": "Auditório Municipal de Gondomar",
+      "time": "21:30"
     },
     {
       "date": "2027-01-10",
@@ -2923,6 +2963,18 @@
     },
     {
       "date": "2027-01-15",
+      "title": "40è Festival Folk Internacional Tradicionàrius",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40",
+      "end_date": "2027-03-19"
+    },
+    {
+      "date": "2027-01-15",
       "title": "Rencontre Musicien-nes-Danseureuses",
       "city": "Massat",
       "locality": "Massat",
@@ -3016,6 +3068,19 @@
       "country": "Francia",
       "venue": "Salle des fêtes, Peyssies (31)",
       "time": "21:00"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "La Baula · Inauguració del 40è Tradicionàrius",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/la-baula",
+      "venue": "CAT Tradicionàrius",
+      "time": "22:00"
     },
     {
       "date": "2027-01-16",
@@ -3635,6 +3700,20 @@
     },
     {
       "date": "2027-01-23",
+      "title": "Joan de Nadau en concert",
+      "city": "Le Temple-sur-Lot",
+      "locality": "Le Temple-sur-Lot",
+      "region": "Nouvelle-Aquitaine",
+      "province": "Lot-et-Garonne",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.tourisme-lotetgaronne.com/fetes-et-manifestations/nadau-en-concert/",
+      "country": "Francia",
+      "venue": "Salle 2001",
+      "time": "20:30"
+    },
+    {
+      "date": "2027-01-23",
       "title": "El Nido · Fin de gira de La Constancia",
       "city": "L’Infiestu",
       "venue": "La Benéfica de Piloña",
@@ -3663,6 +3742,20 @@
       "feed": "fr-pyr",
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
+      "time": "21:00"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "Bal Folk Occitan avec Sèm d’Aici",
+      "city": "Caylus",
+      "locality": "Caylus",
+      "region": "Occitanie",
+      "province": "Tarn-et-Garonne",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/bal-folk-occitan.92k7n26s",
+      "country": "Francia",
+      "venue": "Salle des fêtes",
       "time": "21:00"
     },
     {
@@ -3857,6 +3950,19 @@
       "time": "20:30",
       "venue": "Le Labo",
       "country": "Francia"
+    },
+    {
+      "date": "2027-01-29",
+      "title": "Miquel Gil i Miquela Lladó · Tràd d’autor",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/miquel-i-miquela",
+      "venue": "CAT Tradicionàrius",
+      "time": "20:30"
     },
     {
       "date": "2027-01-29",
@@ -4106,6 +4212,19 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
+    },
+    {
+      "date": "2027-02-03",
+      "title": "Les Vespres dels dimecres · Marcel Casellas, Roger Martínez “Halfinger” i Clara Ayats",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/les-vespres-dels-dimecres",
+      "venue": "Bar del CAT Tradicionàrius",
+      "time": "21:00"
     },
     {
       "date": "2027-02-04",
@@ -4552,6 +4671,18 @@
     },
     {
       "date": "2027-02-07",
+      "title": "Faltriqueira",
+      "city": "As Pontes de García Rodríguez",
+      "locality": "As Pontes de García Rodríguez",
+      "region": "Galicia",
+      "province": "A Coruña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.cultura.gal/gl/nova/129718",
+      "venue": "Auditorio Municipal Cine Alovi"
+    },
+    {
+      "date": "2027-02-07",
       "title": "La fiesta del trovo · Taller familiar",
       "city": "Murcia",
       "venue": "Centro Párraga",
@@ -4652,6 +4783,19 @@
       "time": "18:30"
     },
     {
+      "date": "2027-02-10",
+      "title": "Les Vespres dels dimecres · Marcel Casellas, Cesc Sans i Sergi Esteve",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/les-vespres-dels-dimecres",
+      "venue": "Bar del CAT Tradicionàrius",
+      "time": "21:00"
+    },
+    {
       "date": "2027-02-12",
       "title": "Adelante 6tet! · Guillaume Lopez",
       "city": "Boucau",
@@ -4679,6 +4823,19 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "19:00"
+    },
+    {
+      "date": "2027-02-12",
+      "title": "Joana Dark · Revolta",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/joana-dark",
+      "venue": "CAT Tradicionàrius",
+      "time": "20:30"
     },
     {
       "date": "2027-02-13",
@@ -4800,6 +4957,20 @@
       "time": "20:30"
     },
     {
+      "date": "2027-02-13",
+      "title": "Nadau en Sinfonia",
+      "city": "Pau",
+      "locality": "Pau",
+      "region": "Nouvelle-Aquitaine",
+      "province": "Pyrénées-Atlantiques",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.zenith-pau.com/evenements/nadau-in-sinfonia/",
+      "country": "Francia",
+      "venue": "Zénith de Pau",
+      "time": "20:30"
+    },
+    {
       "date": "2027-02-14",
       "title": "Foliadas e Alboradas · No Cómbaro Tradicional",
       "city": "Paderne",
@@ -4870,6 +5041,19 @@
       "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-109",
       "locality": "Terrassa",
       "province": "Barcelona"
+    },
+    {
+      "date": "2027-02-17",
+      "title": "Les Vespres dels dimecres · Marcel Casellas, Oriol Romaní i Pere Romaní",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Encuentro",
+      "diatonic": true,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/les-vespres-dels-dimecres",
+      "venue": "Bar del CAT Tradicionàrius",
+      "time": "21:00"
     },
     {
       "date": "2027-02-18",
@@ -4948,6 +5132,19 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
+    },
+    {
+      "date": "2027-02-19",
+      "title": "Sergi Llena & Ribafolk + 21 Boutons · Nit de ball folk",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/sergi-llena-21-boutons",
+      "venue": "CAT Tradicionàrius",
+      "time": "20:30"
     },
     {
       "date": "2027-02-19",
@@ -5147,6 +5344,19 @@
       "province": "Barcelona"
     },
     {
+      "date": "2027-02-24",
+      "title": "Les Vespres dels dimecres · Marcel Casellas, Helena Cullaré i Guida Sellarès",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/les-vespres-dels-dimecres",
+      "venue": "Bar del CAT Tradicionàrius",
+      "time": "21:00"
+    },
+    {
       "date": "2027-02-25",
       "title": "16è Rubrifolkum · Festival de música d’arrel",
       "city": "Sant Boi de Llobregat",
@@ -5203,6 +5413,19 @@
       "country": "Francia",
       "time": "20:30",
       "venue": "La Doline"
+    },
+    {
+      "date": "2027-02-26",
+      "title": "Quico el Célio, el Noi i el Mut de Ferreries · Tràd d’autor",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/quicos-trad-autor",
+      "venue": "CAT Tradicionàrius",
+      "time": "22:00"
     },
     {
       "date": "2027-02-27",
@@ -5565,6 +5788,33 @@
     },
     {
       "date": "2027-03-06",
+      "title": "Joan de Nadau · Concert acoustique",
+      "city": "Sainte-Gemme",
+      "locality": "Sainte-Gemme",
+      "region": "Occitanie",
+      "province": "Tarn",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.helloasso.com/associations/banda-la-bourandole/evenements/concert-joan-de-nadau",
+      "country": "Francia",
+      "venue": "Salle des Farguettes"
+    },
+    {
+      "date": "2027-03-06",
+      "title": "Stage de chant à danser avec Lolita Delmonteil Ayral",
+      "city": "Miramont-de-Comminges",
+      "locality": "Miramont-de-Comminges",
+      "region": "Occitanie",
+      "province": "Haute-Garonne",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-03/stage-chant-danser-lolita-delmonteil-ayral.gdmgbcq8",
+      "country": "Francia",
+      "venue": "Salle Bougez Bougez",
+      "time": "10:00"
+    },
+    {
+      "date": "2027-03-06",
       "title": "Taller de danzas bretonas · Folkestoltes",
       "city": "Salt",
       "venue": "Factoria Cultural Coma Cros",
@@ -5735,6 +5985,20 @@
       "venue": "Salle des fêtes"
     },
     {
+      "date": "2027-03-06",
+      "title": "Bal traditionnel avec Sèm d’Aici",
+      "city": "Labarthe",
+      "locality": "Labarthe",
+      "region": "Occitanie",
+      "province": "Tarn-et-Garonne",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-03/bal-traditionnel.pdhg8nrm",
+      "country": "Francia",
+      "venue": "Salle des fêtes",
+      "time": "21:00"
+    },
+    {
       "date": "2027-03-07",
       "title": "Stage de chant à danser avec Lolita Delmonteil-Ayral",
       "city": "Billère",
@@ -5833,6 +6097,19 @@
       "time": "15:00"
     },
     {
+      "date": "2027-03-07",
+      "title": "Judit Neddermann i Trio Fortuny · Vora",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/judit-neddermann",
+      "venue": "L’Auditori de Barcelona · Sala 2",
+      "time": "19:00"
+    },
+    {
       "date": "2027-03-08",
       "title": "DANSETES: Curs de danses tradicionals i de ball de plaça a El Tallaret. Curs 2026/2027 - 2n trimestre",
       "city": "Casal Popular El Tallaret",
@@ -5872,6 +6149,19 @@
       "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-112",
       "locality": "Terrassa",
       "province": "Barcelona"
+    },
+    {
+      "date": "2027-03-10",
+      "title": "Les Vespres dels dimecres · Marcel Casellas, Núria Balcells i Carles Belda",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Encuentro",
+      "diatonic": true,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/les-vespres-dels-dimecres",
+      "venue": "Bar del CAT Tradicionàrius",
+      "time": "21:00"
     },
     {
       "date": "2027-03-11",
@@ -5973,6 +6263,19 @@
       "lat": 41.6197,
       "lon": 0.62841,
       "social_url": "https://www.instagram.com/musiquesdisperses/p/DeOy4KxFwQP/"
+    },
+    {
+      "date": "2027-03-12",
+      "title": "Càsum i Ciac Boum · Nit de ball folk",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/c%C3%A0sum-i-boum",
+      "venue": "CAT Tradicionàrius",
+      "time": "20:30"
     },
     {
       "date": "2027-03-13",
@@ -6097,6 +6400,18 @@
     },
     {
       "date": "2027-03-14",
+      "title": "Mercedes Peón · Ingrávida",
+      "city": "Ferrol",
+      "locality": "Ferrol",
+      "region": "Galicia",
+      "province": "A Coruña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.cultura.gal/gl/nova/129718",
+      "venue": "Teatro Jofre"
+    },
+    {
+      "date": "2027-03-14",
       "title": "Stage d’accordéon diatonique avec Yann-Fañch Perroches",
       "city": "Quéven",
       "locality": "Quéven",
@@ -6170,6 +6485,19 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
+    },
+    {
+      "date": "2027-03-17",
+      "title": "Les Vespres dels dimecres · Marcel Casellas, Maria Cofan i Ferran Martínez",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/les-vespres-dels-dimecres",
+      "venue": "Bar del CAT Tradicionàrius",
+      "time": "21:00"
     },
     {
       "date": "2027-03-18",
@@ -6445,6 +6773,20 @@
       "time": "19:30"
     },
     {
+      "date": "2027-03-27",
+      "title": "Nadau · Concert à La Tuilerie",
+      "city": "Limoux",
+      "locality": "Limoux",
+      "region": "Occitanie",
+      "province": "Aude",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.latuilerie-limouxin.fr/evenement/20270327-nadau",
+      "country": "Francia",
+      "venue": "La Tuilerie",
+      "time": "21:00"
+    },
+    {
       "date": "2027-03-29",
       "title": "Stage d'accordéon DIATONIQUE avec François Heim",
       "city": "Saint-Sauves-d’Auvergne",
@@ -6594,6 +6936,20 @@
       "time": "20:00"
     },
     {
+      "date": "2027-04-03",
+      "title": "Nadau en Sinfonia",
+      "city": "Narbonne",
+      "locality": "Narbonne",
+      "region": "Occitanie",
+      "province": "Aude",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.narbonne-arena.fr/evenement/nadau-en-sinfonia/",
+      "country": "Francia",
+      "venue": "Narbonne Arena",
+      "time": "20:30"
+    },
+    {
       "date": "2027-04-07",
       "title": "Atelier de danses traditionnelles d'Ariège et Occitanes",
       "city": "Le Fossat",
@@ -6706,6 +7062,33 @@
       "time": "13:30"
     },
     {
+      "date": "2027-04-10",
+      "title": "Trinxats · Em buido en mots",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/trinxats",
+      "venue": "CAT Tradicionàrius",
+      "time": "20:30"
+    },
+    {
+      "date": "2027-04-10",
+      "title": "Bal Folk Occitan avec Sèm d’Aici",
+      "city": "Bressols",
+      "locality": "Bressols",
+      "region": "Occitanie",
+      "province": "Tarn-et-Garonne",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-04/bal-folk-occitan.fy89stgn",
+      "country": "Francia",
+      "venue": "Salle des fêtes",
+      "time": "21:00"
+    },
+    {
       "date": "2027-04-11",
       "title": "Stage d’accordéon diatonique avec Yann-Fañch Perroches",
       "city": "Quéven",
@@ -6761,6 +7144,20 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "12:30"
+    },
+    {
+      "date": "2027-04-17",
+      "title": "Nadau en Sinfonia",
+      "city": "Toulouse",
+      "locality": "Toulouse",
+      "region": "Occitanie",
+      "province": "Haute-Garonne",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://zenith-toulousemetropole.com/shows/Nadau-22341",
+      "country": "Francia",
+      "venue": "Zénith Toulouse Métropole",
+      "time": "20:30"
     },
     {
       "date": "2027-04-18",
@@ -7146,6 +7543,32 @@
       "venue": "Kursaal · Sala Petita"
     },
     {
+      "date": "2027-05-28",
+      "title": "BenQuerer · Fran Sieira amb Caamaño&Ameixeiras",
+      "city": "Ferrol",
+      "locality": "Ferrol",
+      "region": "Galicia",
+      "province": "A Coruña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.cultura.gal/gl/nova/129718",
+      "venue": "Teatro Jofre"
+    },
+    {
+      "date": "2027-05-29",
+      "title": "Bal Folk Occitan avec Sèm d’Aici",
+      "city": "Gaillac",
+      "locality": "Gaillac",
+      "region": "Occitanie",
+      "province": "Tarn",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-05/bal-folk-occitan.wjzrjgjv",
+      "country": "Francia",
+      "venue": "Salle des Spectacles",
+      "time": "21:00"
+    },
+    {
       "country": "Francia",
       "diatonic": false,
       "locality": "Tarbes",
@@ -7222,6 +7645,20 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "11:30"
+    },
+    {
+      "date": "2027-06-05",
+      "title": "Bal à Septfonds · Sèm d’Aici et Grolas",
+      "city": "Septfonds",
+      "locality": "Septfonds",
+      "region": "Occitanie",
+      "province": "Tarn-et-Garonne",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-06/bal-septfonds.8yvgr2r5",
+      "country": "Francia",
+      "venue": "Salle des fêtes",
+      "time": "20:30"
     },
     {
       "date": "2027-06-09",
@@ -7759,6 +8196,20 @@
       "url": "https://www.cioff.org/festival/portugal/4202",
       "end_date": "2027-08-08",
       "country": "Portugal"
+    },
+    {
+      "date": "2027-07-30",
+      "title": "Nadau · Concert en plein air",
+      "city": "Sarlat-la-Canéda",
+      "locality": "Sarlat-la-Canéda",
+      "region": "Nouvelle-Aquitaine",
+      "province": "Dordogne",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.sarlat-centreculturel.fr/evenement/nadau",
+      "country": "Francia",
+      "venue": "Plaine des jeux de la Canéda",
+      "time": "21:00"
     },
     {
       "date": "2027-07-31",
