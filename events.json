@@ -119,22 +119,6 @@
     },
     {
       "date": "2026-12-23",
-      "title": "Concierto de Navidad 2026: Luis Aramburu Folklore",
-      "city": "Vitoria-Gasteiz",
-      "locality": "Vitoria-Gasteiz",
-      "province": "Araba/Álava",
-      "region": "País Vasco",
-      "lat": 42.85618,
-      "lon": -2.6786,
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026120405021948/es_def/index.shtml",
-      "feed": "eus",
-      "source": "Kulturklik",
-      "venue": "Conservatorio de Música Jesús Guridi"
-    },
-    {
-      "date": "2026-12-23",
       "title": "CURS DE DANSES DEL MÓN",
       "city": "La troca Granollers",
       "region": "Cataluña",
@@ -151,7 +135,7 @@
       "region": "Cataluña",
       "type": "Taller",
       "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/taller-de-danses-darreu-del-mon-a-manresa-75",
+      "url": "https://calendari.femudatraca.cat/event/taller-de-danses-darreu-del-mon-a-manresa-74",
       "locality": "Manresa",
       "province": "Barcelona"
     },
@@ -178,6 +162,22 @@
       "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-103",
       "locality": "Terrassa",
       "province": "Barcelona"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Concierto de Navidad 2026: Luis Aramburu Folklore",
+      "city": "Vitoria-Gasteiz",
+      "locality": "Vitoria-Gasteiz",
+      "province": "Araba/Álava",
+      "region": "País Vasco",
+      "lat": 42.85618,
+      "lon": -2.6786,
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026120405021948/es_def/index.shtml",
+      "feed": "eus",
+      "source": "Kulturklik",
+      "venue": "Conservatorio de Música Jesús Guridi"
     },
     {
       "date": "2026-12-23",
@@ -357,24 +357,6 @@
     },
     {
       "date": "2026-12-26",
-      "title": "Baile com Recanto",
-      "city": "Sintra",
-      "locality": "Sintra",
-      "province": "Lisboa",
-      "region": "Lisboa",
-      "lat": 38.83551,
-      "lon": -9.36061,
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://facebook.com/events/s/um-pe-no-natal/2021113785960041/",
-      "feed": "pt-fl",
-      "source": "Folk Lisboa · calendario de Portugal",
-      "country": "Portugal",
-      "venue": "Sintra",
-      "time": "18:00"
-    },
-    {
-      "date": "2026-12-26",
       "title": "Fest Noz à Locmiquélic",
       "city": "Locmiquélic",
       "locality": "Locmiquélic",
@@ -389,6 +371,24 @@
       "source": "Tamm-Kreiz",
       "country": "Francia",
       "venue": "Salle de l'Artimon",
+      "time": "18:00"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Baile com Recanto",
+      "city": "Sintra",
+      "locality": "Sintra",
+      "province": "Lisboa",
+      "region": "Lisboa",
+      "lat": 38.83551,
+      "lon": -9.36061,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://facebook.com/events/s/um-pe-no-natal/2021113785960041/",
+      "feed": "pt-fl",
+      "source": "Folk Lisboa · calendario de Portugal",
+      "country": "Portugal",
+      "venue": "Sintra",
       "time": "18:00"
     },
     {
@@ -784,24 +784,6 @@
     },
     {
       "date": "2026-12-31",
-      "title": "7ème édition du Breizh balèti de la St-Sylvestre",
-      "city": "Néoules",
-      "locality": "Néoules",
-      "province": "Var",
-      "region": "Provence-Alpes-Côte d'Azur",
-      "lat": 43.3098,
-      "lon": 6.0125,
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://agendatrad.org/e_2026-12/7eme-edition-breizh-baleti-sylvestre.5xsdk59f",
-      "feed": "fr-at",
-      "source": "AgendaTrad · OpenAgenda",
-      "country": "Francia",
-      "venue": "Salle Polyvalente, Néoules (83)",
-      "time": "18:30"
-    },
-    {
-      "date": "2026-12-31",
       "title": "Réveillon de la St Sylvestre",
       "city": "La Valette-du-Var",
       "locality": "La Valette-du-Var",
@@ -816,6 +798,24 @@
       "source": "AgendaTrad · OpenAgenda",
       "country": "Francia",
       "venue": "Salle Couros, La Valette-du-Var (83)",
+      "time": "18:30"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "7ème édition du Breizh balèti de la St-Sylvestre",
+      "city": "Néoules",
+      "locality": "Néoules",
+      "province": "Var",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "lat": 43.3098,
+      "lon": 6.0125,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2026-12/7eme-edition-breizh-baleti-sylvestre.5xsdk59f",
+      "feed": "fr-at",
+      "source": "AgendaTrad · OpenAgenda",
+      "country": "Francia",
+      "venue": "Salle Polyvalente, Néoules (83)",
       "time": "18:30"
     },
     {
@@ -1233,6 +1233,20 @@
     },
     {
       "date": "2027-01-06",
+      "title": "Cantos de Janeiras",
+      "city": "Évora",
+      "locality": "Évora",
+      "region": "Évora",
+      "province": "Évora",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.cm-evora.pt/eventos/programacao-natal-2026/",
+      "country": "Portugal",
+      "time": "18:30",
+      "end_date": "2027-01-08"
+    },
+    {
+      "date": "2027-01-06",
       "title": "Atelier de danses traditionnelles d'Ariège et occitanes",
       "city": "Le Fossat",
       "locality": "Le Fossat",
@@ -1249,20 +1263,6 @@
       "time": "18:30"
     },
     {
-      "date": "2027-01-06",
-      "title": "Cantos de Janeiras",
-      "city": "Évora",
-      "locality": "Évora",
-      "region": "Évora",
-      "province": "Évora",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://www.cm-evora.pt/eventos/programacao-natal-2026/",
-      "country": "Portugal",
-      "time": "18:30",
-      "end_date": "2027-01-08"
-    },
-    {
       "date": "2027-01-07",
       "title": "Luar na Lubre",
       "city": "Madrid",
@@ -1274,22 +1274,6 @@
       "type": "Concierto",
       "locality": "Madrid",
       "province": "Madrid"
-    },
-    {
-      "date": "2027-01-08",
-      "title": "6.º Anda à Varanda",
-      "city": "Bravães",
-      "locality": "Bravães",
-      "province": "Viana do Castelo",
-      "region": "Viana do Castelo",
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://antena1.rtp.pt/apoios/anda-a-varanda-2026/",
-      "venue": "Santuário da Pegadinha",
-      "lat": 41.79361,
-      "lon": -8.45,
-      "country": "Portugal",
-      "end_date": "2027-01-09"
     },
     {
       "date": "2027-01-08",
@@ -1341,6 +1325,22 @@
       "type": "Concierto",
       "locality": "Barañáin",
       "province": "Navarra"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "6.º Anda à Varanda",
+      "city": "Bravães",
+      "locality": "Bravães",
+      "province": "Viana do Castelo",
+      "region": "Viana do Castelo",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://antena1.rtp.pt/apoios/anda-a-varanda-2026/",
+      "venue": "Santuário da Pegadinha",
+      "lat": 41.79361,
+      "lon": -8.45,
+      "country": "Portugal",
+      "end_date": "2027-01-09"
     },
     {
       "date": "2027-01-08",
@@ -1672,6 +1672,20 @@
     },
     {
       "date": "2027-01-09",
+      "title": "Cantar dos Reis",
+      "city": "Ponte de Lima",
+      "locality": "Ponte de Lima",
+      "region": "Viana do Castelo",
+      "province": "Viana do Castelo",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://aquiha.pt/ponte-de-lima/eventos/natal-vila-2026/cantar-reis-jan-2027/",
+      "time": "21:00",
+      "venue": "Pavilhão de Feiras e Exposições",
+      "country": "Portugal"
+    },
+    {
+      "date": "2027-01-09",
       "title": "Bal trad",
       "city": "Montastruc",
       "locality": "Montastruc",
@@ -1686,20 +1700,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "21:00"
-    },
-    {
-      "date": "2027-01-09",
-      "title": "Cantar dos Reis",
-      "city": "Ponte de Lima",
-      "locality": "Ponte de Lima",
-      "region": "Viana do Castelo",
-      "province": "Viana do Castelo",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://aquiha.pt/ponte-de-lima/eventos/natal-vila-2026/cantar-reis-jan-2027/",
-      "time": "21:00",
-      "venue": "Pavilhão de Feiras e Exposições",
-      "country": "Portugal"
     },
     {
       "date": "2027-01-09",
@@ -1811,6 +1811,23 @@
     },
     {
       "date": "2027-01-10",
+      "title": "Théatre occitan : \"TANT VAL LA SANTAT\" par les Galejaires IEO",
+      "city": "Le Fossat",
+      "locality": "Le Fossat",
+      "province": "Ariège",
+      "region": "Occitanie",
+      "lat": 43.1807,
+      "lon": 1.4185,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/theatre-occitan-tant-val-santat-galejaires.vxdkqrgp",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "15:00"
+    },
+    {
+      "date": "2027-01-10",
       "title": "Encontro de Cantadores de Janeiras · Rancho Regional de Fafel",
       "city": "Lamego",
       "locality": "Lamego",
@@ -1880,6 +1897,23 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
+    },
+    {
+      "date": "2027-01-12",
+      "title": "Serada trad au Red Lion",
+      "city": "Pau",
+      "locality": "Pau",
+      "province": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.3219,
+      "lon": -0.3435,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/serada-trad-au-red-lion.8nym9m5v",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "21:00"
     },
     {
       "date": "2027-01-13",
@@ -2024,8 +2058,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b1137774c74d6cd6aa7972c",
-      "lat": 43.35441,
-      "lon": -2.846714,
+      "lat": 43.35713990000001,
+      "lon": -2.8494763,
       "locality": "Mungia",
       "province": "Bizkaia"
     },
@@ -2179,19 +2213,6 @@
     },
     {
       "date": "2027-01-16",
-      "title": "Nativo · Tiago Manuel Soares",
-      "city": "Lamego",
-      "locality": "Lamego",
-      "region": "Viseu",
-      "province": "Viseu",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.e-cultura.pt/evento/57324",
-      "venue": "Teatro Ribeiro Conceição",
-      "country": "Portugal"
-    },
-    {
-      "date": "2027-01-16",
       "title": "Sarauet, Folk Cerdanya",
       "city": "plaça de la font, Prats i Sansor",
       "region": "Cataluña",
@@ -2202,20 +2223,6 @@
       "province": "Lleida",
       "lat": 42.3650331,
       "lon": 1.8367303
-    },
-    {
-      "date": "2027-01-16",
-      "title": "Stage d’accordéon diatonique · Musiques du Quercy avec Mickaël Vidal",
-      "city": "Toulouse",
-      "locality": "Toulouse",
-      "region": "Occitanie",
-      "province": "Haute-Garonne",
-      "type": "Taller",
-      "diatonic": true,
-      "url": "https://www.comdt.org/evenement/accordeon-diatonique-2/",
-      "venue": "COMDT",
-      "end_date": "2027-01-17",
-      "country": "Francia"
     },
     {
       "date": "2027-01-16",
@@ -2240,6 +2247,33 @@
       "type": "Concierto",
       "locality": "València",
       "province": "València/Valencia"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "Nativo · Tiago Manuel Soares",
+      "city": "Lamego",
+      "locality": "Lamego",
+      "region": "Viseu",
+      "province": "Viseu",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.e-cultura.pt/evento/57324",
+      "venue": "Teatro Ribeiro Conceição",
+      "country": "Portugal"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "Stage d’accordéon diatonique · Musiques du Quercy avec Mickaël Vidal",
+      "city": "Toulouse",
+      "locality": "Toulouse",
+      "region": "Occitanie",
+      "province": "Haute-Garonne",
+      "type": "Taller",
+      "diatonic": true,
+      "url": "https://www.comdt.org/evenement/accordeon-diatonique-2/",
+      "venue": "COMDT",
+      "end_date": "2027-01-17",
+      "country": "Francia"
     },
     {
       "date": "2027-01-16",
@@ -2345,23 +2379,6 @@
     },
     {
       "date": "2027-01-16",
-      "title": "Bal trad",
-      "city": "Osmets",
-      "locality": "Osmets",
-      "province": "Hautes-Pyrénées",
-      "region": "Occitanie",
-      "lat": 43.3078,
-      "lon": 0.2625,
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-01/bal-trad.nn67gr9p",
-      "feed": "fr-pyr",
-      "source": "AgendaTrad · Pirineos franceses",
-      "country": "Francia",
-      "time": "21:00"
-    },
-    {
-      "date": "2027-01-16",
       "title": "Foresta · Esclat de maig",
       "city": "Figueres",
       "locality": "Figueres",
@@ -2389,6 +2406,23 @@
       "region": "País Vasco",
       "lat": 43.2976,
       "lon": -2.9861
+    },
+    {
+      "date": "2027-01-16",
+      "title": "Bal trad",
+      "city": "Osmets",
+      "locality": "Osmets",
+      "province": "Hautes-Pyrénées",
+      "region": "Occitanie",
+      "lat": 43.3078,
+      "lon": 0.2625,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/bal-trad.nn67gr9p",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "21:00"
     },
     {
       "date": "2027-01-16",
@@ -2533,10 +2567,26 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b2108c94c74d6cd6aa84ae2",
-      "lat": 43.328711,
-      "lon": -3.031772,
+      "lat": 43.3263986,
+      "lon": -3.0331456,
       "locality": "Santurtzi",
       "province": "Bizkaia"
+    },
+    {
+      "date": "2027-01-22",
+      "title": "Exhibición del alumnado de la Escuela Municipal de Folklore Danzas vascas en C.C. Lakua- Sansomendi",
+      "city": "Vitoria-Gasteiz",
+      "locality": "Vitoria-Gasteiz",
+      "province": "Araba/Álava",
+      "region": "País Vasco",
+      "lat": 42.84623,
+      "lon": -2.67449,
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026121905015669/es_def/index.shtml",
+      "feed": "eus",
+      "source": "Kulturklik",
+      "venue": "Centro Cívico Lakua-Sansomendi"
     },
     {
       "date": "2027-01-22",
@@ -2606,18 +2656,6 @@
     },
     {
       "date": "2027-01-23",
-      "title": "Nativo · Tiago Manuel Soares",
-      "city": "Mondim de Basto",
-      "locality": "Mondim de Basto",
-      "region": "Vila Real",
-      "province": "Vila Real",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.e-cultura.pt/evento/57324",
-      "country": "Portugal"
-    },
-    {
-      "date": "2027-01-23",
       "title": "VII FolkFest Región de Murcia",
       "city": "Murcia",
       "region": "Murcia",
@@ -2631,6 +2669,18 @@
       "lat": 37.98351,
       "lon": -1.11359,
       "social_url": "https://www.instagram.com/p/Dgz3QdLABMh/"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "Nativo · Tiago Manuel Soares",
+      "city": "Mondim de Basto",
+      "locality": "Mondim de Basto",
+      "region": "Vila Real",
+      "province": "Vila Real",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.e-cultura.pt/evento/57324",
+      "country": "Portugal"
     },
     {
       "date": "2027-01-23",
@@ -2712,23 +2762,6 @@
     },
     {
       "date": "2027-01-23",
-      "title": "'Mirlo, folk de raíz' (DIEGO GUTIÉRREZ)",
-      "city": "Matallana de Torío",
-      "locality": "Matallana de Torío",
-      "province": "León",
-      "region": "Castilla y León",
-      "lat": 42.84796,
-      "lon": -5.52273,
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://cultura.jcyl.es/web/jcyl/Cultura/es/Plantilla100Detalle/1284282053297/Evento/1285708370675/Comunicacion",
-      "feed": "cyl",
-      "source": "Agenda de Castilla y León",
-      "venue": "Casa de las Culturas (Matallana de Torío)",
-      "time": "19:00"
-    },
-    {
-      "date": "2027-01-23",
       "title": "Concert de Sant Raimon · Escola Municipal de Música M. Dolors Calvet",
       "city": "Vilafranca del Penedès",
       "locality": "Vilafranca del Penedès",
@@ -2755,6 +2788,23 @@
       "lat": 43.6,
       "lon": 1.433333,
       "country": "Francia"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "'Mirlo, folk de raíz' (DIEGO GUTIÉRREZ)",
+      "city": "Matallana de Torío",
+      "locality": "Matallana de Torío",
+      "province": "León",
+      "region": "Castilla y León",
+      "lat": 42.84796,
+      "lon": -5.52273,
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://cultura.jcyl.es/web/jcyl/Cultura/es/Plantilla100Detalle/1284282053297/Evento/1285708370675/Comunicacion",
+      "feed": "cyl",
+      "source": "Agenda de Castilla y León",
+      "venue": "Casa de las Culturas (Matallana de Torío)",
+      "time": "19:00"
     },
     {
       "date": "2027-01-23",
@@ -2813,20 +2863,6 @@
     },
     {
       "date": "2027-01-23",
-      "title": "Bal Folk Occitan avec Sèm d’Aici",
-      "city": "Caylus",
-      "locality": "Caylus",
-      "region": "Occitanie",
-      "province": "Tarn-et-Garonne",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-01/bal-folk-occitan.92k7n26s",
-      "country": "Francia",
-      "venue": "Salle des fêtes",
-      "time": "21:00"
-    },
-    {
-      "date": "2027-01-23",
       "title": "El Nido · Fin de gira de La Constancia",
       "city": "L’Infiestu",
       "venue": "La Benéfica de Piloña",
@@ -2839,6 +2875,20 @@
       "region": "Asturias",
       "lat": 43.3477,
       "lon": -5.3631
+    },
+    {
+      "date": "2027-01-23",
+      "title": "Bal Folk Occitan avec Sèm d’Aici",
+      "city": "Caylus",
+      "locality": "Caylus",
+      "region": "Occitanie",
+      "province": "Tarn-et-Garonne",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/bal-folk-occitan.92k7n26s",
+      "country": "Francia",
+      "venue": "Salle des fêtes",
+      "time": "21:00"
     },
     {
       "date": "2027-01-23",
@@ -3038,6 +3088,19 @@
     },
     {
       "date": "2027-01-29",
+      "title": "Miquel Gil i Miquela Lladó · Tràd d’autor",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/miquel-i-miquela",
+      "venue": "CAT Tradicionàrius",
+      "time": "20:30"
+    },
+    {
+      "date": "2027-01-29",
       "title": "Ducasse",
       "city": "Dinan",
       "locality": "Dinan",
@@ -3049,19 +3112,6 @@
       "time": "20:30",
       "venue": "Le Labo",
       "country": "Francia"
-    },
-    {
-      "date": "2027-01-29",
-      "title": "Miquel Gil i Miquela Lladó · Tràd d’autor",
-      "city": "Barcelona",
-      "locality": "Barcelona",
-      "region": "Cataluña",
-      "province": "Barcelona",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/miquel-i-miquela",
-      "venue": "CAT Tradicionàrius",
-      "time": "20:30"
     },
     {
       "date": "2027-01-29",
@@ -3101,10 +3151,23 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b24fdb64c74d6cd6aa88ad2",
-      "lat": 43.054361,
-      "lon": -2.333641,
+      "lat": 43.0416185,
+      "lon": -2.2602902,
       "locality": "Legazpi",
       "province": "Gipuzkoa"
+    },
+    {
+      "date": "2027-01-30",
+      "title": "Balls de plaça: folk i festes d’arréu",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://guia.barcelona.cat/ca/detall/taller-balls-de-placa-folk-i-festes-d-arreu_99400792677.html",
+      "time": "11:00",
+      "venue": "Centre Cultural Albareda"
     },
     {
       "date": "2027-01-30",
@@ -3121,19 +3184,6 @@
       "lat": 45.98333,
       "lon": 2.56667,
       "country": "Francia"
-    },
-    {
-      "date": "2027-01-30",
-      "title": "Balls de plaça: folk i festes d’arréu",
-      "city": "Barcelona",
-      "locality": "Barcelona",
-      "region": "Cataluña",
-      "province": "Barcelona",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://guia.barcelona.cat/ca/detall/taller-balls-de-placa-folk-i-festes-d-arreu_99400792677.html",
-      "time": "11:00",
-      "venue": "Centre Cultural Albareda"
     },
     {
       "date": "2027-01-30",
@@ -3472,20 +3522,6 @@
     },
     {
       "date": "2027-02-05",
-      "title": "Balèti avec ZaMic",
-      "city": "Cuxac-Cabardès",
-      "locality": "Cuxac-Cabardès",
-      "region": "Occitanie",
-      "province": "Aude",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-02/baleti.8m28rqwh",
-      "time": "20:30",
-      "venue": "Salle des Fêtes",
-      "country": "Francia"
-    },
-    {
-      "date": "2027-02-05",
       "title": "El Pantorrillas + Raül Refree y Maria Mazzotta · FolkFest",
       "city": "Murcia",
       "venue": "Auditorio Víctor Villegas",
@@ -3498,6 +3534,20 @@
       "region": "Murcia",
       "lat": 37.9835,
       "lon": -1.1302
+    },
+    {
+      "date": "2027-02-05",
+      "title": "Balèti avec ZaMic",
+      "city": "Cuxac-Cabardès",
+      "locality": "Cuxac-Cabardès",
+      "region": "Occitanie",
+      "province": "Aude",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-02/baleti.8m28rqwh",
+      "time": "20:30",
+      "venue": "Salle des Fêtes",
+      "country": "Francia"
     },
     {
       "date": "2027-02-06",
@@ -3528,18 +3578,6 @@
     },
     {
       "date": "2027-02-06",
-      "title": "Nativo · Tiago Manuel Soares",
-      "city": "São João da Madeira",
-      "locality": "São João da Madeira",
-      "region": "Aveiro",
-      "province": "Aveiro",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.e-cultura.pt/evento/57324",
-      "country": "Portugal"
-    },
-    {
-      "date": "2027-02-06",
       "title": "Tanxugueiras",
       "city": "Vitoria-Gasteiz",
       "region": "País Vasco",
@@ -3550,6 +3588,18 @@
       "type": "Concierto",
       "locality": "Vitoria-Gasteiz",
       "province": "Araba/Álava"
+    },
+    {
+      "date": "2027-02-06",
+      "title": "Nativo · Tiago Manuel Soares",
+      "city": "São João da Madeira",
+      "locality": "São João da Madeira",
+      "region": "Aveiro",
+      "province": "Aveiro",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.e-cultura.pt/evento/57324",
+      "country": "Portugal"
     },
     {
       "date": "2027-02-06",
@@ -3671,19 +3721,15 @@
     },
     {
       "date": "2027-02-06",
-      "title": "bal trad",
-      "city": "Bordes",
-      "locality": "Bordes",
-      "province": "Hautes-Pyrénées",
-      "region": "Occitanie",
-      "lat": 43.1975,
-      "lon": 0.2227,
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-02/bal-trad.k2bbwyvb",
-      "feed": "fr-pyr",
-      "source": "AgendaTrad · Pirineos franceses",
-      "country": "Francia",
+      "title": "Hevia · Basado en hechos reales",
+      "city": "Valladolid",
+      "region": "Castilla y León",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://hevia.es/entradas/valladolid/",
+      "locality": "Valladolid",
+      "province": "Valladolid",
+      "venue": "Teatro Zorrilla",
       "time": "20:30"
     },
     {
@@ -3702,15 +3748,19 @@
     },
     {
       "date": "2027-02-06",
-      "title": "Hevia · Basado en hechos reales",
-      "city": "Valladolid",
-      "region": "Castilla y León",
-      "type": "Concierto",
-      "diatonic": true,
-      "url": "https://hevia.es/entradas/valladolid/",
-      "locality": "Valladolid",
-      "province": "Valladolid",
-      "venue": "Teatro Zorrilla",
+      "title": "bal trad",
+      "city": "Bordes",
+      "locality": "Bordes",
+      "province": "Hautes-Pyrénées",
+      "region": "Occitanie",
+      "lat": 43.1975,
+      "lon": 0.2227,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-02/bal-trad.k2bbwyvb",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
       "time": "20:30"
     },
     {
@@ -3743,6 +3793,18 @@
     },
     {
       "date": "2027-02-07",
+      "title": "Faltriqueira",
+      "city": "As Pontes de García Rodríguez",
+      "locality": "As Pontes de García Rodríguez",
+      "region": "Galicia",
+      "province": "A Coruña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.cultura.gal/gl/nova/129718",
+      "venue": "Auditorio Municipal Cine Alovi"
+    },
+    {
+      "date": "2027-02-07",
       "title": "Entrudanças 2027",
       "city": "Entradas",
       "locality": "Entradas",
@@ -3753,18 +3815,6 @@
       "url": "https://pedexumbo.com/o-entrudancas-em-2027-sera-de-7-a-9-de-fevereiro-e-ja-esta-confirmada-a-presenca-de-la-man-encantada-o-duo-prata-e-caballero-e-muito-mais-espreita-aqui/",
       "country": "Portugal",
       "end_date": "2027-02-09"
-    },
-    {
-      "date": "2027-02-07",
-      "title": "Faltriqueira",
-      "city": "As Pontes de García Rodríguez",
-      "locality": "As Pontes de García Rodríguez",
-      "region": "Galicia",
-      "province": "A Coruña",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.cultura.gal/gl/nova/129718",
-      "venue": "Auditorio Municipal Cine Alovi"
     },
     {
       "date": "2027-02-07",
@@ -3854,6 +3904,23 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
+    },
+    {
+      "date": "2027-02-09",
+      "title": "Serada trad au Red Lion",
+      "city": "Pau",
+      "locality": "Pau",
+      "province": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.3219,
+      "lon": -0.3435,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-02/serada-trad-au-red-lion.xcn5yyr9",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "21:00"
     },
     {
       "date": "2027-02-10",
@@ -3957,8 +4024,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-13-de-febrero-2027-bec-6a460ce3511090d08ca79501",
-      "lat": 43.296826,
-      "lon": -2.985259,
+      "lat": 43.287902,
+      "lon": -2.989424,
       "locality": "Barakaldo",
       "province": "Bizkaia"
     },
@@ -4039,6 +4106,20 @@
     },
     {
       "date": "2027-02-13",
+      "title": "Nadau en Sinfonia",
+      "city": "Pau",
+      "locality": "Pau",
+      "region": "Nouvelle-Aquitaine",
+      "province": "Pyrénées-Atlantiques",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.zenith-pau.com/evenements/nadau-in-sinfonia/",
+      "country": "Francia",
+      "venue": "Zénith de Pau",
+      "time": "20:30"
+    },
+    {
+      "date": "2027-02-13",
       "title": "Baleti",
       "city": "Les Arcs",
       "locality": "Les Arcs",
@@ -4053,20 +4134,6 @@
       "source": "AgendaTrad · OpenAgenda",
       "country": "Francia",
       "venue": "Salle des fêtes 9, Boulevard Gambetta, Les Arcs (83)",
-      "time": "20:30"
-    },
-    {
-      "date": "2027-02-13",
-      "title": "Nadau en Sinfonia",
-      "city": "Pau",
-      "locality": "Pau",
-      "region": "Nouvelle-Aquitaine",
-      "province": "Pyrénées-Atlantiques",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.zenith-pau.com/evenements/nadau-in-sinfonia/",
-      "country": "Francia",
-      "venue": "Zénith de Pau",
       "time": "20:30"
     },
     {
@@ -4337,6 +4404,19 @@
     },
     {
       "date": "2027-02-20",
+      "title": "Xosé Lois Romero & Aliboria · Magma (Rabuña!)",
+      "city": "A Coruña",
+      "region": "Galicia",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://entradas.ataquilla.com/es/ventaentradas/default_category/241-teatro-colon/x3an89pc-ciclo-rabuna21-xose-lois-romero-26-aliboria-presentan-22magma22",
+      "locality": "A Coruña",
+      "province": "A Coruña",
+      "venue": "Teatro Colón",
+      "time": "20:30"
+    },
+    {
+      "date": "2027-02-20",
       "title": "AlulA · Concert-bal folk",
       "city": "Crolles",
       "locality": "Crolles",
@@ -4348,19 +4428,6 @@
       "country": "Francia",
       "time": "20:30",
       "venue": "Le Projo"
-    },
-    {
-      "date": "2027-02-20",
-      "title": "Xosé Lois Romero & Aliboria · Magma (Rabuña!)",
-      "city": "A Coruña",
-      "region": "Galicia",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://entradas.ataquilla.com/es/ventaentradas/default_category/241-teatro-colon/x3an89pc-ciclo-rabuna21-xose-lois-romero-26-aliboria-presentan-22magma22",
-      "locality": "A Coruña",
-      "province": "A Coruña",
-      "venue": "Teatro Colón",
-      "time": "20:30"
     },
     {
       "date": "2027-02-20",
@@ -4784,6 +4851,21 @@
     },
     {
       "date": "2027-03-05",
+      "title": "Taller de iniciación a las danzas folk · Folkestoltes",
+      "city": "Salt",
+      "venue": "Factoria Cultural Coma Cros",
+      "url": "https://qrambla.cat/horaris-folkestoltes-2027/",
+      "time": "18:00",
+      "type": "Taller",
+      "diatonic": false,
+      "locality": "Salt",
+      "province": "Girona",
+      "region": "Cataluña",
+      "lat": 41.9748,
+      "lon": 2.7927
+    },
+    {
+      "date": "2027-03-05",
       "title": "Rencontre musiciennins-danseureuses d'Alzen",
       "city": "Alzen",
       "locality": "Alzen",
@@ -4798,21 +4880,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:00"
-    },
-    {
-      "date": "2027-03-05",
-      "title": "Taller de iniciación a las danzas folk · Folkestoltes",
-      "city": "Salt",
-      "venue": "Factoria Cultural Coma Cros",
-      "url": "https://qrambla.cat/horaris-folkestoltes-2027/",
-      "time": "18:00",
-      "type": "Taller",
-      "diatonic": false,
-      "locality": "Salt",
-      "province": "Girona",
-      "region": "Cataluña",
-      "lat": 41.9748,
-      "lon": 2.7927
     },
     {
       "date": "2027-03-05",
@@ -4874,19 +4941,6 @@
     },
     {
       "date": "2027-03-06",
-      "title": "Joan de Nadau · Concert acoustique",
-      "city": "Sainte-Gemme",
-      "locality": "Sainte-Gemme",
-      "region": "Occitanie",
-      "province": "Tarn",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.helloasso.com/associations/banda-la-bourandole/evenements/concert-joan-de-nadau",
-      "country": "Francia",
-      "venue": "Salle des Farguettes"
-    },
-    {
-      "date": "2027-03-06",
       "title": "Rodrigo Cuevas",
       "city": "Burgos",
       "venue": "Fórum Evolución",
@@ -4901,6 +4955,19 @@
     },
     {
       "date": "2027-03-06",
+      "title": "Joan de Nadau · Concert acoustique",
+      "city": "Sainte-Gemme",
+      "locality": "Sainte-Gemme",
+      "region": "Occitanie",
+      "province": "Tarn",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.helloasso.com/associations/banda-la-bourandole/evenements/concert-joan-de-nadau",
+      "country": "Francia",
+      "venue": "Salle des Farguettes"
+    },
+    {
+      "date": "2027-03-06",
       "title": "Stage de chant à danser avec Lolita Delmonteil Ayral",
       "city": "Miramont-de-Comminges",
       "locality": "Miramont-de-Comminges",
@@ -4912,23 +4979,6 @@
       "country": "Francia",
       "venue": "Salle Bougez Bougez",
       "time": "10:00"
-    },
-    {
-      "date": "2027-03-06",
-      "title": "Sauts à la Halla",
-      "city": "Pau",
-      "locality": "Pau",
-      "province": "Pyrénées-Atlantiques",
-      "region": "Nouvelle-Aquitaine",
-      "lat": 43.3219,
-      "lon": -0.3435,
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-03/sauts-la-halla.pcd6kzpv",
-      "feed": "fr-pyr",
-      "source": "AgendaTrad · Pirineos franceses",
-      "country": "Francia",
-      "time": "11:30"
     },
     {
       "date": "2027-03-06",
@@ -4962,20 +5012,20 @@
     },
     {
       "date": "2027-03-06",
-      "title": "Bal de la Calandreta d'Oloron",
-      "city": "Ledeuix",
-      "locality": "Ledeuix",
+      "title": "Sauts à la Halla",
+      "city": "Pau",
+      "locality": "Pau",
       "province": "Pyrénées-Atlantiques",
       "region": "Nouvelle-Aquitaine",
-      "lat": 43.2326,
-      "lon": -0.6126,
+      "lat": 43.3219,
+      "lon": -0.3435,
       "type": "Baile",
       "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-03/bal-de-la-calandreta-oloron.vfnwvjt2",
+      "url": "https://agendatrad.org/e_2027-03/sauts-la-halla.pcd6kzpv",
       "feed": "fr-pyr",
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
-      "time": "16:00"
+      "time": "11:30"
     },
     {
       "date": "2027-03-06",
@@ -5024,6 +5074,23 @@
     },
     {
       "date": "2027-03-06",
+      "title": "Bal de la Calandreta d'Oloron",
+      "city": "Ledeuix",
+      "locality": "Ledeuix",
+      "province": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.2326,
+      "lon": -0.6126,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-03/bal-de-la-calandreta-oloron.vfnwvjt2",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "16:00"
+    },
+    {
+      "date": "2027-03-06",
       "title": "Parapente700 · Folkestoltes",
       "city": "Salt",
       "venue": "Factoria Cultural Coma Cros",
@@ -5057,20 +5124,6 @@
     },
     {
       "date": "2027-03-06",
-      "title": "Bal traditionnel avec Sèm d’Aici",
-      "city": "Labarthe",
-      "locality": "Labarthe",
-      "region": "Occitanie",
-      "province": "Tarn-et-Garonne",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-03/bal-traditionnel.pdhg8nrm",
-      "country": "Francia",
-      "venue": "Salle des fêtes",
-      "time": "21:00"
-    },
-    {
-      "date": "2027-03-06",
       "title": "Fahrenheit · Folkestoltes",
       "city": "Salt",
       "venue": "Factoria Cultural Coma Cros",
@@ -5083,6 +5136,20 @@
       "region": "Cataluña",
       "lat": 41.9748,
       "lon": 2.7927
+    },
+    {
+      "date": "2027-03-06",
+      "title": "Bal traditionnel avec Sèm d’Aici",
+      "city": "Labarthe",
+      "locality": "Labarthe",
+      "region": "Occitanie",
+      "province": "Tarn-et-Garonne",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-03/bal-traditionnel.pdhg8nrm",
+      "country": "Francia",
+      "venue": "Salle des fêtes",
+      "time": "21:00"
     },
     {
       "date": "2027-03-06",
@@ -5238,6 +5305,23 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
+    },
+    {
+      "date": "2027-03-09",
+      "title": "Serada trad au Red Lion",
+      "city": "Pau",
+      "locality": "Pau",
+      "province": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.3219,
+      "lon": -0.3435,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-03/serada-trad-au-red-lion.s2ndn68w",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "21:00"
     },
     {
       "date": "2027-03-10",
@@ -5452,6 +5536,20 @@
     },
     {
       "date": "2027-03-13",
+      "title": "Bal occitan",
+      "city": "Terre-de-Bancalié",
+      "locality": "Ronel",
+      "region": "Occitanie",
+      "province": "Tarn",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.vivop.fr/ville/terre-de-bancalie-81233/evenement/bal-occitan/OAT_86468555",
+      "time": "21:00",
+      "venue": "Salle polyvalente de Ronel",
+      "country": "Francia"
+    },
+    {
+      "date": "2027-03-13",
       "title": "Bal Gascon",
       "city": "Sault-de-Navailles",
       "locality": "Sault-de-Navailles",
@@ -5466,20 +5564,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "21:00"
-    },
-    {
-      "date": "2027-03-13",
-      "title": "Bal occitan",
-      "city": "Terre-de-Bancalié",
-      "locality": "Ronel",
-      "region": "Occitanie",
-      "province": "Tarn",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://www.vivop.fr/ville/terre-de-bancalie-81233/evenement/bal-occitan/OAT_86468555",
-      "time": "21:00",
-      "venue": "Salle polyvalente de Ronel",
-      "country": "Francia"
     },
     {
       "date": "2027-03-13",
@@ -6019,6 +6103,20 @@
     },
     {
       "date": "2027-04-03",
+      "title": "Grand bal trad' · Duo Azare",
+      "city": "L'Isle-d'Abeau",
+      "region": "Auvergne-Rhône-Alpes",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://agendatrad.org/e_2027-04/grand-bal-trad.ysykzxmq",
+      "locality": "L'Isle-d'Abeau",
+      "province": "Isère",
+      "venue": "Salle de l'Isle",
+      "time": "20:00",
+      "country": "Francia"
+    },
+    {
+      "date": "2027-04-03",
       "title": "FEST NOZ - bal breton",
       "city": "Belgentier",
       "locality": "Belgentier",
@@ -6034,20 +6132,6 @@
       "country": "Francia",
       "venue": "Salle Henry Aycard, Belgentier (83)",
       "time": "20:00"
-    },
-    {
-      "date": "2027-04-03",
-      "title": "Grand bal trad' · Duo Azare",
-      "city": "L'Isle-d'Abeau",
-      "region": "Auvergne-Rhône-Alpes",
-      "type": "Baile",
-      "diatonic": true,
-      "url": "https://agendatrad.org/e_2027-04/grand-bal-trad.ysykzxmq",
-      "locality": "L'Isle-d'Abeau",
-      "province": "Isère",
-      "venue": "Salle de l'Isle",
-      "time": "20:00",
-      "country": "Francia"
     },
     {
       "date": "2027-04-03",
@@ -7205,6 +7289,22 @@
     },
     {
       "date": "2027-07-23",
+      "title": "Nazioarteko Folklore Jaialdia Portugalete",
+      "city": "Portugalete",
+      "locality": "Portugalete",
+      "province": "Bizkaia",
+      "region": "País Vasco",
+      "lat": 43.3213,
+      "lon": -3.0172,
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.es/cioff-espana-eventos.html",
+      "feed": "cioff",
+      "source": "CIOFF España",
+      "end_date": "2027-07-31"
+    },
+    {
+      "date": "2027-07-23",
       "title": "Estivada · Festival de cultura occitana",
       "city": "Sébazac-Concourès",
       "locality": "Sébazac-Concourès",
@@ -7254,22 +7354,6 @@
       "url": "https://www.cioff.org/festival/portugal/4216",
       "end_date": "2027-07-30",
       "country": "Portugal"
-    },
-    {
-      "date": "2027-07-23",
-      "title": "Nazioarteko Folklore Jaialdia Portugalete",
-      "city": "Portugalete",
-      "locality": "Portugalete",
-      "province": "Bizkaia",
-      "region": "País Vasco",
-      "lat": 43.3213,
-      "lon": -3.0172,
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://www.cioff.es/cioff-espana-eventos.html",
-      "feed": "cioff",
-      "source": "CIOFF España",
-      "end_date": "2027-07-31"
     },
     {
       "date": "2027-07-27",
