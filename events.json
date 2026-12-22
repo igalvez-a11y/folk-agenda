@@ -76,22 +76,6 @@
     },
     {
       "date": "2026-12-23",
-      "title": "Concierto de Navidad 2026: Luis Aramburu Folklore",
-      "city": "Vitoria-Gasteiz",
-      "locality": "Vitoria-Gasteiz",
-      "province": "Araba/Álava",
-      "region": "País Vasco",
-      "lat": 42.85618,
-      "lon": -2.6786,
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026120405021948/es_def/index.shtml",
-      "feed": "eus",
-      "source": "Kulturklik",
-      "venue": "Conservatorio de Música Jesús Guridi"
-    },
-    {
-      "date": "2026-12-23",
       "title": "CURS DE DANSES DEL MÓN",
       "city": "La troca Granollers",
       "region": "Cataluña",
@@ -135,6 +119,22 @@
       "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-103",
       "locality": "Terrassa",
       "province": "Barcelona"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Concierto de Navidad 2026: Luis Aramburu Folklore",
+      "city": "Vitoria-Gasteiz",
+      "locality": "Vitoria-Gasteiz",
+      "province": "Araba/Álava",
+      "region": "País Vasco",
+      "lat": 42.85618,
+      "lon": -2.6786,
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026120405021948/es_def/index.shtml",
+      "feed": "eus",
+      "source": "Kulturklik",
+      "venue": "Conservatorio de Música Jesús Guridi"
     },
     {
       "date": "2026-12-23",
@@ -447,6 +447,21 @@
     },
     {
       "date": "2026-12-27",
+      "title": "Goig de Nadal · Goig",
+      "city": "Viladecans",
+      "locality": "Viladecans",
+      "province": "Barcelona",
+      "region": "Cataluña",
+      "type": "Concierto",
+      "diatonic": false,
+      "time": "12:00",
+      "venue": "Ermita de la Mare de Déu de Sales",
+      "url": "https://www.instagram.com/fem.goig/p/DhC7QkfCNHZ/",
+      "source": "Instagram · @fem.goig",
+      "description": "Entrada gratuïta amb reserva prèvia. Aforament limitat."
+    },
+    {
+      "date": "2026-12-27",
       "title": "Fest Deiz à Bourbriac",
       "city": "Bourbriac",
       "locality": "Bourbriac",
@@ -579,21 +594,6 @@
       "url": "https://www.cugat.cat/agenda/quinto-de-nadal-nit-de-folk-i-cultura-popular-2/",
       "venue": "Pavelló II de la ZEM Rambla del Celler",
       "time": "22:00"
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Goig de Nadal · Goig",
-      "city": "Viladecans",
-      "locality": "Viladecans",
-      "province": "Barcelona",
-      "region": "Cataluña",
-      "type": "Concierto",
-      "diatonic": false,
-      "time": "12:00",
-      "venue": "Ermita de la Mare de Déu de Sales",
-      "url": "https://www.instagram.com/fem.goig/p/DhC7QkfCNHZ/",
-      "source": "Instagram · @fem.goig",
-      "description": "Entrada gratuïta amb reserva prèvia. Aforament limitat."
     },
     {
       "date": "2026-12-28",
@@ -2533,6 +2533,19 @@
     },
     {
       "date": "2027-01-22",
+      "title": "Korrontzi: \"Mundua dantzan\"",
+      "city": "Santurtzi",
+      "region": "País Vasco",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b2108c94c74d6cd6aa84ae2",
+      "lat": 43.3263986,
+      "lon": -3.0331456,
+      "locality": "Santurtzi",
+      "province": "Bizkaia"
+    },
+    {
+      "date": "2027-01-22",
       "title": "Exhibición del alumnado de la Escuela Municipal de Folklore Danzas vascas en C.C. Lakua- Sansomendi",
       "city": "Vitoria-Gasteiz",
       "locality": "Vitoria-Gasteiz",
@@ -2546,19 +2559,6 @@
       "feed": "eus",
       "source": "Kulturklik",
       "venue": "Centro Cívico Lakua-Sansomendi"
-    },
-    {
-      "date": "2027-01-22",
-      "title": "Korrontzi: \"Mundua dantzan\"",
-      "city": "Santurtzi",
-      "region": "País Vasco",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b2108c94c74d6cd6aa84ae2",
-      "lat": 43.3263986,
-      "lon": -3.0331456,
-      "locality": "Santurtzi",
-      "province": "Bizkaia"
     },
     {
       "date": "2027-01-22",
@@ -4802,18 +4802,6 @@
     },
     {
       "date": "2027-03-05",
-      "title": "Folkestoltes 2027 - Qrambla - Girona",
-      "city": "Factoria Cultural Coma Cros, Salt",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/folkestoltes-2027-qrambla-girona",
-      "end_date": "2027-03-07",
-      "locality": "Salt",
-      "province": "Girona"
-    },
-    {
-      "date": "2027-03-05",
       "title": "La Violinada",
       "city": "Argelaguer",
       "locality": "Argelaguer",
@@ -4836,6 +4824,19 @@
       "url": "https://calendari.femudatraca.cat/event/tens-un-grup-de-musica-folk-ballable-mostra-robert-pellicer",
       "locality": "Salt",
       "province": "Girona"
+    },
+    {
+      "date": "2027-03-05",
+      "title": "Folkestoltes 2027 - Qrambla - Girona",
+      "city": "Factoria Cultural Coma Cros, Salt",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/folkestoltes-2027-qrambla-girona",
+      "end_date": "2027-03-07",
+      "locality": "Salt",
+      "province": "Girona",
+      "time": "16:00"
     },
     {
       "date": "2027-03-05",
@@ -6995,6 +6996,20 @@
     },
     {
       "date": "2027-07-01",
+      "title": "Rodrigo Cuevas",
+      "city": "Barcelona",
+      "venue": "Poble Espanyol · BARTS Festival",
+      "url": "https://rodrigocuevas.sexy/gira/",
+      "type": "Concierto",
+      "diatonic": false,
+      "locality": "Barcelona",
+      "province": "Barcelona",
+      "region": "Cataluña",
+      "lat": 41.3823,
+      "lon": 2.1774
+    },
+    {
+      "date": "2027-07-01",
       "title": "Festival Internacional de Música, Danza y Canciones Populares \"Folk del Mundo\" Jaén",
       "city": "Jaén",
       "locality": "Jaén",
@@ -7008,20 +7023,6 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-07-08"
-    },
-    {
-      "date": "2027-07-01",
-      "title": "Rodrigo Cuevas",
-      "city": "Barcelona",
-      "venue": "Poble Espanyol · BARTS Festival",
-      "url": "https://rodrigocuevas.sexy/gira/",
-      "type": "Concierto",
-      "diatonic": false,
-      "locality": "Barcelona",
-      "province": "Barcelona",
-      "region": "Cataluña",
-      "lat": 41.3823,
-      "lon": 2.1774
     },
     {
       "date": "2027-07-02",
@@ -7111,6 +7112,18 @@
     },
     {
       "date": "2027-07-09",
+      "title": "Huercasa Country Festival",
+      "city": "Riaza",
+      "region": "Castilla y León",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://huercasacountryfestival.es/",
+      "locality": "Riaza",
+      "province": "Segovia",
+      "end_date": "2027-07-11"
+    },
+    {
+      "date": "2027-07-09",
       "title": "Festival Folklórico Internacional la Esteva (Segovia)",
       "city": "Segovia",
       "locality": "Segovia",
@@ -7123,18 +7136,6 @@
       "url": "https://www.cioff.es/cioff-espana-eventos.html",
       "feed": "cioff",
       "source": "CIOFF España",
-      "end_date": "2027-07-11"
-    },
-    {
-      "date": "2027-07-09",
-      "title": "Huercasa Country Festival",
-      "city": "Riaza",
-      "region": "Castilla y León",
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://huercasacountryfestival.es/",
-      "locality": "Riaza",
-      "province": "Segovia",
       "end_date": "2027-07-11"
     },
     {
@@ -7163,22 +7164,6 @@
       "url": "https://www.cioff.org/festival/portugal/4209",
       "country": "Portugal",
       "end_date": "2027-07-18"
-    },
-    {
-      "date": "2027-07-13",
-      "title": "Festival de Folklore en el Mediterráneo (Murcia)",
-      "city": "Murcia",
-      "locality": "Murcia",
-      "province": "Murcia",
-      "region": "Murcia",
-      "lat": 37.9835,
-      "lon": -1.1302,
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://www.cioff.es/cioff-espana-eventos.html",
-      "feed": "cioff",
-      "source": "CIOFF España",
-      "end_date": "2027-07-16"
     },
     {
       "date": "2027-07-13",
@@ -7211,6 +7196,22 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-07-17"
+    },
+    {
+      "date": "2027-07-13",
+      "title": "Festival de Folklore en el Mediterráneo (Murcia)",
+      "city": "Murcia",
+      "locality": "Murcia",
+      "province": "Murcia",
+      "region": "Murcia",
+      "lat": 37.9835,
+      "lon": -1.1302,
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.es/cioff-espana-eventos.html",
+      "feed": "cioff",
+      "source": "CIOFF España",
+      "end_date": "2027-07-16"
     },
     {
       "date": "2027-07-15",
@@ -7277,22 +7278,6 @@
     },
     {
       "date": "2027-07-23",
-      "title": "Nazioarteko Folklore Jaialdia Portugalete",
-      "city": "Portugalete",
-      "locality": "Portugalete",
-      "province": "Bizkaia",
-      "region": "País Vasco",
-      "lat": 43.3213,
-      "lon": -3.0172,
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://www.cioff.es/cioff-espana-eventos.html",
-      "feed": "cioff",
-      "source": "CIOFF España",
-      "end_date": "2027-07-31"
-    },
-    {
-      "date": "2027-07-23",
       "title": "Estivada · Festival de cultura occitana",
       "city": "Sébazac-Concourès",
       "locality": "Sébazac-Concourès",
@@ -7342,6 +7327,22 @@
       "url": "https://www.cioff.org/festival/portugal/4216",
       "end_date": "2027-07-30",
       "country": "Portugal"
+    },
+    {
+      "date": "2027-07-23",
+      "title": "Nazioarteko Folklore Jaialdia Portugalete",
+      "city": "Portugalete",
+      "locality": "Portugalete",
+      "province": "Bizkaia",
+      "region": "País Vasco",
+      "lat": 43.3213,
+      "lon": -3.0172,
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.es/cioff-espana-eventos.html",
+      "feed": "cioff",
+      "source": "CIOFF España",
+      "end_date": "2027-07-31"
     },
     {
       "date": "2027-07-27",
@@ -7586,6 +7587,21 @@
       "time": "20:00"
     },
     {
+      "country": "Francia",
+      "diatonic": false,
+      "locality": "Pau",
+      "date": "2027-08-19",
+      "end_date": "2027-08-22",
+      "city": "Pau",
+      "province": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.3219,
+      "lon": -0.3435,
+      "title": "Hestiv’Òc",
+      "type": "Festival",
+      "url": "https://www.hestivoc.com/"
+    },
+    {
       "date": "2027-08-19",
       "title": "Festival Internacional de Folklore en el Segura (Cieza)",
       "city": "Cieza",
@@ -7600,21 +7616,6 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-08-22"
-    },
-    {
-      "country": "Francia",
-      "diatonic": false,
-      "locality": "Pau",
-      "date": "2027-08-19",
-      "end_date": "2027-08-22",
-      "city": "Pau",
-      "province": "Pyrénées-Atlantiques",
-      "region": "Nouvelle-Aquitaine",
-      "lat": 43.3219,
-      "lon": -0.3435,
-      "title": "Hestiv’Òc",
-      "type": "Festival",
-      "url": "https://www.hestivoc.com/"
     },
     {
       "date": "2027-08-26",
@@ -7663,22 +7664,6 @@
     },
     {
       "date": "2027-09-01",
-      "title": "Encuentro Internacional de Folklore \"Ciudad de Zaragoza\"",
-      "city": "Zaragoza",
-      "locality": "Zaragoza",
-      "province": "Zaragoza",
-      "region": "Aragón",
-      "lat": 41.6562,
-      "lon": -0.8773,
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://www.cioff.es/cioff-espana-eventos.html",
-      "feed": "cioff",
-      "source": "CIOFF España",
-      "end_date": "2027-09-05"
-    },
-    {
-      "date": "2027-09-01",
       "title": "Festival Internacional de Folklore de Zamora",
       "city": "Zamora",
       "locality": "Zamora",
@@ -7687,6 +7672,22 @@
       "lat": 41.5039,
       "lon": -5.747,
       "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.es/cioff-espana-eventos.html",
+      "feed": "cioff",
+      "source": "CIOFF España",
+      "end_date": "2027-09-05"
+    },
+    {
+      "date": "2027-09-01",
+      "title": "Encuentro Internacional de Folklore \"Ciudad de Zaragoza\"",
+      "city": "Zaragoza",
+      "locality": "Zaragoza",
+      "province": "Zaragoza",
+      "region": "Aragón",
+      "lat": 41.6562,
+      "lon": -0.8773,
+      "type": "Encuentro",
       "diatonic": false,
       "url": "https://www.cioff.es/cioff-espana-eventos.html",
       "feed": "cioff",
