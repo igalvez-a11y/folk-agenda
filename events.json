@@ -581,6 +581,21 @@
       "time": "22:00"
     },
     {
+      "date": "2026-12-27",
+      "title": "Goig de Nadal · Goig",
+      "city": "Viladecans",
+      "locality": "Viladecans",
+      "province": "Barcelona",
+      "region": "Cataluña",
+      "type": "Concierto",
+      "diatonic": false,
+      "time": "12:00",
+      "venue": "Ermita de la Mare de Déu de Sales",
+      "url": "https://www.instagram.com/fem.goig/p/DhC7QkfCNHZ/",
+      "source": "Instagram · @fem.goig",
+      "description": "Entrada gratuïta amb reserva prèvia. Aforament limitat."
+    },
+    {
       "date": "2026-12-28",
       "title": "Abraham Cupeiro",
       "city": "Vigo",
