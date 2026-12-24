@@ -1,120 +1,6 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "events": [
-    {
-      "date": "2026-12-23",
-      "title": "AVUI NO HI HA TREUREBALL!! - TERRASSA ",
-      "city": "Local Acondicionament - Sala Gran",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-103",
-      "locality": "Terrassa",
-      "province": "Barcelona"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "CURS DE DANSES DEL MÓN",
-      "city": "La troca Granollers",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/curs-de-danses-del-mon-12",
-      "locality": "Granollers",
-      "province": "Barcelona"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "TALLER DE DANSES D'ARREU DEL MÓN A MANRESA",
-      "city": "Casal Cívic MANRESA-MION PUIGBERENGUER",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/taller-de-danses-darreu-del-mon-a-manresa-74",
-      "locality": "Manresa",
-      "province": "Barcelona"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "TALLERS Ball de bot BARCELONA 2026-27 - A.C. Va de bot!",
-      "city": "Casa de Menorca de Barcelona",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/tallers-ball-de-bot-barcelona-2026-27-ac-va-de-bot-13",
-      "locality": "Barcelona",
-      "province": "Barcelona",
-      "lat": 41.386918,
-      "lon": 2.1622324
-    },
-    {
-      "date": "2026-12-23",
-      "title": "TREUREBALL - TERRASSA - Taller de danses del món",
-      "city": "Local Acondicionament - Sala Gran",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-103",
-      "locality": "Terrassa",
-      "province": "Barcelona"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Concierto de Navidad 2026: Luis Aramburu Folklore",
-      "city": "Vitoria-Gasteiz",
-      "locality": "Vitoria-Gasteiz",
-      "province": "Araba/Álava",
-      "region": "País Vasco",
-      "lat": 42.85618,
-      "lon": -2.6786,
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026120405021948/es_def/index.shtml",
-      "feed": "eus",
-      "source": "Kulturklik",
-      "venue": "Conservatorio de Música Jesús Guridi"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Cançons de Nadal i esperança · Duet Ítaca",
-      "city": "Mataró",
-      "locality": "Mataró",
-      "region": "Cataluña",
-      "province": "Barcelona",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://fundacioiluro.cat/agenda/cancons-de-nadal-i-esperanca/",
-      "time": "18:30",
-      "venue": "Ateneu Centre Cultural"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Carlos Núñez",
-      "city": "Vigo",
-      "venue": "Teatro Afundación",
-      "url": "https://entradas.ataquilla.com/es/ventaentradas/conciertos/98-teatro-afundacion-vigo/x3ak3fjf-carlos-nunez-en-concerto",
-      "time": "20:30",
-      "type": "Concierto",
-      "diatonic": false,
-      "locality": "Vigo",
-      "province": "Pontevedra",
-      "region": "Galicia",
-      "lat": 42.2359,
-      "lon": -8.7268
-    },
-    {
-      "date": "2026-12-23",
-      "title": "L’arannà",
-      "city": "Madrid",
-      "region": "Madrid",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://cafelapalma.com/programacion/laranna/",
-      "locality": "Madrid",
-      "province": "Madrid",
-      "venue": "Café La Palma",
-      "time": "21:00"
-    },
     {
       "date": "2026-12-24",
       "title": "CURS DANSES DEL MÓN",
@@ -2594,13 +2480,15 @@
       "title": "El Naán Trío",
       "city": "Alhama de Murcia",
       "region": "Murcia",
-      "url": "https://www.diariofolk.com/festival/",
+      "url": "https://ayuntamiento.alhamademurcia.es/print.asp?id=11926",
       "lat": 37.85,
       "lon": -1.42,
       "diatonic": false,
       "type": "Concierto",
       "locality": "Alhama de Murcia",
-      "province": "Murcia"
+      "province": "Murcia",
+      "time": "20:00",
+      "venue": "Teatro Cine Velasco"
     },
     {
       "date": "2027-01-23",
@@ -2877,13 +2765,15 @@
       "title": "Korrontzi",
       "city": "Cieza",
       "region": "Murcia",
-      "url": "https://www.diariofolk.com/festival/",
+      "url": "https://ayuntamiento.alhamademurcia.es/print.asp?id=11926",
       "lat": 38.24,
       "lon": -1.42,
       "diatonic": true,
       "type": "Concierto",
       "locality": "Cieza",
-      "province": "Murcia"
+      "province": "Murcia",
+      "time": "19:00",
+      "venue": "Teatro Capitol"
     },
     {
       "date": "2027-01-24",
@@ -3107,6 +2997,18 @@
       "region": "Murcia",
       "lat": 38.1077,
       "lon": -1.8599
+    },
+    {
+      "date": "2027-01-29",
+      "end_date": "2027-01-31",
+      "title": "Festival das Amendoeiras em Flor do Algarve",
+      "city": "Alta Mora",
+      "locality": "Alta Mora",
+      "region": "Algarve",
+      "country": "Portugal",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://fafa.pt/"
     },
     {
       "date": "2027-01-30",
@@ -5142,6 +5044,20 @@
       "venue": "Salle des fêtes"
     },
     {
+      "date": "2027-03-06",
+      "title": "Stage de danses bretonnes et bal trad avec LOA",
+      "city": "Saint-Quentin-sur-Sauxillanges",
+      "locality": "Saint-Quentin-sur-Sauxillanges",
+      "province": "Puy-de-Dôme",
+      "region": "Auvergne-Rhône-Alpes",
+      "country": "Francia",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://amta.fr/events/stage-de-danses-bretonnes-et-bal-trad",
+      "time": "15:00",
+      "venue": "Salle des Fêtes"
+    },
+    {
       "date": "2027-03-07",
       "title": "Stage de chant à danser avec Lolita Delmonteil-Ayral",
       "city": "Billère",
@@ -6743,6 +6659,19 @@
       "time": "21:00"
     },
     {
+      "date": "2027-05-29",
+      "title": "Sorguen · Muntanya avall",
+      "city": "Les Franqueses del Vallès",
+      "locality": "Corró d’Avall",
+      "province": "Barcelona",
+      "region": "Cataluña",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.escenagran.cat/ca/programacio/c/30700-sorguen.html",
+      "time": "20:00",
+      "venue": "Casal Cultural de Corró d’Avall"
+    },
+    {
       "country": "Francia",
       "diatonic": false,
       "locality": "Tarbes",
@@ -6975,7 +6904,7 @@
       "region": "Aragón",
       "type": "Festival",
       "diatonic": false,
-      "url": "https://poborinafolk.es/propuestas/",
+      "url": "https://www.visitateruel.com/eventos/poborina-folk-2027-el-pobo",
       "lat": 40.5079,
       "lon": -0.8614,
       "locality": "El Pobo",
@@ -7352,7 +7281,7 @@
       "region": "Aragón",
       "type": "Festival",
       "diatonic": false,
-      "url": "https://www.jaca.com/noticias/2026/12/festival-jaca-2027.php",
+      "url": "https://www.festivaljaca.es/jaca-reunira-a-los-cinco-continentes-en-la-54-edicion-del-festival-folklorico-de-los-pirineos/",
       "lat": 42.569,
       "lon": -0.5495,
       "locality": "Jaca",
@@ -7437,6 +7366,18 @@
       "url": "https://www.cioff.org/festival/portugal/4205",
       "country": "Portugal",
       "end_date": "2027-08-09"
+    },
+    {
+      "date": "2027-08-04",
+      "end_date": "2027-08-08",
+      "title": "Tradidanças 2027",
+      "city": "Carvalhais",
+      "locality": "Carvalhais",
+      "region": "Centro",
+      "country": "Portugal",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://tradidancas.pt/programacao/"
     },
     {
       "date": "2027-08-05",
