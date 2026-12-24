@@ -27,6 +27,36 @@
     },
     {
       "date": "2026-12-24",
+      "title": "SARKIDI",
+      "city": "Bilbao",
+      "locality": "Bilbao",
+      "province": "Bizkaia",
+      "region": "País Vasco",
+      "lat": 43.2642,
+      "lon": -2.9235,
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://trikitixa.eus/events/sarkidi-13/",
+      "feed": "triki",
+      "source": "Trikitixa Elkartea"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "SARKIDI",
+      "city": "Leioa",
+      "locality": "Leioa",
+      "province": "Bizkaia",
+      "region": "País Vasco",
+      "lat": 43.3278,
+      "lon": -2.9863,
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://trikitixa.eus/events/sarkidi-14/",
+      "feed": "triki",
+      "source": "Trikitixa Elkartea"
+    },
+    {
+      "date": "2026-12-24",
       "title": "Cant de la Sibil·la a la Catedral de Barcelona",
       "city": "Barcelona",
       "locality": "Barcelona",
@@ -64,6 +94,19 @@
       "province": "Barcelona",
       "lat": 41.3778285,
       "lon": 2.1432192
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Divendres a la Plaça del Rei - Especial Nadal amb La Portàtil.FM",
+      "city": "a la Plaça del Rei",
+      "region": "Cataluña",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/divendres-a-la-placa-del-rei-especial-nadal-amb-la-portatilfm",
+      "locality": "Barcelona",
+      "province": "Barcelona",
+      "lat": 41.3841563,
+      "lon": 2.1773945332046045
     },
     {
       "date": "2026-12-25",
@@ -522,6 +565,30 @@
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-104",
       "locality": "Terrassa",
+      "province": "Barcelona"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "TALLERS Ball de bot BARCELONA 2026-27 - A.C. Va de bot!",
+      "city": "Casa de Menorca de Barcelona",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/tallers-ball-de-bot-barcelona-2026-27-ac-va-de-bot-14",
+      "locality": "Barcelona",
+      "province": "Barcelona",
+      "lat": 41.386918,
+      "lon": 2.1622324
+    },
+    {
+      "date": "2026-12-30",
+      "title": "CURS DE DANSES DEL MÓN",
+      "city": "La troca Granollers",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/curs-de-danses-del-mon-13",
+      "locality": "Granollers",
       "province": "Barcelona"
     },
     {
@@ -1447,6 +1514,23 @@
     },
     {
       "date": "2027-01-09",
+      "title": "Initiation à la polyphonie et Cantèra",
+      "city": "Bagnères-de-Bigorre",
+      "locality": "Bagnères-de-Bigorre",
+      "province": "Hautes-Pyrénées",
+      "region": "Occitanie",
+      "lat": 42.9686,
+      "lon": 0.1298,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/initiation-la-polyphonie-et-cantera.6j9tkr87",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "18:00"
+    },
+    {
+      "date": "2027-01-09",
       "title": "'Lázaro de Tormes' (CARLOS ALBA)",
       "city": "Boñar",
       "locality": "Boñar",
@@ -1892,8 +1976,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b1137774c74d6cd6aa7972c",
-      "lat": 43.35441,
-      "lon": -2.846714,
+      "lat": 43.35713990000001,
+      "lon": -2.8494763,
       "locality": "Mungia",
       "province": "Bizkaia"
     },
@@ -2401,8 +2485,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b2108c94c74d6cd6aa84ae2",
-      "lat": 43.328711,
-      "lon": -3.031772,
+      "lat": 43.3263986,
+      "lon": -3.0331456,
       "locality": "Santurtzi",
       "province": "Bizkaia"
     },
@@ -2474,21 +2558,6 @@
       "url": "https://calendari.femudatraca.cat/event/curs-de-ball-de-bot-a-osona-3",
       "locality": "Vic",
       "province": "Barcelona"
-    },
-    {
-      "date": "2027-01-23",
-      "title": "El Naán Trío",
-      "city": "Alhama de Murcia",
-      "region": "Murcia",
-      "url": "https://ayuntamiento.alhamademurcia.es/print.asp?id=11926",
-      "lat": 37.85,
-      "lon": -1.42,
-      "diatonic": false,
-      "type": "Concierto",
-      "locality": "Alhama de Murcia",
-      "province": "Murcia",
-      "time": "20:00",
-      "venue": "Teatro Cine Velasco"
     },
     {
       "date": "2027-01-23",
@@ -2657,6 +2726,21 @@
     },
     {
       "date": "2027-01-23",
+      "title": "El Naán Trío",
+      "city": "Alhama de Murcia",
+      "region": "Murcia",
+      "url": "https://ayuntamiento.alhamademurcia.es/print.asp?id=11926",
+      "lat": 37.85,
+      "lon": -1.42,
+      "diatonic": false,
+      "type": "Concierto",
+      "locality": "Alhama de Murcia",
+      "province": "Murcia",
+      "time": "20:00",
+      "venue": "Teatro Cine Velasco"
+    },
+    {
+      "date": "2027-01-23",
       "title": "Raúl Rodríguez · 3F Power Trio",
       "city": "Olot",
       "locality": "Olot",
@@ -2762,21 +2846,6 @@
     },
     {
       "date": "2027-01-24",
-      "title": "Korrontzi",
-      "city": "Cieza",
-      "region": "Murcia",
-      "url": "https://ayuntamiento.alhamademurcia.es/print.asp?id=11926",
-      "lat": 38.24,
-      "lon": -1.42,
-      "diatonic": true,
-      "type": "Concierto",
-      "locality": "Cieza",
-      "province": "Murcia",
-      "time": "19:00",
-      "venue": "Teatro Capitol"
-    },
-    {
-      "date": "2027-01-24",
       "title": "Biella Nuei · Ciclo de Introducción a la Música",
       "city": "Zaragoza",
       "locality": "Zaragoza",
@@ -2821,6 +2890,21 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "15:00"
+    },
+    {
+      "date": "2027-01-24",
+      "title": "Korrontzi",
+      "city": "Cieza",
+      "region": "Murcia",
+      "url": "https://ayuntamiento.alhamademurcia.es/print.asp?id=11926",
+      "lat": 38.24,
+      "lon": -1.42,
+      "diatonic": true,
+      "type": "Concierto",
+      "locality": "Cieza",
+      "province": "Murcia",
+      "time": "19:00",
+      "venue": "Teatro Capitol"
     },
     {
       "date": "2027-01-25",
@@ -2883,6 +2967,18 @@
       "type": "Concierto",
       "locality": "A Coruña",
       "province": "A Coruña"
+    },
+    {
+      "date": "2027-01-29",
+      "end_date": "2027-01-31",
+      "title": "Festival das Amendoeiras em Flor do Algarve",
+      "city": "Alta Mora",
+      "locality": "Alta Mora",
+      "region": "Algarve",
+      "country": "Portugal",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://fafa.pt/"
     },
     {
       "date": "2027-01-29",
@@ -2999,18 +3095,6 @@
       "lon": -1.8599
     },
     {
-      "date": "2027-01-29",
-      "end_date": "2027-01-31",
-      "title": "Festival das Amendoeiras em Flor do Algarve",
-      "city": "Alta Mora",
-      "locality": "Alta Mora",
-      "region": "Algarve",
-      "country": "Portugal",
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://fafa.pt/"
-    },
-    {
       "date": "2027-01-30",
       "title": "Korrontzi: \"Mundua dantzan\"",
       "city": "Legazpi",
@@ -3018,8 +3102,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b24fdb64c74d6cd6aa88ad2",
-      "lat": 43.054361,
-      "lon": -2.333641,
+      "lat": 43.0416185,
+      "lon": -2.2602902,
       "locality": "Legazpi",
       "province": "Gipuzkoa"
     },
@@ -3891,8 +3975,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-13-de-febrero-2027-bec-6a460ce3511090d08ca79501",
-      "lat": 43.296826,
-      "lon": -2.985259,
+      "lat": 43.287902,
+      "lon": -2.989424,
       "locality": "Barakaldo",
       "province": "Bizkaia"
     },
@@ -4907,6 +4991,20 @@
     },
     {
       "date": "2027-03-06",
+      "title": "Stage de danses bretonnes et bal trad avec LOA",
+      "city": "Saint-Quentin-sur-Sauxillanges",
+      "locality": "Saint-Quentin-sur-Sauxillanges",
+      "province": "Puy-de-Dôme",
+      "region": "Auvergne-Rhône-Alpes",
+      "country": "Francia",
+      "type": "Baile",
+      "diatonic": true,
+      "url": "https://amta.fr/events/stage-de-danses-bretonnes-et-bal-trad",
+      "time": "15:00",
+      "venue": "Salle des Fêtes"
+    },
+    {
+      "date": "2027-03-06",
       "title": "Taller de danzas portuguesas · Folkestoltes",
       "city": "Salt",
       "venue": "Factoria Cultural Coma Cros",
@@ -5042,20 +5140,6 @@
       "country": "Francia",
       "time": "21:00",
       "venue": "Salle des fêtes"
-    },
-    {
-      "date": "2027-03-06",
-      "title": "Stage de danses bretonnes et bal trad avec LOA",
-      "city": "Saint-Quentin-sur-Sauxillanges",
-      "locality": "Saint-Quentin-sur-Sauxillanges",
-      "province": "Puy-de-Dôme",
-      "region": "Auvergne-Rhône-Alpes",
-      "country": "Francia",
-      "type": "Baile",
-      "diatonic": true,
-      "url": "https://amta.fr/events/stage-de-danses-bretonnes-et-bal-trad",
-      "time": "15:00",
-      "venue": "Salle des Fêtes"
     },
     {
       "date": "2027-03-07",
@@ -6250,6 +6334,23 @@
       "time": "20:30"
     },
     {
+      "date": "2027-04-17",
+      "title": "Bal gascon",
+      "city": "Lucq-de-Béarn",
+      "locality": "Lucq-de-Béarn",
+      "province": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.2972,
+      "lon": -0.6497,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-04/bal-gascon.hr8qmwr2",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "20:30"
+    },
+    {
       "date": "2027-04-18",
       "title": "Stage d’accordéon diatonique pour débutants avec Valérie Aubard",
       "city": "Sénéchas",
@@ -6646,6 +6747,19 @@
     },
     {
       "date": "2027-05-29",
+      "title": "Sorguen · Muntanya avall",
+      "city": "Les Franqueses del Vallès",
+      "locality": "Les Franqueses del Vallès",
+      "province": "Barcelona",
+      "region": "Cataluña",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.escenagran.cat/ca/programacio/c/30700-sorguen.html",
+      "time": "20:00",
+      "venue": "Casal Cultural de Corró d’Avall"
+    },
+    {
+      "date": "2027-05-29",
       "title": "Bal Folk Occitan avec Sèm d’Aici",
       "city": "Gaillac",
       "locality": "Gaillac",
@@ -6657,19 +6771,6 @@
       "country": "Francia",
       "venue": "Salle des Spectacles",
       "time": "21:00"
-    },
-    {
-      "date": "2027-05-29",
-      "title": "Sorguen · Muntanya avall",
-      "city": "Les Franqueses del Vallès",
-      "locality": "Corró d’Avall",
-      "province": "Barcelona",
-      "region": "Cataluña",
-      "type": "Concierto",
-      "diatonic": true,
-      "url": "https://www.escenagran.cat/ca/programacio/c/30700-sorguen.html",
-      "time": "20:00",
-      "venue": "Casal Cultural de Corró d’Avall"
     },
     {
       "country": "Francia",
