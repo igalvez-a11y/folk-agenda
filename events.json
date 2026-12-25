@@ -1,56 +1,6 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "events": [
-    {
-      "date": "2026-12-24",
-      "title": "CURS DANSES DEL MÓN",
-      "city": "ESCOLA PUIGGRACIOS",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/curs-danses-del-mon-196",
-      "locality": "La Garriga",
-      "province": "Barcelona",
-      "lat": 41.6844348,
-      "lon": 2.2912073
-    },
-    {
-      "date": "2026-12-24",
-      "title": "DIJOUS a la CARTA",
-      "city": "Espai Cívic Centre",
-      "region": "Cataluña",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/dijous-a-la-carta-15",
-      "locality": "Igualada",
-      "province": "Barcelona"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Cant de la Sibil·la a la Catedral de Barcelona",
-      "city": "Barcelona",
-      "locality": "Barcelona",
-      "region": "Cataluña",
-      "province": "Barcelona",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://guia.barcelona.cat/es/detall/cant-de-la-sibil-la-i-missa-del-gall-a-la-catedral-de-barcelona_99400029851.html",
-      "venue": "Catedral de Barcelona",
-      "time": "22:30"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Cant de la Sibil·la a la Catedral de Tarragona",
-      "city": "Tarragona",
-      "locality": "Tarragona",
-      "region": "Cataluña",
-      "province": "Tarragona",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.tarragona.cat/cultura/agenda/2026/nd26/el-cant-de-la-sibil-la/",
-      "venue": "Catedral de Tarragona",
-      "time": "23:00"
-    },
     {
       "date": "2026-12-25",
       "title": "Taller de dansa catalana",
@@ -59,11 +9,12 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/taller-de-dansa-catalana-13",
-      "end_date": "2026-12-26",
       "locality": "Barcelona",
       "province": "Barcelona",
       "lat": 41.3778285,
-      "lon": 2.1432192
+      "lon": 2.1432192,
+      "time": "18:00",
+      "venue": "Casinet d’Hostafrancs"
     },
     {
       "date": "2026-12-25",
@@ -4666,6 +4617,20 @@
       "lon": -0.8773
     },
     {
+      "date": "2027-02-27",
+      "title": "Ana Laíns · Identidade(s), com Moçoilas e Júlio Resende",
+      "city": "Loulé",
+      "locality": "Loulé",
+      "region": "Algarve",
+      "province": "Faro",
+      "country": "Portugal",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://cm-loule.taquillaonline.es/Comprar/Bilhetes/191500-ana_lains_identidade_s_convidados_mocoilas_e_julio_resende-cineteatro_louletano/",
+      "time": "21:00",
+      "venue": "Cineteatro Louletano"
+    },
+    {
       "date": "2027-02-28",
       "title": "Punt de Trobada - Oca Rosa",
       "city": "Plaça de l'estudiant - Vic",
@@ -6296,6 +6261,19 @@
       "venue": "École Anatole France"
     },
     {
+      "date": "2027-04-11",
+      "title": "Pitxorines · Sa falda girada",
+      "city": "Manresa",
+      "locality": "Manresa",
+      "region": "Cataluña",
+      "province": "Barcelona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.kursaal.cat/programacio/acte/pitxorines",
+      "time": "18:00",
+      "venue": "Teatre Conservatori"
+    },
+    {
       "date": "2027-04-12",
       "title": "La Tuta du Dahu · Stage de musique et de danse gasconnes",
       "city": "Germ",
@@ -6531,6 +6509,20 @@
       "time": "20:30",
       "venue": "École Arrels Cassanyes",
       "url": "https://openagenda.com/fr/contributeurs-petit-agenda/events/53441470_bal-trad-9585204"
+    },
+    {
+      "date": "2027-05-03",
+      "end_date": "2027-05-09",
+      "title": "Festival Mai que Mai 2027",
+      "city": "Colombières-sur-Orb",
+      "locality": "Colombières-sur-Orb",
+      "region": "Occitanie",
+      "province": "Hérault",
+      "country": "Francia",
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://pascaletheron.wixsite.com/maiquemai",
+      "time": "17:00"
     },
     {
       "date": "2027-05-06",
@@ -6933,6 +6925,20 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "19:00"
+    },
+    {
+      "date": "2027-06-11",
+      "title": "Bal Trad d’Estiu · Conservatoire Montserrat Caballé",
+      "city": "Perpignan",
+      "locality": "Perpignan",
+      "region": "Occitanie",
+      "province": "Pyrénées-Orientales",
+      "country": "Francia",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://www.infolocale.fr/equipements-publics/organisme-conservatoire-a-rayonnement-regional-montserrat-caballe-de-perpignan-mediterranee-metropole-545325/evenement-perpignan-concert-spectacle-musical-bal-trad-d-estiu-8990025",
+      "time": "20:30",
+      "venue": "Place de Belgique"
     },
     {
       "date": "2027-06-12",
