@@ -9,12 +9,11 @@
       "type": "Taller",
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/taller-de-dansa-catalana-13",
+      "end_date": "2026-12-26",
       "locality": "Barcelona",
       "province": "Barcelona",
       "lat": 41.3778285,
-      "lon": 2.1432192,
-      "time": "18:00",
-      "venue": "Casinet d’Hostafrancs"
+      "lon": 2.1432192
     },
     {
       "date": "2026-12-25",
@@ -582,6 +581,30 @@
     },
     {
       "date": "2026-12-31",
+      "title": "DIJOUS a la CARTA",
+      "city": "Espai Cívic Centre",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/dijous-a-la-carta-16",
+      "locality": "Igualada",
+      "province": "Barcelona"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "CURS DANSES DEL MÓN",
+      "city": "ESCOLA PUIGGRACIOS",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/curs-danses-del-mon-197",
+      "locality": "La Garriga",
+      "province": "Barcelona",
+      "lat": 41.6844348,
+      "lon": 2.2912073
+    },
+    {
+      "date": "2026-12-31",
       "title": "Réveillon de la St Sylvestre",
       "city": "La Valette-du-Var",
       "locality": "La Valette-du-Var",
@@ -876,16 +899,17 @@
       "title": "Concert à Le Croisic",
       "city": "Le Croisic",
       "locality": "Le Croisic",
-      "province": "",
-      "region": "",
-      "lat": 47.294,
-      "lon": -2.50987,
+      "province": "Loire-Atlantique",
+      "region": "Pays de la Loire",
+      "lat": 47.2942,
+      "lon": -2.51362,
       "type": "Concierto",
       "diatonic": false,
       "url": "https://tamm-kreiz.bzh/evenement/78283/evenement",
       "feed": "fr-tk",
       "source": "Tamm-Kreiz",
       "country": "Francia",
+      "venue": "Eglise Notre-Dame-de-Pitié",
       "time": "16:00"
     },
     {
@@ -1202,6 +1226,24 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "20:00"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "Concert à Cavan",
+      "city": "Cavan",
+      "locality": "Cavan",
+      "province": "Côtes-d’Armor",
+      "region": "Bretagne",
+      "lat": 48.6646,
+      "lon": -3.36715,
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://tamm-kreiz.bzh/evenement/77999/evenement",
+      "feed": "fr-tk",
+      "source": "Tamm-Kreiz",
+      "country": "Francia",
+      "venue": "Centre du son / kreizenn ar Son",
+      "time": "20:30"
     },
     {
       "date": "2027-01-09",
@@ -5880,6 +5922,23 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "20:30"
+    },
+    {
+      "date": "2027-03-27",
+      "title": "Atelier de réglage de vielles à roue",
+      "city": "Tarbes",
+      "locality": "Tarbes",
+      "province": "Hautes-Pyrénées",
+      "region": "Occitanie",
+      "lat": 43.2387,
+      "lon": 0.0653,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-03/atelier-de-reglage-de-vielles-roue.r78fkqpf",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "13:00"
     },
     {
       "date": "2027-03-27",
