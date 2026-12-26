@@ -713,6 +713,20 @@
       "time": "22:00"
     },
     {
+      "date": "2027-01-01",
+      "title": "Taller de dansa catalana",
+      "city": "Casinet d'Hostafrancs",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/taller-de-dansa-catalana-14",
+      "end_date": "2027-01-02",
+      "locality": "Barcelona",
+      "province": "Barcelona",
+      "lat": 41.3778285,
+      "lon": 2.1432192
+    },
+    {
       "date": "2027-01-02",
       "title": "Abraham Cupeiro",
       "city": "Gijón",
@@ -1302,6 +1316,73 @@
     },
     {
       "date": "2027-01-09",
+      "title": "Stage à Pont-l'Abbé du Samedi 09 janvier 2027 au Dimanche 10 janvier 2027",
+      "city": "Pont-l'Abbé",
+      "locality": "Pont-l'Abbé",
+      "province": "Finistère",
+      "region": "Bretagne",
+      "lat": 47.8688,
+      "lon": -4.22568,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://tamm-kreiz.bzh/evenement/77744/evenement",
+      "feed": "fr-tk",
+      "source": "Tamm-Kreiz",
+      "country": "Francia",
+      "venue": "Centre culturel Le Triskell"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Stage à Guingamp",
+      "city": "Guingamp",
+      "locality": "Guingamp",
+      "province": "Côtes-d’Armor",
+      "region": "Bretagne",
+      "lat": 48.5611,
+      "lon": -3.14856,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://tamm-kreiz.bzh/evenement/77944/evenement",
+      "feed": "fr-tk",
+      "source": "Tamm-Kreiz",
+      "country": "Francia"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Stage à Rennes",
+      "city": "Rennes",
+      "locality": "Rennes",
+      "province": "Ille-et-Vilaine",
+      "region": "Bretagne",
+      "lat": 48.1259,
+      "lon": -1.6405,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://tamm-kreiz.bzh/evenement/78397/evenement",
+      "feed": "fr-tk",
+      "source": "Tamm-Kreiz",
+      "country": "Francia",
+      "venue": "La Ferme des Gallets - Quartier des Longs champs"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Stage à Saint-Quay-Perros",
+      "city": "Saint-Quay-Perros",
+      "locality": "Saint-Quay-Perros",
+      "province": "Côtes-d’Armor",
+      "region": "Bretagne",
+      "lat": 48.7949,
+      "lon": -3.45128,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://tamm-kreiz.bzh/evenement/78426/evenement",
+      "feed": "fr-tk",
+      "source": "Tamm-Kreiz",
+      "country": "Francia",
+      "venue": "Salle Yves Guégan"
+    },
+    {
+      "date": "2027-01-09",
       "title": "Stage de clarinette",
       "city": "Tarbes",
       "locality": "Tarbes",
@@ -1362,6 +1443,24 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "11:30"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Fest-deiz ha noz à Orvault",
+      "city": "Orvault",
+      "locality": "Orvault",
+      "province": "Loire-Atlantique",
+      "region": "Pays de la Loire",
+      "lat": 47.2556,
+      "lon": -1.6258,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://tamm-kreiz.bzh/evenement/75013/evenement",
+      "feed": "fr-tk",
+      "source": "Tamm-Kreiz",
+      "country": "Francia",
+      "venue": "Salle de l'Odyssée",
+      "time": "13:30"
     },
     {
       "date": "2027-01-09",
@@ -1506,6 +1605,24 @@
     },
     {
       "date": "2027-01-09",
+      "title": "Fest Noz à Theix-Noyalo",
+      "city": "Theix-Noyalo",
+      "locality": "Theix-Noyalo",
+      "province": "Morbihan",
+      "region": "Bretagne",
+      "lat": 47.6307,
+      "lon": -2.65417,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://tamm-kreiz.bzh/evenement/75762/evenement",
+      "feed": "fr-tk",
+      "source": "Tamm-Kreiz",
+      "country": "Francia",
+      "venue": "Salle Pierre Dosse",
+      "time": "20:00"
+    },
+    {
+      "date": "2027-01-09",
       "title": "Bal Trad avec Maider Martineau",
       "city": "Penne-d'Agenais",
       "locality": "Penne-d'Agenais",
@@ -1519,6 +1636,24 @@
       "lat": 44.39291,
       "lon": 0.80896,
       "country": "Francia"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Fest Noz à Guichen",
+      "city": "Guichen",
+      "locality": "Guichen",
+      "province": "Ille-et-Vilaine",
+      "region": "Bretagne",
+      "lat": 47.9655,
+      "lon": -1.79615,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://tamm-kreiz.bzh/evenement/74871/evenement",
+      "feed": "fr-tk",
+      "source": "Tamm-Kreiz",
+      "country": "Francia",
+      "venue": "Espace Galatée",
+      "time": "20:30"
     },
     {
       "date": "2027-01-09",
@@ -1549,6 +1684,24 @@
       "feed": "fr-pyr",
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
+      "time": "21:00"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Fest Noz à Peillac",
+      "city": "Peillac",
+      "locality": "Peillac",
+      "province": "Morbihan",
+      "region": "Bretagne",
+      "lat": 47.7136,
+      "lon": -2.22014,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://tamm-kreiz.bzh/evenement/78022/evenement",
+      "feed": "fr-tk",
+      "source": "Tamm-Kreiz",
+      "country": "Francia",
+      "venue": "Salle des fêtes",
       "time": "21:00"
     },
     {
@@ -1919,8 +2072,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b1137774c74d6cd6aa7972c",
-      "lat": 43.35441,
-      "lon": -2.846714,
+      "lat": 43.35713990000001,
+      "lon": -2.8494763,
       "locality": "Mungia",
       "province": "Bizkaia"
     },
@@ -2428,8 +2581,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b2108c94c74d6cd6aa84ae2",
-      "lat": 43.328711,
-      "lon": -3.031772,
+      "lat": 43.3263986,
+      "lon": -3.0331456,
       "locality": "Santurtzi",
       "province": "Bizkaia"
     },
@@ -2517,6 +2670,17 @@
       "lat": 37.98351,
       "lon": -1.11359,
       "social_url": "https://www.instagram.com/p/Dgz3QdLABMh/"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "Tallers de balls tradicionals a Caldes de Malavella",
+      "city": "Casino de Caldes de Malavella",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/tallers-de-balls-tradicionals-a-caldes-de-malavella-13",
+      "locality": "Caldes de Malavella",
+      "province": "Girona"
     },
     {
       "date": "2027-01-23",
@@ -2938,6 +3102,18 @@
     },
     {
       "date": "2027-01-29",
+      "title": "Ricardo Ribeiro · A Alma Só Está Bem Onde Não Cabe",
+      "city": "Porto",
+      "locality": "Porto",
+      "region": "Norte",
+      "country": "Portugal",
+      "type": "Concierto",
+      "diatonic": false,
+      "venue": "Coliseu Porto Ageas",
+      "url": "https://www.coliseu.pt/evento/20270129-ricardo-ribeiro"
+    },
+    {
+      "date": "2027-01-29",
       "title": "Rencontre musiciens & danseureuses trad & folk",
       "city": "Varilhes",
       "locality": "Varilhes",
@@ -3051,18 +3227,6 @@
       "lon": -1.8599
     },
     {
-      "date": "2027-01-29",
-      "title": "Ricardo Ribeiro · A Alma Só Está Bem Onde Não Cabe",
-      "city": "Porto",
-      "locality": "Porto",
-      "region": "Norte",
-      "country": "Portugal",
-      "type": "Concierto",
-      "diatonic": false,
-      "venue": "Coliseu Porto Ageas",
-      "url": "https://www.coliseu.pt/evento/20270129-ricardo-ribeiro"
-    },
-    {
       "date": "2027-01-30",
       "title": "Korrontzi: \"Mundua dantzan\"",
       "city": "Legazpi",
@@ -3070,8 +3234,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b24fdb64c74d6cd6aa88ad2",
-      "lat": 43.054361,
-      "lon": -2.333641,
+      "lat": 43.0416185,
+      "lon": -2.2602902,
       "locality": "Legazpi",
       "province": "Gipuzkoa"
     },
@@ -3252,6 +3416,19 @@
       "country": "Portugal",
       "time": "15:00",
       "venue": "Sede da Associação Cultural e Recreativa de Deocriste"
+    },
+    {
+      "date": "2027-02-01",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-57",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
     },
     {
       "date": "2027-02-02",
@@ -3524,6 +3701,17 @@
       "type": "Concierto",
       "locality": "Vitoria-Gasteiz",
       "province": "Araba/Álava"
+    },
+    {
+      "date": "2027-02-06",
+      "title": "Tallers de balls tradicionals a Caldes de Malavella",
+      "city": "Casino de Caldes de Malavella",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/tallers-de-balls-tradicionals-a-caldes-de-malavella-14",
+      "locality": "Caldes de Malavella",
+      "province": "Girona"
     },
     {
       "date": "2027-02-06",
@@ -3841,6 +4029,19 @@
       "lon": 2.1023369
     },
     {
+      "date": "2027-02-08",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-58",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
+    },
+    {
       "date": "2027-02-09",
       "title": "atelier danses trad folk",
       "city": "Mirepoix",
@@ -3976,10 +4177,25 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-13-de-febrero-2027-bec-6a460ce3511090d08ca79501",
-      "lat": 43.296826,
-      "lon": -2.985259,
+      "lat": 43.287902,
+      "lon": -2.989424,
       "locality": "Barakaldo",
       "province": "Bizkaia"
+    },
+    {
+      "date": "2027-02-13",
+      "end_date": "2027-02-14",
+      "title": "Stage d’accordéon diatonique · Les Accords d’Léo",
+      "city": "Salon-de-Provence",
+      "locality": "Salon-de-Provence",
+      "region": "Provence-Alpes-Côte d’Azur",
+      "province": "Bouches-du-Rhône",
+      "country": "Francia",
+      "type": "Taller",
+      "diatonic": true,
+      "time": "09:30",
+      "venue": "1827 vieux chemin d’Istres",
+      "url": "https://agendatrad.org/e_2027-02/stage-accordeon-diatonique.zdjtn7hx"
     },
     {
       "date": "2027-02-13",
@@ -4089,21 +4305,6 @@
       "time": "20:30"
     },
     {
-      "date": "2027-02-13",
-      "end_date": "2027-02-14",
-      "title": "Stage d’accordéon diatonique · Les Accords d’Léo",
-      "city": "Salon-de-Provence",
-      "locality": "Salon-de-Provence",
-      "region": "Provence-Alpes-Côte d’Azur",
-      "province": "Bouches-du-Rhône",
-      "country": "Francia",
-      "type": "Taller",
-      "diatonic": true,
-      "time": "09:30",
-      "venue": "1827 vieux chemin d’Istres",
-      "url": "https://agendatrad.org/e_2027-02/stage-accordeon-diatonique.zdjtn7hx"
-    },
-    {
       "date": "2027-02-14",
       "title": "Foliadas e Alboradas · No Cómbaro Tradicional",
       "city": "Paderne",
@@ -4146,6 +4347,19 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "16:00"
+    },
+    {
+      "date": "2027-02-15",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-59",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
     },
     {
       "date": "2027-02-16",
@@ -4311,6 +4525,17 @@
     },
     {
       "date": "2027-02-20",
+      "title": "Tallers de balls tradicionals a Caldes de Malavella",
+      "city": "Casino de Caldes de Malavella",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/tallers-de-balls-tradicionals-a-caldes-de-malavella-15",
+      "locality": "Caldes de Malavella",
+      "province": "Girona"
+    },
+    {
+      "date": "2027-02-20",
       "title": "Nativo · Tiago Manuel Soares",
       "city": "Coimbra",
       "locality": "Coimbra",
@@ -4440,6 +4665,19 @@
       "province": "Barcelona",
       "lat": 41.5558021,
       "lon": 2.1023369
+    },
+    {
+      "date": "2027-02-22",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-60",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
     },
     {
       "date": "2027-02-23",
@@ -4727,6 +4965,19 @@
       "time": "19:00"
     },
     {
+      "date": "2027-03-01",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-61",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
+    },
+    {
       "date": "2027-03-02",
       "title": "atelier danses trad folk",
       "city": "Mirepoix",
@@ -4838,8 +5089,7 @@
       "url": "https://calendari.femudatraca.cat/event/folkestoltes-2027-qrambla-girona",
       "end_date": "2027-03-07",
       "locality": "Salt",
-      "province": "Girona",
-      "time": "16:00"
+      "province": "Girona"
     },
     {
       "date": "2027-03-05",
@@ -4944,6 +5194,17 @@
       "region": "Castilla y León",
       "lat": 42.3406,
       "lon": -3.7022
+    },
+    {
+      "date": "2027-03-06",
+      "title": "Tallers de balls tradicionals a Caldes de Malavella",
+      "city": "Casino de Caldes de Malavella",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/tallers-de-balls-tradicionals-a-caldes-de-malavella-16",
+      "locality": "Caldes de Malavella",
+      "province": "Girona"
     },
     {
       "date": "2027-03-06",
@@ -5296,6 +5557,19 @@
       "lon": 2.1023369
     },
     {
+      "date": "2027-03-08",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-62",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
+    },
+    {
       "date": "2027-03-09",
       "title": "atelier danses trad folk",
       "city": "Mirepoix",
@@ -5632,6 +5906,19 @@
       "time": "14:30"
     },
     {
+      "date": "2027-03-15",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-63",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
+    },
+    {
       "date": "2027-03-16",
       "title": "atelier danses trad folk",
       "city": "Mirepoix",
@@ -5756,6 +6043,17 @@
     },
     {
       "date": "2027-03-20",
+      "title": "Tallers de balls tradicionals a Caldes de Malavella",
+      "city": "Casino de Caldes de Malavella",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/tallers-de-balls-tradicionals-a-caldes-de-malavella-17",
+      "locality": "Caldes de Malavella",
+      "province": "Girona"
+    },
+    {
+      "date": "2027-03-20",
       "title": "Fête de l'accordéon diatonique",
       "city": "Nanterre",
       "locality": "Nanterre",
@@ -5770,6 +6068,21 @@
       "source": "Diato Trad",
       "country": "Francia",
       "end_date": "2027-03-21"
+    },
+    {
+      "date": "2027-03-20",
+      "end_date": "2027-03-21",
+      "title": "Stage d’accordéon diatonique et musique d’ensemble · Les Accords d’Léo",
+      "city": "Salon-de-Provence",
+      "locality": "Salon-de-Provence",
+      "region": "Provence-Alpes-Côte d’Azur",
+      "province": "Bouches-du-Rhône",
+      "country": "Francia",
+      "type": "Taller",
+      "diatonic": true,
+      "time": "09:30",
+      "venue": "1827 vieux chemin d’Istres",
+      "url": "https://agendatrad.org/e_2027-03/stage-accordeon-diatonique-et-musique-ensemble.8mhg2jhs"
     },
     {
       "date": "2027-03-20",
@@ -5879,21 +6192,6 @@
       "country": "Francia",
       "venue": "Salle des Fêtes, Mairie, Les Adrets-de-l'Estérel (83)",
       "time": "21:00"
-    },
-    {
-      "date": "2027-03-20",
-      "end_date": "2027-03-21",
-      "title": "Stage d’accordéon diatonique et musique d’ensemble · Les Accords d’Léo",
-      "city": "Salon-de-Provence",
-      "locality": "Salon-de-Provence",
-      "region": "Provence-Alpes-Côte d’Azur",
-      "province": "Bouches-du-Rhône",
-      "country": "Francia",
-      "type": "Taller",
-      "diatonic": true,
-      "time": "09:30",
-      "venue": "1827 vieux chemin d’Istres",
-      "url": "https://agendatrad.org/e_2027-03/stage-accordeon-diatonique-et-musique-ensemble.8mhg2jhs"
     },
     {
       "date": "2027-03-21",
@@ -6186,6 +6484,19 @@
       "time": "20:30"
     },
     {
+      "date": "2027-04-05",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-64",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
+    },
+    {
       "date": "2027-04-07",
       "title": "Atelier de danses traditionnelles d'Ariège et Occitanes",
       "city": "Le Fossat",
@@ -6266,6 +6577,21 @@
     },
     {
       "date": "2027-04-10",
+      "end_date": "2027-04-11",
+      "title": "Stage d’accordéon diatonique · Les Accords d’Léo",
+      "city": "Salon-de-Provence",
+      "locality": "Salon-de-Provence",
+      "region": "Provence-Alpes-Côte d’Azur",
+      "province": "Bouches-du-Rhône",
+      "country": "Francia",
+      "type": "Taller",
+      "diatonic": true,
+      "time": "09:30",
+      "venue": "1827 vieux chemin d’Istres",
+      "url": "https://agendatrad.org/e_2027-04/stage-accordeon-diatonique.r6xbksn9"
+    },
+    {
+      "date": "2027-04-10",
       "title": "Conjunt d’acordions diatònics amb Liv Hallum",
       "city": "Arsèguel",
       "locality": "Arsèguel",
@@ -6325,21 +6651,6 @@
       "time": "21:00"
     },
     {
-      "date": "2027-04-10",
-      "end_date": "2027-04-11",
-      "title": "Stage d’accordéon diatonique · Les Accords d’Léo",
-      "city": "Salon-de-Provence",
-      "locality": "Salon-de-Provence",
-      "region": "Provence-Alpes-Côte d’Azur",
-      "province": "Bouches-du-Rhône",
-      "country": "Francia",
-      "type": "Taller",
-      "diatonic": true,
-      "time": "09:30",
-      "venue": "1827 vieux chemin d’Istres",
-      "url": "https://agendatrad.org/e_2027-04/stage-accordeon-diatonique.r6xbksn9"
-    },
-    {
       "date": "2027-04-11",
       "title": "Stage d’accordéon diatonique avec Yann-Fañch Perroches",
       "city": "Quéven",
@@ -6365,6 +6676,19 @@
       "url": "https://www.kursaal.cat/programacio/acte/pitxorines",
       "time": "18:00",
       "venue": "Teatre Conservatori"
+    },
+    {
+      "date": "2027-04-12",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-65",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
     },
     {
       "date": "2027-04-12",
@@ -6453,6 +6777,19 @@
       "country": "Francia",
       "end_date": "2027-04-24",
       "venue": "Compagnie Balagan · Hameau de Chalap"
+    },
+    {
+      "date": "2027-04-19",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-66",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
     },
     {
       "date": "2027-04-23",
@@ -6571,6 +6908,19 @@
       "venue": "Teatre Principal d’Olot"
     },
     {
+      "date": "2027-04-26",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-67",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
+    },
+    {
       "date": "2027-04-28",
       "title": "Atelier de danses traditionnelles d'Ariège et Occitanes",
       "city": "Le Fossat",
@@ -6602,6 +6952,19 @@
       "time": "20:30",
       "venue": "École Arrels Cassanyes",
       "url": "https://openagenda.com/fr/contributeurs-petit-agenda/events/53441470_bal-trad-9585204"
+    },
+    {
+      "date": "2027-05-03",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-68",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
     },
     {
       "date": "2027-05-03",
@@ -6683,6 +7046,19 @@
       "time": "11:30"
     },
     {
+      "date": "2027-05-10",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-69",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
+    },
+    {
       "date": "2027-05-12",
       "title": "Atelier de danses traditionnelles d'Ariege et Occitanes",
       "city": "Le Fossat",
@@ -6758,6 +7134,19 @@
       "url": "https://www.guillaume-lopez.fr/agenda/",
       "venue": "Abbaye de Saint-Sever-de-Rustan",
       "country": "Francia"
+    },
+    {
+      "date": "2027-05-17",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-70",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
     },
     {
       "date": "2027-05-19",
@@ -6849,6 +7238,19 @@
       "url": "https://www.kursaal.cat/programacio/acte/cor-dadults-de-lesclat-i-botonics",
       "time": "18:00",
       "venue": "Kursaal · Sala Petita"
+    },
+    {
+      "date": "2027-05-24",
+      "title": "ESCAMPILLEM-Punt de ball folk i balls tradicionals de Girona",
+      "city": "Centre Cívic Sant Narcís",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/escampillem-punt-de-ball-folk-i-balls-tradicionals-de-girona-71",
+      "locality": "Girona",
+      "province": "Girona",
+      "lat": 41.9750448,
+      "lon": 2.8115403
     },
     {
       "date": "2027-05-28",
@@ -7120,7 +7522,7 @@
       "lon": -7.53459,
       "type": "Festival",
       "diatonic": false,
-      "url": "https://www.tradballs.pt/pt/raiz-daldeia/raiz-daldeia-2027/",
+      "url": "https://facebook.com/events/s/festival-raiz-daldeia-2027-jan/1116011957510965/",
       "feed": "pt-fl",
       "source": "Folk Lisboa · calendario de Portugal",
       "country": "Portugal",
@@ -7426,6 +7828,22 @@
     },
     {
       "date": "2027-07-23",
+      "title": "Nazioarteko Folklore Jaialdia Portugalete",
+      "city": "Portugalete",
+      "locality": "Portugalete",
+      "province": "Bizkaia",
+      "region": "País Vasco",
+      "lat": 43.3213,
+      "lon": -3.0172,
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.es/cioff-espana-eventos.html",
+      "feed": "cioff",
+      "source": "CIOFF España",
+      "end_date": "2027-07-31"
+    },
+    {
+      "date": "2027-07-23",
       "title": "Estivada · Festival de cultura occitana",
       "city": "Sébazac-Concourès",
       "locality": "Sébazac-Concourès",
@@ -7475,22 +7893,6 @@
       "url": "https://www.cioff.org/festival/portugal/4216",
       "end_date": "2027-07-30",
       "country": "Portugal"
-    },
-    {
-      "date": "2027-07-23",
-      "title": "Nazioarteko Folklore Jaialdia Portugalete",
-      "city": "Portugalete",
-      "locality": "Portugalete",
-      "province": "Bizkaia",
-      "region": "País Vasco",
-      "lat": 43.3213,
-      "lon": -3.0172,
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://www.cioff.es/cioff-espana-eventos.html",
-      "feed": "cioff",
-      "source": "CIOFF España",
-      "end_date": "2027-07-31"
     },
     {
       "date": "2027-07-25",
@@ -7758,21 +8160,6 @@
       "time": "20:00"
     },
     {
-      "country": "Francia",
-      "diatonic": false,
-      "locality": "Pau",
-      "date": "2027-08-19",
-      "end_date": "2027-08-22",
-      "city": "Pau",
-      "province": "Pyrénées-Atlantiques",
-      "region": "Nouvelle-Aquitaine",
-      "lat": 43.3219,
-      "lon": -0.3435,
-      "title": "Hestiv’Òc",
-      "type": "Festival",
-      "url": "https://www.hestivoc.com/"
-    },
-    {
       "date": "2027-08-19",
       "title": "Festival Internacional de Folklore en el Segura (Cieza)",
       "city": "Cieza",
@@ -7787,6 +8174,21 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-08-22"
+    },
+    {
+      "country": "Francia",
+      "diatonic": false,
+      "locality": "Pau",
+      "date": "2027-08-19",
+      "end_date": "2027-08-22",
+      "city": "Pau",
+      "province": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.3219,
+      "lon": -0.3435,
+      "title": "Hestiv’Òc",
+      "type": "Festival",
+      "url": "https://www.hestivoc.com/"
     },
     {
       "date": "2027-08-26",
