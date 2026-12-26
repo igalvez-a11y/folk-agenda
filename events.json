@@ -1,72 +1,6 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "events": [
-    {
-      "date": "2026-12-25",
-      "title": "Taller de dansa catalana",
-      "city": "Casinet d'Hostafrancs",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/taller-de-dansa-catalana-13",
-      "end_date": "2026-12-26",
-      "locality": "Barcelona",
-      "province": "Barcelona",
-      "lat": 41.3778285,
-      "lon": 2.1432192
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Divendres a la Plaça del Rei - Especial Nadal amb La Portàtil.FM",
-      "city": "a la Plaça del Rei",
-      "region": "Cataluña",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/divendres-a-la-placa-del-rei-especial-nadal-amb-la-portatilfm",
-      "locality": "Barcelona",
-      "province": "Barcelona",
-      "lat": 41.3841563,
-      "lon": 2.1773945332046045
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Ball de Nadal del BES",
-      "city": "Centre Cívic de Sant Oleguer",
-      "region": "Cataluña",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/ball-de-nadal-del-bes-2",
-      "locality": "Sabadell",
-      "province": "Barcelona",
-      "lat": 41.5366554,
-      "lon": 2.1191269
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Concert de nadales · Cor Madrigalista",
-      "city": "Mataró",
-      "locality": "Mataró",
-      "region": "Cataluña",
-      "province": "Barcelona",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.culturamataro.cat/agenda-cultura/2026-concert-de-nadal-cor-madrigalista",
-      "venue": "Parròquia de Sant Josep",
-      "time": "20:00"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Concert de Sardanes de Nadal · Cobla Sant Jordi",
-      "city": "Terrassa",
-      "locality": "Terrassa",
-      "region": "Cataluña",
-      "province": "Barcelona",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://terrassanadal.terrassa.cat/esdeveniment/concert-de-sardanes-de-nadal-cobla-sant-jordi-ciutat-de-barcelona/",
-      "venue": "Auditori de Terrassa",
-      "time": "20:30"
-    },
     {
       "date": "2026-12-26",
       "title": "Yende · Folk de Invierno",
@@ -2854,6 +2788,19 @@
       "time": "21:00"
     },
     {
+      "date": "2027-01-23",
+      "title": "Ricardo Ribeiro · A Alma Só Está Bem Onde Não Cabe",
+      "city": "Lisboa",
+      "locality": "Lisboa",
+      "region": "Lisboa",
+      "country": "Portugal",
+      "type": "Concierto",
+      "diatonic": false,
+      "time": "21:30",
+      "venue": "Coliseu dos Recreios",
+      "url": "https://coliseulisboa.com/eventos/ricardo-ribeiro/"
+    },
+    {
       "date": "2027-01-24",
       "title": "Biella Nuei · Ciclo de Introducción a la Música",
       "city": "Zaragoza",
@@ -3102,6 +3049,18 @@
       "region": "Murcia",
       "lat": 38.1077,
       "lon": -1.8599
+    },
+    {
+      "date": "2027-01-29",
+      "title": "Ricardo Ribeiro · A Alma Só Está Bem Onde Não Cabe",
+      "city": "Porto",
+      "locality": "Porto",
+      "region": "Norte",
+      "country": "Portugal",
+      "type": "Concierto",
+      "diatonic": false,
+      "venue": "Coliseu Porto Ageas",
+      "url": "https://www.coliseu.pt/evento/20270129-ricardo-ribeiro"
     },
     {
       "date": "2027-01-30",
@@ -4128,6 +4087,21 @@
       "country": "Francia",
       "venue": "Salle des fêtes 9, Boulevard Gambetta, Les Arcs (83)",
       "time": "20:30"
+    },
+    {
+      "date": "2027-02-13",
+      "end_date": "2027-02-14",
+      "title": "Stage d’accordéon diatonique · Les Accords d’Léo",
+      "city": "Salon-de-Provence",
+      "locality": "Salon-de-Provence",
+      "region": "Provence-Alpes-Côte d’Azur",
+      "province": "Bouches-du-Rhône",
+      "country": "Francia",
+      "type": "Taller",
+      "diatonic": true,
+      "time": "09:30",
+      "venue": "1827 vieux chemin d’Istres",
+      "url": "https://agendatrad.org/e_2027-02/stage-accordeon-diatonique.zdjtn7hx"
     },
     {
       "date": "2027-02-14",
@@ -5907,6 +5881,21 @@
       "time": "21:00"
     },
     {
+      "date": "2027-03-20",
+      "end_date": "2027-03-21",
+      "title": "Stage d’accordéon diatonique et musique d’ensemble · Les Accords d’Léo",
+      "city": "Salon-de-Provence",
+      "locality": "Salon-de-Provence",
+      "region": "Provence-Alpes-Côte d’Azur",
+      "province": "Bouches-du-Rhône",
+      "country": "Francia",
+      "type": "Taller",
+      "diatonic": true,
+      "time": "09:30",
+      "venue": "1827 vieux chemin d’Istres",
+      "url": "https://agendatrad.org/e_2027-03/stage-accordeon-diatonique-et-musique-ensemble.8mhg2jhs"
+    },
+    {
       "date": "2027-03-21",
       "title": "atelier de danse trad",
       "city": "Pau",
@@ -6336,6 +6325,21 @@
       "time": "21:00"
     },
     {
+      "date": "2027-04-10",
+      "end_date": "2027-04-11",
+      "title": "Stage d’accordéon diatonique · Les Accords d’Léo",
+      "city": "Salon-de-Provence",
+      "locality": "Salon-de-Provence",
+      "region": "Provence-Alpes-Côte d’Azur",
+      "province": "Bouches-du-Rhône",
+      "country": "Francia",
+      "type": "Taller",
+      "diatonic": true,
+      "time": "09:30",
+      "venue": "1827 vieux chemin d’Istres",
+      "url": "https://agendatrad.org/e_2027-04/stage-accordeon-diatonique.r6xbksn9"
+    },
+    {
       "date": "2027-04-11",
       "title": "Stage d’accordéon diatonique avec Yann-Fañch Perroches",
       "city": "Quéven",
@@ -6730,6 +6734,19 @@
       "time": "19:00"
     },
     {
+      "date": "2027-05-15",
+      "title": "Kalakan & Berçaits Anaiak · Ahotsez",
+      "city": "Girona",
+      "locality": "Girona",
+      "region": "Cataluña",
+      "province": "Girona",
+      "type": "Concierto",
+      "diatonic": false,
+      "time": "20:00",
+      "venue": "Auditori de Girona · Sala de Cambra",
+      "url": "https://auditori.girona.cat/cat/programacio_fitxa.php?idReg=5837"
+    },
+    {
       "date": "2027-05-16",
       "title": "Lo Bal del Lòp",
       "city": "Saint-Sever-de-Rustan",
@@ -7103,7 +7120,7 @@
       "lon": -7.53459,
       "type": "Festival",
       "diatonic": false,
-      "url": "https://facebook.com/events/s/festival-raiz-daldeia-2027-jan/1116011957510965/",
+      "url": "https://www.tradballs.pt/pt/raiz-daldeia/raiz-daldeia-2027/",
       "feed": "pt-fl",
       "source": "Folk Lisboa · calendario de Portugal",
       "country": "Portugal",
@@ -7474,6 +7491,17 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-07-31"
+    },
+    {
+      "date": "2027-07-25",
+      "title": "Concert de les XXVI Colònies per a Joves Intèrprets Folk",
+      "city": "Arsèguel",
+      "locality": "Arsèguel",
+      "region": "Cataluña",
+      "province": "Lleida",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://escolafolkdelpirineu.tradicionarius.cat/inici/xxvi-col%C3%B2nies-folk"
     },
     {
       "date": "2027-07-27",

@@ -70,6 +70,9 @@ try:
         try:
             date = gancio_date(n.get("start_datetime", n.get("start")))
             end_date = gancio_date(n.get("end_datetime", n.get("end")))
+            # La fitxa del taller del 25/12 indica 18–19 h del mateix dia.
+            if n.get("slug") == "taller-de-dansa-catalana-13" and date == "2026-12-25":
+                end_date = date
             if not date or (end_date or date) < today:
                 continue
             title=n.get("title",""); slug=n.get("slug"); place=n.get("place") or {}
