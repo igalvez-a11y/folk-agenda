@@ -2072,8 +2072,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b1137774c74d6cd6aa7972c",
-      "lat": 43.35713990000001,
-      "lon": -2.8494763,
+      "lat": 43.35441,
+      "lon": -2.846714,
       "locality": "Mungia",
       "province": "Bizkaia"
     },
@@ -2581,8 +2581,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b2108c94c74d6cd6aa84ae2",
-      "lat": 43.3263986,
-      "lon": -3.0331456,
+      "lat": 43.328711,
+      "lon": -3.031772,
       "locality": "Santurtzi",
       "province": "Bizkaia"
     },
@@ -3234,8 +3234,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b24fdb64c74d6cd6aa88ad2",
-      "lat": 43.0416185,
-      "lon": -2.2602902,
+      "lat": 43.054361,
+      "lon": -2.333641,
       "locality": "Legazpi",
       "province": "Gipuzkoa"
     },
@@ -4177,8 +4177,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-13-de-febrero-2027-bec-6a460ce3511090d08ca79501",
-      "lat": 43.287902,
-      "lon": -2.989424,
+      "lat": 43.296826,
+      "lon": -2.985259,
       "locality": "Barakaldo",
       "province": "Bizkaia"
     },
@@ -5089,7 +5089,8 @@
       "url": "https://calendari.femudatraca.cat/event/folkestoltes-2027-qrambla-girona",
       "end_date": "2027-03-07",
       "locality": "Salt",
-      "province": "Girona"
+      "province": "Girona",
+      "time": "16:00"
     },
     {
       "date": "2027-03-05",
@@ -7828,22 +7829,6 @@
     },
     {
       "date": "2027-07-23",
-      "title": "Nazioarteko Folklore Jaialdia Portugalete",
-      "city": "Portugalete",
-      "locality": "Portugalete",
-      "province": "Bizkaia",
-      "region": "País Vasco",
-      "lat": 43.3213,
-      "lon": -3.0172,
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://www.cioff.es/cioff-espana-eventos.html",
-      "feed": "cioff",
-      "source": "CIOFF España",
-      "end_date": "2027-07-31"
-    },
-    {
-      "date": "2027-07-23",
       "title": "Estivada · Festival de cultura occitana",
       "city": "Sébazac-Concourès",
       "locality": "Sébazac-Concourès",
@@ -7893,6 +7878,22 @@
       "url": "https://www.cioff.org/festival/portugal/4216",
       "end_date": "2027-07-30",
       "country": "Portugal"
+    },
+    {
+      "date": "2027-07-23",
+      "title": "Nazioarteko Folklore Jaialdia Portugalete",
+      "city": "Portugalete",
+      "locality": "Portugalete",
+      "province": "Bizkaia",
+      "region": "País Vasco",
+      "lat": 43.3213,
+      "lon": -3.0172,
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.es/cioff-espana-eventos.html",
+      "feed": "cioff",
+      "source": "CIOFF España",
+      "end_date": "2027-07-31"
     },
     {
       "date": "2027-07-25",
@@ -8160,6 +8161,21 @@
       "time": "20:00"
     },
     {
+      "country": "Francia",
+      "diatonic": false,
+      "locality": "Pau",
+      "date": "2027-08-19",
+      "end_date": "2027-08-22",
+      "city": "Pau",
+      "province": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.3219,
+      "lon": -0.3435,
+      "title": "Hestiv’Òc",
+      "type": "Festival",
+      "url": "https://www.hestivoc.com/"
+    },
+    {
       "date": "2027-08-19",
       "title": "Festival Internacional de Folklore en el Segura (Cieza)",
       "city": "Cieza",
@@ -8174,21 +8190,6 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-08-22"
-    },
-    {
-      "country": "Francia",
-      "diatonic": false,
-      "locality": "Pau",
-      "date": "2027-08-19",
-      "end_date": "2027-08-22",
-      "city": "Pau",
-      "province": "Pyrénées-Atlantiques",
-      "region": "Nouvelle-Aquitaine",
-      "lat": 43.3219,
-      "lon": -0.3435,
-      "title": "Hestiv’Òc",
-      "type": "Festival",
-      "url": "https://www.hestivoc.com/"
     },
     {
       "date": "2027-08-26",
