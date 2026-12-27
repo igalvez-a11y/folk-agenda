@@ -370,23 +370,6 @@
     },
     {
       "date": "2026-12-30",
-      "title": "Atelier Bal Trad",
-      "city": "Prades",
-      "locality": "Prades",
-      "province": "Pyrénées-Orientales",
-      "region": "Occitanie",
-      "lat": 42.6107,
-      "lon": 2.4276,
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://agendatrad.org/e_2026-12/atelier-bal-trad.95vtszd6",
-      "feed": "fr-pyr",
-      "source": "AgendaTrad · Pirineos franceses",
-      "country": "Francia",
-      "time": "18:30"
-    },
-    {
-      "date": "2026-12-30",
       "title": "Carlos Núñez",
       "city": "Barcelona",
       "venue": "Palau de la Música Catalana",
@@ -1064,23 +1047,6 @@
     },
     {
       "date": "2027-01-08",
-      "title": "Atelier et petit bal, tirage des Rois",
-      "city": "Saint-Arroman",
-      "locality": "Saint-Arroman",
-      "province": "Hautes-Pyrénées",
-      "region": "Occitanie",
-      "lat": 43.0445,
-      "lon": 0.4041,
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-01/atelier-petit-bal-tirage-rois.q5fm8ys6",
-      "feed": "fr-pyr",
-      "source": "AgendaTrad · Pirineos franceses",
-      "country": "Francia",
-      "time": "20:30"
-    },
-    {
-      "date": "2027-01-08",
       "title": "Concert à Cavan",
       "city": "Cavan",
       "locality": "Cavan",
@@ -1095,6 +1061,23 @@
       "source": "Tamm-Kreiz",
       "country": "Francia",
       "venue": "Centre du son / kreizenn ar Son",
+      "time": "20:30"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "Atelier et petit bal, tirage des Rois",
+      "city": "Saint-Arroman",
+      "locality": "Saint-Arroman",
+      "province": "Hautes-Pyrénées",
+      "region": "Occitanie",
+      "lat": 43.0445,
+      "lon": 0.4041,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/atelier-petit-bal-tirage-rois.q5fm8ys6",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
       "time": "20:30"
     },
     {
@@ -1174,22 +1157,6 @@
     },
     {
       "date": "2027-01-09",
-      "title": "Dantza plaza",
-      "city": "Getxo",
-      "locality": "Getxo",
-      "province": "Bizkaia",
-      "region": "País Vasco",
-      "lat": 43.36229,
-      "lon": -3.01257,
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026122305020576/es_def/index.shtml",
-      "feed": "eus",
-      "source": "Kulturklik",
-      "venue": "Plaza San Nicolás"
-    },
-    {
-      "date": "2027-01-09",
       "title": "Stage à Pont-l'Abbé du Samedi 09 janvier 2027 au Dimanche 10 janvier 2027",
       "city": "Pont-l'Abbé",
       "locality": "Pont-l'Abbé",
@@ -1254,6 +1221,22 @@
       "source": "Tamm-Kreiz",
       "country": "Francia",
       "venue": "Salle Yves Guégan"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Dantza plaza",
+      "city": "Getxo",
+      "locality": "Getxo",
+      "province": "Bizkaia",
+      "region": "País Vasco",
+      "lat": 43.36229,
+      "lon": -3.01257,
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026122305020576/es_def/index.shtml",
+      "feed": "eus",
+      "source": "Kulturklik",
+      "venue": "Plaza San Nicolás"
     },
     {
       "date": "2027-01-09",
@@ -1545,23 +1528,6 @@
     },
     {
       "date": "2027-01-09",
-      "title": "Bal trad",
-      "city": "Montastruc",
-      "locality": "Montastruc",
-      "province": "Hautes-Pyrénées",
-      "region": "Occitanie",
-      "lat": 43.2118,
-      "lon": 0.3448,
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-01/bal-trad.n7kztmgf",
-      "feed": "fr-pyr",
-      "source": "AgendaTrad · Pirineos franceses",
-      "country": "Francia",
-      "time": "21:00"
-    },
-    {
-      "date": "2027-01-09",
       "title": "Fest Noz à Peillac",
       "city": "Peillac",
       "locality": "Peillac",
@@ -1576,6 +1542,23 @@
       "source": "Tamm-Kreiz",
       "country": "Francia",
       "venue": "Salle des fêtes",
+      "time": "21:00"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Bal trad",
+      "city": "Montastruc",
+      "locality": "Montastruc",
+      "province": "Hautes-Pyrénées",
+      "region": "Occitanie",
+      "lat": 43.2118,
+      "lon": 0.3448,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/bal-trad.n7kztmgf",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
       "time": "21:00"
     },
     {
@@ -1675,6 +1658,19 @@
     },
     {
       "date": "2027-01-10",
+      "title": "16.º Encontro de Grupos de Reis de Vila Verde",
+      "city": "Vila Verde",
+      "locality": "Vila Verde",
+      "region": "Norte",
+      "country": "Portugal",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.cm-vilaverde.pt/eventos/16-o-encontro-de-grupos-de-reis-de-vila-verde-2027/",
+      "time": "14:30",
+      "venue": "Adega Cultural"
+    },
+    {
+      "date": "2027-01-10",
       "title": "XL Encontro de Cantadores de Reis do Concelho de Fafe",
       "city": "Fafe",
       "locality": "Fafe",
@@ -1685,6 +1681,19 @@
       "url": "https://www.cm-fafe.pt/noticia/XL-Encontro-de-Cantadores-de-Reis-do-concelho-de-Fafe",
       "country": "Portugal",
       "time": "15:00"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "XXXIX Encontro de Grupos de Reis",
+      "city": "Braga",
+      "locality": "Braga",
+      "region": "Norte",
+      "country": "Portugal",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://natal.braga.pt/evento?e=xxxix-encontro-de-grupos-de-reis",
+      "time": "15:00",
+      "venue": "Fórum Braga"
     },
     {
       "date": "2027-01-10",
@@ -1744,32 +1753,6 @@
       "venue": "Auditori de Cas Serres",
       "time": "19:00",
       "source": "Instagram · @l_aranna / web oficial"
-    },
-    {
-      "date": "2027-01-10",
-      "title": "XXXIX Encontro de Grupos de Reis",
-      "city": "Braga",
-      "locality": "Braga",
-      "region": "Norte",
-      "country": "Portugal",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://natal.braga.pt/evento?e=xxxix-encontro-de-grupos-de-reis",
-      "time": "15:00",
-      "venue": "Fórum Braga"
-    },
-    {
-      "date": "2027-01-10",
-      "title": "16.º Encontro de Grupos de Reis de Vila Verde",
-      "city": "Vila Verde",
-      "locality": "Vila Verde",
-      "region": "Norte",
-      "country": "Portugal",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://www.cm-vilaverde.pt/eventos/16-o-encontro-de-grupos-de-reis-de-vila-verde-2027/",
-      "time": "14:30",
-      "venue": "Adega Cultural"
     },
     {
       "date": "2027-01-11",
@@ -1839,6 +1822,23 @@
       "url": "https://calendari.femudatraca.cat/event/taller-de-danses-darreu-del-mon-a-manresa-74",
       "locality": "Manresa",
       "province": "Barcelona"
+    },
+    {
+      "date": "2027-01-13",
+      "title": "Atelier Bal Trad",
+      "city": "Prades",
+      "locality": "Prades",
+      "province": "Pyrénées-Orientales",
+      "region": "Occitanie",
+      "lat": 42.6107,
+      "lon": 2.4276,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/atelier-bal-trad.gtvsrfkc",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "18:30"
     },
     {
       "date": "2027-01-13",
@@ -1972,8 +1972,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b1137774c74d6cd6aa7972c",
-      "lat": 43.35441,
-      "lon": -2.846714,
+      "lat": 43.35713990000001,
+      "lon": -2.8494763,
       "locality": "Mungia",
       "province": "Bizkaia"
     },
@@ -2481,8 +2481,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b2108c94c74d6cd6aa84ae2",
-      "lat": 43.328711,
-      "lon": -3.031772,
+      "lat": 43.3263986,
+      "lon": -3.0331456,
       "locality": "Santurtzi",
       "province": "Bizkaia"
     },
@@ -2976,6 +2976,23 @@
       "province": "Barcelona"
     },
     {
+      "date": "2027-01-27",
+      "title": "Atelier Bal Trad",
+      "city": "Prades",
+      "locality": "Prades",
+      "province": "Pyrénées-Orientales",
+      "region": "Occitanie",
+      "lat": 42.6107,
+      "lon": 2.4276,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/atelier-bal-trad.pcm59sqg",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "18:30"
+    },
+    {
       "date": "2027-01-29",
       "title": "Abraham Cupeiro",
       "city": "A Coruña",
@@ -3134,8 +3151,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b24fdb64c74d6cd6aa88ad2",
-      "lat": 43.054361,
-      "lon": -2.333641,
+      "lat": 43.0416185,
+      "lon": -2.2602902,
       "locality": "Legazpi",
       "province": "Gipuzkoa"
     },
@@ -3204,6 +3221,20 @@
     },
     {
       "date": "2027-01-30",
+      "title": "Bal trad avec le Duo Barbar et session trad",
+      "city": "Cazères",
+      "locality": "Cazères",
+      "province": "Haute-Garonne",
+      "region": "Occitanie",
+      "country": "Francia",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/bal-trad-duo-barbar-session-trad.rpnnw8dk",
+      "time": "18:00",
+      "venue": "Salle des fêtes Michel Bon"
+    },
+    {
+      "date": "2027-01-30",
       "title": "Hevia · Basado en hechos reales",
       "city": "San Sebastián de los Reyes",
       "region": "Madrid",
@@ -3260,20 +3291,6 @@
       "time": "22:00",
       "venue": "Theatro Circo · Sala Principal",
       "country": "Portugal"
-    },
-    {
-      "date": "2027-01-30",
-      "title": "Bal trad avec le Duo Barbar et session trad",
-      "city": "Cazères",
-      "locality": "Cazères",
-      "province": "Haute-Garonne",
-      "region": "Occitanie",
-      "country": "Francia",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-01/bal-trad-duo-barbar-session-trad.rpnnw8dk",
-      "time": "18:00",
-      "venue": "Salle des fêtes Michel Bon"
     },
     {
       "date": "2027-01-31",
@@ -4017,6 +4034,23 @@
     },
     {
       "date": "2027-02-10",
+      "title": "Atelier Bal Trad",
+      "city": "Prades",
+      "locality": "Prades",
+      "province": "Pyrénées-Orientales",
+      "region": "Occitanie",
+      "lat": 42.6107,
+      "lon": 2.4276,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-02/atelier-bal-trad.g8nfv8m5",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "18:30"
+    },
+    {
+      "date": "2027-02-10",
       "title": "Les Vespres dels dimecres · Marcel Casellas, Cesc Sans i Sergi Esteve",
       "city": "Barcelona",
       "locality": "Barcelona",
@@ -4091,8 +4125,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-13-de-febrero-2027-bec-6a460ce3511090d08ca79501",
-      "lat": 43.296826,
-      "lon": -2.985259,
+      "lat": 43.287902,
+      "lon": -2.989424,
       "locality": "Barakaldo",
       "province": "Bizkaia"
     },
@@ -4642,6 +4676,23 @@
     },
     {
       "date": "2027-02-24",
+      "title": "Atelier Bal Trad",
+      "city": "Prades",
+      "locality": "Prades",
+      "province": "Pyrénées-Orientales",
+      "region": "Occitanie",
+      "lat": 42.6107,
+      "lon": 2.4276,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-02/atelier-bal-trad.95vtszd6",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "18:30"
+    },
+    {
+      "date": "2027-02-24",
       "title": "Les Vespres dels dimecres · Marcel Casellas, Helena Cullaré i Guida Sellarès",
       "city": "Barcelona",
       "locality": "Barcelona",
@@ -4695,7 +4746,7 @@
       "feed": "fr-pyr",
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
-      "time": "17:00"
+      "time": "18:00"
     },
     {
       "date": "2027-02-26",
@@ -6334,6 +6385,23 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "11:30"
+    },
+    {
+      "date": "2027-04-03",
+      "title": "Trad'Azun, préambule",
+      "city": "Arcizans-Dessus",
+      "locality": "Arcizans-Dessus",
+      "province": "Hautes-Pyrénées",
+      "region": "Occitanie",
+      "lat": 42.9962,
+      "lon": -0.1623,
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-04/trad-azun-preambule.m2jb972g",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "16:00"
     },
     {
       "date": "2027-04-03",
@@ -8197,6 +8265,24 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-09-12"
+    },
+    {
+      "date": "2027-09-03",
+      "title": "Trad'Azun",
+      "city": "Arrens-Marsous",
+      "locality": "Arrens-Marsous",
+      "province": "Hautes-Pyrénées",
+      "region": "Occitanie",
+      "lat": 42.9089,
+      "lon": -0.2517,
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-09/trad-azun.jrtbrfj8",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "end_date": "2027-09-05",
+      "time": "20:30"
     },
     {
       "date": "2027-09-16",
