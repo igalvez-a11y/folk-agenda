@@ -105,5 +105,10 @@ approved_keys = {event_key(event) for event in approved}
 combined = approved + [event for event in events.values() if event_key(event) not in approved_keys]
 combined.extend(international)
 combined, new_by_feed = merge_events(combined, public_batches)
+# Treureball avisa que no hi ha sessió el 30 de desembre.
+combined = [
+    event for event in combined
+    if (event["date"], event["url"]) != ("2026-12-30", "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-104")
+]
 print("Nuevas citas por fuente:", json.dumps(new_by_feed, ensure_ascii=False))
 p.write_text(json.dumps({"updated": today, "events": sorted(combined, key=lambda e: (e["date"], e.get("time", "")))}, ensure_ascii=False, indent=2) + "\n")
