@@ -633,6 +633,19 @@
       "time": "19:30"
     },
     {
+      "date": "2027-01-02",
+      "title": "Trèvol · Sons de Ciutat",
+      "city": "Barcelona",
+      "locality": "Barcelona",
+      "province": "Barcelona",
+      "region": "Cataluña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://guia.barcelona.cat/es/detall/_99400770014.html",
+      "venue": "Mercat de les Corts",
+      "time": "18:00"
+    },
+    {
       "date": "2027-01-03",
       "title": "Yende · Folk de Invierno",
       "city": "Terán",
