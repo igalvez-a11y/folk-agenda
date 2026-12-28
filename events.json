@@ -1895,8 +1895,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b1137774c74d6cd6aa7972c",
-      "lat": 43.35713990000001,
-      "lon": -2.8494763,
+      "lat": 43.35441,
+      "lon": -2.846714,
       "locality": "Mungia",
       "province": "Bizkaia"
     },
@@ -2404,8 +2404,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b2108c94c74d6cd6aa84ae2",
-      "lat": 43.3263986,
-      "lon": -3.0331456,
+      "lat": 43.328711,
+      "lon": -3.031772,
       "locality": "Santurtzi",
       "province": "Bizkaia"
     },
@@ -3074,8 +3074,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b24fdb64c74d6cd6aa88ad2",
-      "lat": 43.0416185,
-      "lon": -2.2602902,
+      "lat": 43.054361,
+      "lon": -2.333641,
       "locality": "Legazpi",
       "province": "Gipuzkoa"
     },
@@ -3158,6 +3158,23 @@
     },
     {
       "date": "2027-01-30",
+      "title": "'Variedades: Quillos y México y España' (LOS QUILLOS)",
+      "city": "Carbonero el Mayor",
+      "locality": "Carbonero el Mayor",
+      "province": "Segovia",
+      "region": "Castilla y León",
+      "lat": 41.12214,
+      "lon": -4.26603,
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://cultura.jcyl.es/web/jcyl/Cultura/es/Plantilla100Detalle/1284282053297/Evento/1285710269103/Comunicacion",
+      "feed": "cyl",
+      "source": "Agenda de Castilla y León",
+      "venue": "Teatro Los Caños (Carbonero el Mayor)",
+      "time": "19:00"
+    },
+    {
+      "date": "2027-01-30",
       "title": "Hevia · Basado en hechos reales",
       "city": "San Sebastián de los Reyes",
       "region": "Madrid",
@@ -3199,7 +3216,7 @@
       "feed": "fr-pyr",
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
-      "time": "21:00"
+      "time": "20:30"
     },
     {
       "date": "2027-01-30",
@@ -3966,7 +3983,7 @@
       "lon": 2.4276,
       "type": "Taller",
       "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-02/atelier-bal-trad.7ymqh8sh",
+      "url": "https://agendatrad.org/e_2027-02/atelier-bal-trad.g8nfv8m5",
       "feed": "fr-pyr",
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
@@ -4048,8 +4065,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-13-de-febrero-2027-bec-6a460ce3511090d08ca79501",
-      "lat": 43.287902,
-      "lon": -2.989424,
+      "lat": 43.296826,
+      "lon": -2.985259,
       "locality": "Barakaldo",
       "province": "Bizkaia"
     },
@@ -4994,8 +5011,7 @@
       "url": "https://calendari.femudatraca.cat/event/folkestoltes-2027-qrambla-girona",
       "end_date": "2027-03-07",
       "locality": "Salt",
-      "province": "Girona",
-      "time": "16:00"
+      "province": "Girona"
     },
     {
       "date": "2027-03-05",
@@ -8345,6 +8361,23 @@
       "end_date": "2027-10-17",
       "locality": "Cartellà",
       "province": "Girona"
+    },
+    {
+      "date": "2027-10-16",
+      "title": "Stage et Bal Trad avec Gérard Godon et Samuel Thézé PARASOL",
+      "city": "Puyoô",
+      "locality": "Puyoô",
+      "province": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.5323,
+      "lon": -0.9039,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-10/stage-bal-trad-gerard-godon-samuel.m9gxq9z8",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "15:00"
     },
     {
       "date": "2027-10-22",
