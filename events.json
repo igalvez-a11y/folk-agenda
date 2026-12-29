@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "events": [
     {
       "date": "2026-12-27",
@@ -14,59 +14,6 @@
       "country": "Francia",
       "end_date": "2026-12-31",
       "time": "10:45"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Abraham Cupeiro",
-      "city": "Vigo",
-      "region": "Galicia",
-      "url": "https://conciertos.club/conciertos/estilos/folk",
-      "lat": 42.24,
-      "lon": -8.72,
-      "diatonic": false,
-      "type": "Concierto",
-      "locality": "Vigo",
-      "province": "Pontevedra"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Ball dels innocents Qrambla - Hartwin Dhoore - Taller i concert - Girona",
-      "city": "Centre Cívic Barri Vell Girona",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": true,
-      "url": "https://calendari.femudatraca.cat/event/ball-dels-innocents-qrambla-hartwin-dhoore-taller-i-concert-girona",
-      "locality": "Girona",
-      "province": "Girona"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Sarau folk de muntanya",
-      "city": "Espai Cultural Mercat dels Barris de Muntanya (El Mercat)",
-      "region": "Cataluña",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/sarau-folk-de-muntanya-4",
-      "locality": "Barcelona",
-      "province": "Barcelona"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Concert à Plévin",
-      "city": "Plévin",
-      "locality": "Plévin",
-      "province": "Côtes-d’Armor",
-      "region": "Bretagne",
-      "lat": 48.2268,
-      "lon": -3.50325,
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://tamm-kreiz.bzh/evenement/78280/evenement",
-      "feed": "fr-tk",
-      "source": "Tamm-Kreiz",
-      "country": "Francia",
-      "venue": "Eglise Notre Dame",
-      "time": "19:00"
     },
     {
       "date": "2026-12-29",
@@ -385,6 +332,19 @@
       "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-paxofon/",
       "time": "12:00",
       "venue": "La Volianna del Parc Nou"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Encontro de Charolas de Bordeira",
+      "city": "Bordeira",
+      "locality": "Bordeira",
+      "province": "Faro",
+      "region": "Algarve",
+      "country": "Portugal",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://planetalgarve.com/2026/12/28/bordeira-volta-a-celebrar-a-tradicao-com-o-encontro-de-charolas-2027/",
+      "venue": "Centro Cultural e de Inovação de Bordeira"
     },
     {
       "date": "2027-01-02",
@@ -717,6 +677,19 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
+    },
+    {
+      "date": "2027-01-06",
+      "title": "Encontro de Charolas de Bordeira",
+      "city": "Bordeira",
+      "locality": "Bordeira",
+      "province": "Faro",
+      "region": "Algarve",
+      "country": "Portugal",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://planetalgarve.com/2026/12/28/bordeira-volta-a-celebrar-a-tradicao-com-o-encontro-de-charolas-2027/",
+      "venue": "Centro Cultural e de Inovação de Bordeira"
     },
     {
       "date": "2027-01-07",
@@ -1676,6 +1649,20 @@
       "venue": "Auditori de Cas Serres",
       "time": "19:00",
       "source": "Instagram · @l_aranna / web oficial"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "44.º Encontro de Charolas da Cidade de Faro",
+      "city": "Faro",
+      "locality": "Faro",
+      "province": "Faro",
+      "region": "Algarve",
+      "country": "Portugal",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://teatrodasfiguras.pt/agenda/encontro-de-charolas-da-cidade-de-faro",
+      "venue": "Teatro das Figuras",
+      "time": "14:30"
     },
     {
       "date": "2027-01-11",
