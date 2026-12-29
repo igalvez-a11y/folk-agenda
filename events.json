@@ -322,19 +322,6 @@
     },
     {
       "date": "2027-01-01",
-      "title": "Vermut musical · Paxofon",
-      "city": "Olot",
-      "locality": "Olot",
-      "region": "Cataluña",
-      "province": "Girona",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-paxofon/",
-      "time": "12:00",
-      "venue": "La Volianna del Parc Nou"
-    },
-    {
-      "date": "2027-01-01",
       "title": "Encontro de Charolas de Bordeira",
       "city": "Bordeira",
       "locality": "Bordeira",
@@ -345,6 +332,19 @@
       "diatonic": false,
       "url": "https://planetalgarve.com/2026/12/28/bordeira-volta-a-celebrar-a-tradicao-com-o-encontro-de-charolas-2027/",
       "venue": "Centro Cultural e de Inovação de Bordeira"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Vermut musical · Paxofon",
+      "city": "Olot",
+      "locality": "Olot",
+      "region": "Cataluña",
+      "province": "Girona",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-paxofon/",
+      "time": "12:00",
+      "venue": "La Volianna del Parc Nou"
     },
     {
       "date": "2027-01-02",
@@ -635,6 +635,19 @@
     },
     {
       "date": "2027-01-06",
+      "title": "Encontro de Charolas de Bordeira",
+      "city": "Bordeira",
+      "locality": "Bordeira",
+      "province": "Faro",
+      "region": "Algarve",
+      "country": "Portugal",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://planetalgarve.com/2026/12/28/bordeira-volta-a-celebrar-a-tradicao-com-o-encontro-de-charolas-2027/",
+      "venue": "Centro Cultural e de Inovação de Bordeira"
+    },
+    {
+      "date": "2027-01-06",
       "title": "Cantar os Reis · Grupo de Cavaquinhos da Universidade Sénior Jerónimo Cardoso",
       "city": "Lamego",
       "locality": "Lamego",
@@ -677,19 +690,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
-    },
-    {
-      "date": "2027-01-06",
-      "title": "Encontro de Charolas de Bordeira",
-      "city": "Bordeira",
-      "locality": "Bordeira",
-      "province": "Faro",
-      "region": "Algarve",
-      "country": "Portugal",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://planetalgarve.com/2026/12/28/bordeira-volta-a-celebrar-a-tradicao-com-o-encontro-de-charolas-2027/",
-      "venue": "Centro Cultural e de Inovação de Bordeira"
     },
     {
       "date": "2027-01-07",
@@ -784,6 +784,23 @@
       "country": "Portugal",
       "time": "18:00",
       "venue": "Praça da Liberdade"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "soirée Cantèra au Nul Bar Ailleurs",
+      "city": "Coarraze",
+      "locality": "Coarraze",
+      "province": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.1673,
+      "lon": -0.2098,
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/soiree-cantera-au-nul-bar-ailleurs.bkd7ssgh",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "18:30"
     },
     {
       "date": "2027-01-08",
@@ -1531,6 +1548,20 @@
     },
     {
       "date": "2027-01-10",
+      "title": "44.º Encontro de Charolas da Cidade de Faro",
+      "city": "Faro",
+      "locality": "Faro",
+      "province": "Faro",
+      "region": "Algarve",
+      "country": "Portugal",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://teatrodasfiguras.pt/agenda/encontro-de-charolas-da-cidade-de-faro",
+      "venue": "Teatro das Figuras",
+      "time": "14:30"
+    },
+    {
+      "date": "2027-01-10",
       "title": "Fest Deiz à Ploemel",
       "city": "Ploemel",
       "locality": "Ploemel",
@@ -1649,20 +1680,6 @@
       "venue": "Auditori de Cas Serres",
       "time": "19:00",
       "source": "Instagram · @l_aranna / web oficial"
-    },
-    {
-      "date": "2027-01-10",
-      "title": "44.º Encontro de Charolas da Cidade de Faro",
-      "city": "Faro",
-      "locality": "Faro",
-      "province": "Faro",
-      "region": "Algarve",
-      "country": "Portugal",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://teatrodasfiguras.pt/agenda/encontro-de-charolas-da-cidade-de-faro",
-      "venue": "Teatro das Figuras",
-      "time": "14:30"
     },
     {
       "date": "2027-01-11",
@@ -1882,8 +1899,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b1137774c74d6cd6aa7972c",
-      "lat": 43.35441,
-      "lon": -2.846714,
+      "lat": 43.35713990000001,
+      "lon": -2.8494763,
       "locality": "Mungia",
       "province": "Bizkaia"
     },
@@ -2071,6 +2088,17 @@
       "type": "Concierto",
       "locality": "València",
       "province": "València/Valencia"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "CONCERT-BALL AMB AIXOPLUC",
+      "city": "Castellgalí",
+      "region": "Cataluña",
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/taller-danses-darreu-del-mon-amb-el-grup-aixopluc",
+      "locality": "Castellgalí",
+      "province": "Barcelona"
     },
     {
       "date": "2027-01-16",
@@ -2391,8 +2419,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b2108c94c74d6cd6aa84ae2",
-      "lat": 43.328711,
-      "lon": -3.031772,
+      "lat": 43.3263986,
+      "lon": -3.0331456,
       "locality": "Santurtzi",
       "province": "Bizkaia"
     },
@@ -3061,8 +3089,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b24fdb64c74d6cd6aa88ad2",
-      "lat": 43.054361,
-      "lon": -2.333641,
+      "lat": 43.0416185,
+      "lon": -2.2602902,
       "locality": "Legazpi",
       "province": "Gipuzkoa"
     },
@@ -4052,8 +4080,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-13-de-febrero-2027-bec-6a460ce3511090d08ca79501",
-      "lat": 43.296826,
-      "lon": -2.985259,
+      "lat": 43.287902,
+      "lon": -2.989424,
       "locality": "Barakaldo",
       "province": "Bizkaia"
     },
@@ -4998,7 +5026,8 @@
       "url": "https://calendari.femudatraca.cat/event/folkestoltes-2027-qrambla-girona",
       "end_date": "2027-03-07",
       "locality": "Salt",
-      "province": "Girona"
+      "province": "Girona",
+      "time": "16:00"
     },
     {
       "date": "2027-03-05",
