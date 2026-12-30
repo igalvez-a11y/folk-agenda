@@ -110,5 +110,19 @@ combined = [
     event for event in combined
     if (event["date"], event["url"]) != ("2026-12-30", "https://calendari.femudatraca.cat/event/treureball-terrassa-taller-de-danses-del-mon-104")
 ]
+# No es una actividad: el organizador informa de que no habrá Treureball.
+# Evitar que las importaciones vuelvan a publicar estos avisos como talleres.
+combined = [
+    event for event in combined
+    if not re.match(r"^\s*avui\s+no\s+hi\s+ha\s+treureball\b", event.get("title", ""), re.I)
+]
+
+# Tamm-Kreiz publicó dos fichas del mismo concierto: mismo artista,
+# organizador, fecha, hora y recinto. Conservar la ficha más completa.
+# No eliminar la segunda si la primera no está disponible.
+canonical = ("2026-12-30", "https://tamm-kreiz.bzh/evenement/78282/evenement")
+duplicate = ("2026-12-30", "https://tamm-kreiz.bzh/evenement/78298/evenement")
+if any((event["date"], event["url"]) == canonical for event in combined):
+    combined = [event for event in combined if (event["date"], event["url"]) != duplicate]
 print("Nuevas citas por fuente:", json.dumps(new_by_feed, ensure_ascii=False))
 p.write_text(json.dumps({"updated": today, "events": sorted(combined, key=lambda e: (e["date"], e.get("time", "")))}, ensure_ascii=False, indent=2) + "\n")
