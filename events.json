@@ -818,6 +818,23 @@
     },
     {
       "date": "2027-01-08",
+      "title": "Tradadou",
+      "city": "Oust",
+      "locality": "Oust",
+      "province": "Ariège",
+      "region": "Occitanie",
+      "lat": 42.8598,
+      "lon": 1.2362,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/tradadou.kgghcr9v",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "19:00"
+    },
+    {
+      "date": "2027-01-08",
       "title": "Dancejada",
       "city": "Pau",
       "locality": "Pau",
@@ -2123,6 +2140,17 @@
       "diatonic": false,
       "url": "https://calendari.femudatraca.cat/event/taller-danses-darreu-del-mon-amb-el-grup-aixopluc",
       "locality": "Castellgalí",
+      "province": "Barcelona"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "Vilafolk",
+      "city": "Vilanova i la Geltrú",
+      "region": "Cataluña",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/vilafolk-17",
+      "locality": "Vilanova i la Geltrú",
       "province": "Barcelona"
     },
     {
@@ -4038,7 +4066,7 @@
       "lon": 2.4276,
       "type": "Taller",
       "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-02/atelier-bal-trad.g8nfv8m5",
+      "url": "https://agendatrad.org/e_2027-02/atelier-bal-trad.7ymqh8sh",
       "feed": "fr-pyr",
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
@@ -4068,6 +4096,23 @@
       "diatonic": false,
       "url": "https://www.guillaume-lopez.fr/agenda/",
       "country": "Francia"
+    },
+    {
+      "date": "2027-02-12",
+      "title": "Tradadou",
+      "city": "Seix",
+      "locality": "Seix",
+      "province": "Ariège",
+      "region": "Occitanie",
+      "lat": 42.8179,
+      "lon": 1.1495,
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-02/tradadou.79m8wwtw",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "19:00"
     },
     {
       "date": "2027-02-12",
