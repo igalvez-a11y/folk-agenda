@@ -372,6 +372,23 @@
     },
     {
       "date": "2027-01-02",
+      "title": "Bertso Jaialdia: Euskal Herriko bertsolaritza txapelketa nagusiko finalistak (Amurrio)",
+      "city": "Amurrio",
+      "locality": "Amurrio",
+      "province": "Araba/Álava",
+      "region": "País Vasco",
+      "lat": 43.05238,
+      "lon": -3.00049,
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026122810392043/es_def/index.shtml",
+      "feed": "eus",
+      "source": "Kulturklik",
+      "venue": "Amurrio Antzokia",
+      "time": "19:00"
+    },
+    {
+      "date": "2027-01-02",
       "title": "'Entre Nochebuena y Reyes' (LA BAZANCA)",
       "city": "Renedo de Esgueva",
       "locality": "Renedo de Esgueva",
@@ -520,6 +537,19 @@
       "region": "Navarra",
       "lat": 42.8186,
       "lon": -1.6444
+    },
+    {
+      "date": "2027-01-05",
+      "title": "La Relliscada - balls folk/tradi a Reus",
+      "city": "La Palma - Reus",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/la-relliscada-balls-folktradi-a-reus-165",
+      "locality": "Reus",
+      "province": "Tarragona",
+      "lat": 41.1610314,
+      "lon": 1.1035919
     },
     {
       "date": "2027-01-05",
@@ -947,22 +977,6 @@
     },
     {
       "date": "2027-01-09",
-      "title": "Dantza plaza",
-      "city": "Getxo",
-      "locality": "Getxo",
-      "province": "Bizkaia",
-      "region": "País Vasco",
-      "lat": 43.36229,
-      "lon": -3.01257,
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026122305020576/es_def/index.shtml",
-      "feed": "eus",
-      "source": "Kulturklik",
-      "venue": "Plaza San Nicolás"
-    },
-    {
-      "date": "2027-01-09",
       "title": "Stage à Pont-l'Abbé du Samedi 09 janvier 2027 au Dimanche 10 janvier 2027",
       "city": "Pont-l'Abbé",
       "locality": "Pont-l'Abbé",
@@ -1336,6 +1350,20 @@
     },
     {
       "date": "2027-01-09",
+      "title": "XVII Encontro de Cantares de Janeiras · AnimusCampo",
+      "city": "Campo",
+      "locality": "Campo",
+      "region": "Norte",
+      "province": "Porto",
+      "country": "Portugal",
+      "type": "Encuentro",
+      "url": "https://cccampo.pt/index.php/post/index/142",
+      "time": "21:00",
+      "venue": "Centro Cultural do Campo",
+      "diatonic": false
+    },
+    {
+      "date": "2027-01-09",
       "title": "Bal trad",
       "city": "Montastruc",
       "locality": "Montastruc",
@@ -1382,20 +1410,6 @@
       "country": "Portugal",
       "venue": "Auditório Municipal de Gondomar",
       "time": "21:30"
-    },
-    {
-      "date": "2027-01-09",
-      "title": "XVII Encontro de Cantares de Janeiras · AnimusCampo",
-      "city": "Campo",
-      "locality": "Campo",
-      "region": "Norte",
-      "province": "Porto",
-      "country": "Portugal",
-      "type": "Encuentro",
-      "url": "https://cccampo.pt/index.php/post/index/142",
-      "time": "21:00",
-      "venue": "Centro Cultural do Campo",
-      "diatonic": false
     },
     {
       "date": "2027-01-10",
@@ -1897,8 +1911,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b1137774c74d6cd6aa7972c",
-      "lat": 43.35713990000001,
-      "lon": -2.8494763,
+      "lat": 43.35732841491699,
+      "lon": -2.849250316619873,
       "locality": "Mungia",
       "province": "Bizkaia"
     },
@@ -2417,26 +2431,26 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b2108c94c74d6cd6aa84ae2",
-      "lat": 43.3263986,
-      "lon": -3.0331456,
+      "lat": 43.3266253,
+      "lon": -3.0332558,
       "locality": "Santurtzi",
       "province": "Bizkaia"
     },
     {
       "date": "2027-01-22",
-      "title": "Exhibición del alumnado de la Escuela Municipal de Folklore Danzas vascas en C.C. Lakua- Sansomendi",
+      "title": "Alumnado de la Escuela Municipal de Folklor: Danzas vascas",
       "city": "Vitoria-Gasteiz",
       "locality": "Vitoria-Gasteiz",
       "province": "Araba/Álava",
       "region": "País Vasco",
-      "lat": 42.84623,
-      "lon": -2.67449,
+      "lat": 42.85543,
+      "lon": -2.69672,
       "type": "Concierto",
       "diatonic": false,
       "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026121905015669/es_def/index.shtml",
       "feed": "eus",
       "source": "Kulturklik",
-      "venue": "Centro Cívico Lakua-Sansomendi"
+      "venue": "Centro Cívico Lakua"
     },
     {
       "date": "2027-01-22",
@@ -2815,6 +2829,20 @@
     },
     {
       "date": "2027-01-24",
+      "title": "XXI Encontro de Cantadores de Janeiras",
+      "city": "Amarante",
+      "locality": "Amarante",
+      "region": "Norte",
+      "province": "Porto",
+      "country": "Portugal",
+      "type": "Encuentro",
+      "url": "https://www.cm-amarante.pt/amarante-promove-xxi-encontro-de-cantadores-de-janeiras-a-24-de-janeiro-de-2027/",
+      "time": "15:00",
+      "venue": "Escola Secundária de Amarante",
+      "diatonic": false
+    },
+    {
+      "date": "2027-01-24",
       "title": "Bal Dimenge trad a la Guinguette",
       "city": "Billère",
       "locality": "Billère",
@@ -2861,20 +2889,6 @@
       "province": "Murcia",
       "time": "19:00",
       "venue": "Teatro Capitol"
-    },
-    {
-      "date": "2027-01-24",
-      "title": "XXI Encontro de Cantadores de Janeiras",
-      "city": "Amarante",
-      "locality": "Amarante",
-      "region": "Norte",
-      "province": "Porto",
-      "country": "Portugal",
-      "type": "Encuentro",
-      "url": "https://www.cm-amarante.pt/amarante-promove-xxi-encontro-de-cantadores-de-janeiras-a-24-de-janeiro-de-2027/",
-      "time": "15:00",
-      "venue": "Escola Secundária de Amarante",
-      "diatonic": false
     },
     {
       "date": "2027-01-25",
@@ -3101,8 +3115,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-6b24fdb64c74d6cd6aa88ad2",
-      "lat": 43.0416185,
-      "lon": -2.2602902,
+      "lat": 43.0497743,
+      "lon": -2.3336564,
       "locality": "Legazpi",
       "province": "Gipuzkoa"
     },
@@ -3625,22 +3639,6 @@
     },
     {
       "date": "2027-02-06",
-      "title": "Dantza plaza",
-      "city": "Getxo",
-      "locality": "Getxo",
-      "province": "Bizkaia",
-      "region": "País Vasco",
-      "lat": 43.36229,
-      "lon": -3.01257,
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.kulturklik.euskadi.eus/webkklik00-detalle/es/contenidos/evento/2026122305023373/es_def/index.shtml",
-      "feed": "eus",
-      "source": "Kulturklik",
-      "venue": "Plaza Santa Eugenia (Romo)"
-    },
-    {
-      "date": "2027-02-06",
       "title": "Sauts à la Halla",
       "city": "Pau",
       "locality": "Pau",
@@ -3783,6 +3781,23 @@
       "country": "Francia",
       "time": "20:30",
       "venue": "Salle des fêtes"
+    },
+    {
+      "date": "2027-02-06",
+      "title": "'Cien años de Castora' (CASTORA HERZ)",
+      "city": "Valladolid",
+      "locality": "Valladolid",
+      "province": "Valladolid",
+      "region": "Castilla y León",
+      "lat": 41.62965,
+      "lon": -4.7418,
+      "type": "Concierto",
+      "diatonic": false,
+      "url": "https://cultura.jcyl.es/web/jcyl/Cultura/es/Plantilla100Detalle/1284282053297/Evento/1285710713003/Comunicacion",
+      "feed": "cyl",
+      "source": "Agenda de Castilla y León",
+      "venue": "Lava. Laboratorio de Las Artes de Valladolid",
+      "time": "20:30"
     },
     {
       "date": "2027-02-06",
@@ -4092,8 +4107,8 @@
       "type": "Encuentro",
       "diatonic": false,
       "url": "https://kehay.es/event/korrontzi-mundua-dantzan-13-de-febrero-2027-bec-6a460ce3511090d08ca79501",
-      "lat": 43.287902,
-      "lon": -2.989424,
+      "lat": 43.28742599487305,
+      "lon": -2.987663745880127,
       "locality": "Barakaldo",
       "province": "Bizkaia"
     },
@@ -5038,8 +5053,7 @@
       "url": "https://calendari.femudatraca.cat/event/folkestoltes-2027-qrambla-girona",
       "end_date": "2027-03-07",
       "locality": "Salt",
-      "province": "Girona",
-      "time": "16:00"
+      "province": "Girona"
     },
     {
       "date": "2027-03-05",
@@ -7812,6 +7826,22 @@
     },
     {
       "date": "2027-07-23",
+      "title": "Nazioarteko Folklore Jaialdia Portugalete",
+      "city": "Portugalete",
+      "locality": "Portugalete",
+      "province": "Bizkaia",
+      "region": "País Vasco",
+      "lat": 43.3213,
+      "lon": -3.0172,
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.es/cioff-espana-eventos.html",
+      "feed": "cioff",
+      "source": "CIOFF España",
+      "end_date": "2027-07-31"
+    },
+    {
+      "date": "2027-07-23",
       "title": "Estivada · Festival de cultura occitana",
       "city": "Sébazac-Concourès",
       "locality": "Sébazac-Concourès",
@@ -7861,22 +7891,6 @@
       "url": "https://www.cioff.org/festival/portugal/4216",
       "end_date": "2027-07-30",
       "country": "Portugal"
-    },
-    {
-      "date": "2027-07-23",
-      "title": "Nazioarteko Folklore Jaialdia Portugalete",
-      "city": "Portugalete",
-      "locality": "Portugalete",
-      "province": "Bizkaia",
-      "region": "País Vasco",
-      "lat": 43.3213,
-      "lon": -3.0172,
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://www.cioff.es/cioff-espana-eventos.html",
-      "feed": "cioff",
-      "source": "CIOFF España",
-      "end_date": "2027-07-31"
     },
     {
       "date": "2027-07-25",
@@ -8144,21 +8158,6 @@
       "time": "20:00"
     },
     {
-      "country": "Francia",
-      "diatonic": false,
-      "locality": "Pau",
-      "date": "2027-08-19",
-      "end_date": "2027-08-22",
-      "city": "Pau",
-      "province": "Pyrénées-Atlantiques",
-      "region": "Nouvelle-Aquitaine",
-      "lat": 43.3219,
-      "lon": -0.3435,
-      "title": "Hestiv’Òc",
-      "type": "Festival",
-      "url": "https://www.hestivoc.com/"
-    },
-    {
       "date": "2027-08-19",
       "title": "Festival Internacional de Folklore en el Segura (Cieza)",
       "city": "Cieza",
@@ -8173,6 +8172,21 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-08-22"
+    },
+    {
+      "country": "Francia",
+      "diatonic": false,
+      "locality": "Pau",
+      "date": "2027-08-19",
+      "end_date": "2027-08-22",
+      "city": "Pau",
+      "province": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.3219,
+      "lon": -0.3435,
+      "title": "Hestiv’Òc",
+      "type": "Festival",
+      "url": "https://www.hestivoc.com/"
     },
     {
       "date": "2027-08-26",
