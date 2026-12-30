@@ -59,24 +59,6 @@
     },
     {
       "date": "2026-12-30",
-      "title": "Concert et spectacle à Saint-Brieuc",
-      "city": "Saint-Brieuc",
-      "locality": "Saint-Brieuc",
-      "province": "Côtes-d’Armor",
-      "region": "Bretagne",
-      "lat": 48.5143,
-      "lon": -2.76397,
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://tamm-kreiz.bzh/evenement/78298/evenement",
-      "feed": "fr-tk",
-      "source": "Tamm-Kreiz",
-      "country": "Francia",
-      "venue": "Cathédrale St Etienne",
-      "time": "17:00"
-    },
-    {
-      "date": "2026-12-30",
       "title": "Carlos Núñez",
       "city": "Barcelona",
       "venue": "Palau de la Música Catalana",
@@ -1440,17 +1422,6 @@
       "country": "Portugal",
       "venue": "Auditório Municipal de Gondomar",
       "time": "21:30"
-    },
-    {
-      "date": "2027-01-10",
-      "title": "AVUI NO HI HA Treureball -Ballem al GASTA-SOLES el dissabte 9/1/27 - TERRASSA",
-      "city": "Parc de Sant Jordi - TERRASSA",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/avui-no-hi-ha-treureball-terrassa",
-      "locality": "Terrassa",
-      "province": "Barcelona"
     },
     {
       "date": "2027-01-10",
@@ -4031,15 +4002,6 @@
     },
     {
       "date": "2027-02-10",
-      "title": "AVUI NO HI HA TREUREBALL - TERRASSA - Ens trobem a l'enterrament del Carnestoltes",
-      "city": "Sortida de la rua mortuòria des del Raval de Montserrat",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/avui-no-hi-ha-treureball-terrassa-ens-trobem-a-lenterrament-del-carnestoltes-1"
-    },
-    {
-      "date": "2027-02-10",
       "title": "Atelier de danses traditionnelles d'Ariège et occitanes",
       "city": "Le Fossat",
       "locality": "Le Fossat",
@@ -4066,7 +4028,7 @@
       "lon": 2.4276,
       "type": "Taller",
       "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-02/atelier-bal-trad.7ymqh8sh",
+      "url": "https://agendatrad.org/e_2027-02/atelier-bal-trad.g8nfv8m5",
       "feed": "fr-pyr",
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
@@ -5142,8 +5104,7 @@
       "url": "https://calendari.femudatraca.cat/event/folkestoltes-2027-qrambla-girona",
       "end_date": "2027-03-07",
       "locality": "Salt",
-      "province": "Girona",
-      "time": "16:00"
+      "province": "Girona"
     },
     {
       "date": "2027-03-05",
@@ -7916,6 +7877,22 @@
     },
     {
       "date": "2027-07-23",
+      "title": "Nazioarteko Folklore Jaialdia Portugalete",
+      "city": "Portugalete",
+      "locality": "Portugalete",
+      "province": "Bizkaia",
+      "region": "País Vasco",
+      "lat": 43.3213,
+      "lon": -3.0172,
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.es/cioff-espana-eventos.html",
+      "feed": "cioff",
+      "source": "CIOFF España",
+      "end_date": "2027-07-31"
+    },
+    {
+      "date": "2027-07-23",
       "title": "Estivada · Festival de cultura occitana",
       "city": "Sébazac-Concourès",
       "locality": "Sébazac-Concourès",
@@ -7965,22 +7942,6 @@
       "url": "https://www.cioff.org/festival/portugal/4216",
       "end_date": "2027-07-30",
       "country": "Portugal"
-    },
-    {
-      "date": "2027-07-23",
-      "title": "Nazioarteko Folklore Jaialdia Portugalete",
-      "city": "Portugalete",
-      "locality": "Portugalete",
-      "province": "Bizkaia",
-      "region": "País Vasco",
-      "lat": 43.3213,
-      "lon": -3.0172,
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://www.cioff.es/cioff-espana-eventos.html",
-      "feed": "cioff",
-      "source": "CIOFF España",
-      "end_date": "2027-07-31"
     },
     {
       "date": "2027-07-25",
@@ -8248,21 +8209,6 @@
       "time": "20:00"
     },
     {
-      "country": "Francia",
-      "diatonic": false,
-      "locality": "Pau",
-      "date": "2027-08-19",
-      "end_date": "2027-08-22",
-      "city": "Pau",
-      "province": "Pyrénées-Atlantiques",
-      "region": "Nouvelle-Aquitaine",
-      "lat": 43.3219,
-      "lon": -0.3435,
-      "title": "Hestiv’Òc",
-      "type": "Festival",
-      "url": "https://www.hestivoc.com/"
-    },
-    {
       "date": "2027-08-19",
       "title": "Festival Internacional de Folklore en el Segura (Cieza)",
       "city": "Cieza",
@@ -8277,6 +8223,21 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-08-22"
+    },
+    {
+      "country": "Francia",
+      "diatonic": false,
+      "locality": "Pau",
+      "date": "2027-08-19",
+      "end_date": "2027-08-22",
+      "city": "Pau",
+      "province": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.3219,
+      "lon": -0.3435,
+      "title": "Hestiv’Òc",
+      "type": "Festival",
+      "url": "https://www.hestivoc.com/"
     },
     {
       "date": "2027-08-26",
