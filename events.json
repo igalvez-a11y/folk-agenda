@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "events": [
     {
       "date": "2026-12-27",
@@ -14,36 +14,6 @@
       "country": "Francia",
       "end_date": "2026-12-31",
       "time": "10:45"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "La Relliscada - balls folk/tradi a Reus",
-      "city": "La Palma - Reus",
-      "region": "Cataluña",
-      "type": "Baile",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/la-relliscada-balls-folktradi-a-reus-164",
-      "locality": "Reus",
-      "province": "Tarragona",
-      "lat": 41.1610314,
-      "lon": 1.1035919
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Concert à Melgven",
-      "city": "Melgven",
-      "locality": "Melgven",
-      "province": "",
-      "region": "",
-      "lat": 47.9063,
-      "lon": -3.83503,
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://tamm-kreiz.bzh/evenement/78281/evenement",
-      "feed": "fr-tk",
-      "source": "Tamm-Kreiz",
-      "country": "Francia",
-      "time": "18:00"
     },
     {
       "date": "2026-12-30",
@@ -703,6 +673,20 @@
       "type": "Concierto",
       "locality": "Madrid",
       "province": "Madrid"
+    },
+    {
+      "date": "2027-01-07",
+      "title": "Bal folk",
+      "city": "Cornillac",
+      "locality": "Cornillac",
+      "region": "Auvergne-Rhône-Alpes",
+      "province": "Drôme",
+      "country": "Francia",
+      "type": "Baile",
+      "url": "https://www.infolocale.fr/evenements/evenement-cornillac-danser-bal-folk-709942242",
+      "time": "19:30",
+      "venue": "Salle des fêtes",
+      "diatonic": false
     },
     {
       "date": "2027-01-08",
@@ -1398,6 +1382,20 @@
       "country": "Portugal",
       "venue": "Auditório Municipal de Gondomar",
       "time": "21:30"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "XVII Encontro de Cantares de Janeiras · AnimusCampo",
+      "city": "Campo",
+      "locality": "Campo",
+      "region": "Norte",
+      "province": "Porto",
+      "country": "Portugal",
+      "type": "Encuentro",
+      "url": "https://cccampo.pt/index.php/post/index/142",
+      "time": "21:00",
+      "venue": "Centro Cultural do Campo",
+      "diatonic": false
     },
     {
       "date": "2027-01-10",
@@ -2863,6 +2861,20 @@
       "province": "Murcia",
       "time": "19:00",
       "venue": "Teatro Capitol"
+    },
+    {
+      "date": "2027-01-24",
+      "title": "XXI Encontro de Cantadores de Janeiras",
+      "city": "Amarante",
+      "locality": "Amarante",
+      "region": "Norte",
+      "province": "Porto",
+      "country": "Portugal",
+      "type": "Encuentro",
+      "url": "https://www.cm-amarante.pt/amarante-promove-xxi-encontro-de-cantadores-de-janeiras-a-24-de-janeiro-de-2027/",
+      "time": "15:00",
+      "venue": "Escola Secundária de Amarante",
+      "diatonic": false
     },
     {
       "date": "2027-01-25",
