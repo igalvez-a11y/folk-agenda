@@ -1412,6 +1412,19 @@
       "time": "21:30"
     },
     {
+      "date": "2027-01-09",
+      "city": "Getxo",
+      "locality": "Getxo",
+      "province": "Bizkaia",
+      "region": "País Vasco",
+      "title": "Dantza plaza",
+      "type": "Baile",
+      "diatonic": false,
+      "time": "19:30",
+      "venue": "Plaza San Nicolás",
+      "url": "https://getxo-kultura.eus/es/agenda/dantza-plaza-26/"
+    },
+    {
       "date": "2027-01-10",
       "title": "AVUI NO HI HA Treureball -Ballem al GASTA-SOLES el dissabte 9/1/27 - TERRASSA",
       "city": "Parc de Sant Jordi - TERRASSA",
