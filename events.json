@@ -59,24 +59,6 @@
     },
     {
       "date": "2026-12-30",
-      "title": "Concert et spectacle à Saint-Brieuc",
-      "city": "Saint-Brieuc",
-      "locality": "Saint-Brieuc",
-      "province": "Côtes-d’Armor",
-      "region": "Bretagne",
-      "lat": 48.5143,
-      "lon": -2.76397,
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://tamm-kreiz.bzh/evenement/78298/evenement",
-      "feed": "fr-tk",
-      "source": "Tamm-Kreiz",
-      "country": "Francia",
-      "venue": "Cathédrale St Etienne",
-      "time": "17:00"
-    },
-    {
-      "date": "2026-12-30",
       "title": "Carlos Núñez",
       "city": "Barcelona",
       "venue": "Palau de la Música Catalana",
@@ -4831,6 +4813,20 @@
       "url": "https://traddigital.tradicionarius.cat/traddigital/tradicion%C3%A0rius-40/quicos-trad-autor",
       "venue": "CAT Tradicionàrius",
       "time": "22:00"
+    },
+    {
+      "date": "2027-02-26",
+      "title": "Guillem Anguera · Aixalda",
+      "city": "Reus",
+      "region": "Cataluña",
+      "type": "Concierto",
+      "diatonic": true,
+      "url": "https://www.festivalaccents.cat/cat/programacio/426/guillem-anguera",
+      "locality": "Reus",
+      "province": "Tarragona",
+      "time": "20:30",
+      "venue": "Teatre Bartrina",
+      "social_url": "https://www.instagram.com/p/DhOKevEgRWi/"
     },
     {
       "date": "2027-02-27",
