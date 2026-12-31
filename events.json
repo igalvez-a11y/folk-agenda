@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "events": [
     {
       "date": "2026-12-27",
@@ -14,63 +14,6 @@
       "country": "Francia",
       "end_date": "2026-12-31",
       "time": "10:45"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "TALLERS Ball de bot BARCELONA 2026-27 - A.C. Va de bot!",
-      "city": "Casa de Menorca de Barcelona",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/tallers-ball-de-bot-barcelona-2026-27-ac-va-de-bot-14",
-      "locality": "Barcelona",
-      "province": "Barcelona",
-      "lat": 41.386918,
-      "lon": 2.1622324
-    },
-    {
-      "date": "2026-12-30",
-      "title": "CURS DE DANSES DEL MÓN",
-      "city": "La troca Granollers",
-      "region": "Cataluña",
-      "type": "Taller",
-      "diatonic": false,
-      "url": "https://calendari.femudatraca.cat/event/curs-de-danses-del-mon-13",
-      "locality": "Granollers",
-      "province": "Barcelona"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Concert à Saint-Brieuc",
-      "city": "Saint-Brieuc",
-      "locality": "Saint-Brieuc",
-      "province": "Côtes-d’Armor",
-      "region": "Bretagne",
-      "lat": 48.5143,
-      "lon": -2.76397,
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://tamm-kreiz.bzh/evenement/78282/evenement",
-      "feed": "fr-tk",
-      "source": "Tamm-Kreiz",
-      "country": "Francia",
-      "venue": "Cathédrale St Etienne",
-      "time": "17:00"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Carlos Núñez",
-      "city": "Barcelona",
-      "venue": "Palau de la Música Catalana",
-      "url": "https://festival-millenni.com/concert/carlos-nunez-en-barcelona/",
-      "time": "20:00",
-      "type": "Concierto",
-      "diatonic": false,
-      "locality": "Barcelona",
-      "province": "Barcelona",
-      "region": "Cataluña",
-      "lat": 41.3823,
-      "lon": 2.1774
     },
     {
       "date": "2026-12-31",
@@ -685,6 +628,17 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
+    },
+    {
+      "date": "2027-01-06",
+      "title": "Palmela canta as Janeiras",
+      "city": "Palmela",
+      "locality": "Palmela",
+      "region": "Setúbal",
+      "country": "Portugal",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.e-cultura.pt/evento/58045"
     },
     {
       "date": "2027-01-07",
@@ -2505,6 +2459,20 @@
       "lat": 43.58305555555556,
       "lon": 1.3469444444444443,
       "country": "Francia"
+    },
+    {
+      "date": "2027-01-22",
+      "title": "Bal Trad Occitan amb Fresquel",
+      "city": "Lavaur",
+      "locality": "Lavaur",
+      "region": "Occitanie",
+      "province": "Tarn",
+      "country": "Francia",
+      "type": "Baile",
+      "diatonic": false,
+      "time": "21:00",
+      "venue": "Halle d’Occitanie",
+      "url": "https://openagenda.com/fr/agendatrad/events/17271973_bal-trad-de-printemps-408576"
     },
     {
       "date": "2027-01-23",
