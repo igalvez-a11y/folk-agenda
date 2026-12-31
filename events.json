@@ -1743,6 +1743,23 @@
     },
     {
       "date": "2027-01-13",
+      "title": "Session de chant pyrénéen",
+      "city": "Ercé",
+      "locality": "Ercé",
+      "province": "Ariège",
+      "region": "Occitanie",
+      "lat": 42.8369,
+      "lon": 1.3064,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-01/session-de-chant-pyreneen.pybztbb6",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "15:30"
+    },
+    {
+      "date": "2027-01-13",
       "title": "Atelier Bal Trad",
       "city": "Prades",
       "locality": "Prades",
@@ -4283,6 +4300,23 @@
       "country": "Francia",
       "time": "14:00",
       "venue": "École Anatole France"
+    },
+    {
+      "date": "2027-02-14",
+      "title": "Session de chants pyrénéens",
+      "city": "Oust",
+      "locality": "Oust",
+      "province": "Ariège",
+      "region": "Occitanie",
+      "lat": 42.8598,
+      "lon": 1.2362,
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://agendatrad.org/e_2027-02/session-de-chants-pyreneens.w2sjkdck",
+      "feed": "fr-pyr",
+      "source": "AgendaTrad · Pirineos franceses",
+      "country": "Francia",
+      "time": "14:30"
     },
     {
       "date": "2027-02-14",
