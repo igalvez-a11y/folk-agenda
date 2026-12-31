@@ -548,6 +548,17 @@
     },
     {
       "date": "2027-01-06",
+      "title": "CURS DE DANSES DEL MÓN",
+      "city": "La troca Granollers",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/curs-de-danses-del-mon-14",
+      "locality": "Granollers",
+      "province": "Barcelona"
+    },
+    {
+      "date": "2027-01-06",
       "title": "Cantar das Janeiras 2027",
       "city": "Gouveia",
       "locality": "Gouveia",
@@ -583,6 +594,17 @@
       "diatonic": false,
       "url": "https://planetalgarve.com/2026/12/28/bordeira-volta-a-celebrar-a-tradicao-com-o-encontro-de-charolas-2027/",
       "venue": "Centro Cultural e de Inovação de Bordeira"
+    },
+    {
+      "date": "2027-01-06",
+      "title": "Palmela canta as Janeiras",
+      "city": "Palmela",
+      "locality": "Palmela",
+      "region": "Setúbal",
+      "country": "Portugal",
+      "type": "Encuentro",
+      "diatonic": false,
+      "url": "https://www.e-cultura.pt/evento/58045"
     },
     {
       "date": "2027-01-06",
@@ -628,17 +650,6 @@
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
       "time": "18:30"
-    },
-    {
-      "date": "2027-01-06",
-      "title": "Palmela canta as Janeiras",
-      "city": "Palmela",
-      "locality": "Palmela",
-      "region": "Setúbal",
-      "country": "Portugal",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://www.e-cultura.pt/evento/58045"
     },
     {
       "date": "2027-01-07",
@@ -3851,6 +3862,17 @@
     },
     {
       "date": "2027-02-07",
+      "title": "Folkçotada 2027",
+      "city": "Can Pipirimosca, Valls",
+      "region": "Cataluña",
+      "type": "Baile",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/folkcotada-2027",
+      "locality": "Valls",
+      "province": "Tarragona"
+    },
+    {
+      "date": "2027-02-07",
       "title": "Entrudanças 2027",
       "city": "Entradas",
       "locality": "Entradas",
@@ -4009,7 +4031,7 @@
       "lon": 2.4276,
       "type": "Taller",
       "diatonic": false,
-      "url": "https://agendatrad.org/e_2027-02/atelier-bal-trad.7ymqh8sh",
+      "url": "https://agendatrad.org/e_2027-02/atelier-bal-trad.g8nfv8m5",
       "feed": "fr-pyr",
       "source": "AgendaTrad · Pirineos franceses",
       "country": "Francia",
