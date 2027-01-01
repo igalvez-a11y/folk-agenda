@@ -2565,11 +2565,12 @@
       "region": "Cataluña",
       "type": "Concierto",
       "diatonic": false,
-      "url": "https://www.ser.cat/actualitat/agenda/14a-festa-de-lacordio.html?lang=ca",
+      "url": "https://www.ser.cat/actualitat/noticies/la-14a-festa-de-lacordio-arriba-a-santa-eulalia-el-dissabte-23-de-gener.html",
       "locality": "Santa Eulàlia de Ronçana",
       "province": "Barcelona",
       "venue": "Centre Cívic i Cultural La Fàbrica",
-      "time": "19:30"
+      "time": "19:30",
+      "country": "España"
     },
     {
       "date": "2027-01-23",
