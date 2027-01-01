@@ -485,17 +485,27 @@
     },
     {
       "date": "2027-01-07",
-      "title": "Bal folk",
-      "city": "Cornillac",
-      "locality": "Cornillac",
-      "region": "Auvergne-Rhône-Alpes",
-      "province": "Drôme",
-      "country": "Francia",
+      "title": "DIJOUS a la CARTA",
+      "city": "Espai Cívic Centre",
+      "region": "Cataluña",
       "type": "Baile",
-      "url": "https://www.infolocale.fr/evenements/evenement-cornillac-danser-bal-folk-709942242",
-      "time": "19:30",
-      "venue": "Salle des fêtes",
-      "diatonic": false
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/dijous-a-la-carta-17",
+      "locality": "Igualada",
+      "province": "Barcelona"
+    },
+    {
+      "date": "2027-01-07",
+      "title": "CURS DANSES DEL MÓN",
+      "city": "ESCOLA PUIGGRACIOS",
+      "region": "Cataluña",
+      "type": "Taller",
+      "diatonic": false,
+      "url": "https://calendari.femudatraca.cat/event/curs-danses-del-mon-198",
+      "locality": "La Garriga",
+      "province": "Barcelona",
+      "lat": 41.6844348,
+      "lon": 2.2912073
     },
     {
       "date": "2027-01-07",
@@ -507,7 +517,22 @@
       "venue": "Centre Cívic Barri Vell - Mercadal / Rambla Llibertat",
       "type": "Baile",
       "diatonic": false,
-      "url": "https://app.girona.cat/agenda/i/1798759911age55963/qrambla-sarau-taller-ballada-folk"
+      "url": "https://app.girona.cat/agenda/i/1798759911age55963/qrambla-sarau-taller-ballada-folk",
+      "locality": "Girona"
+    },
+    {
+      "date": "2027-01-07",
+      "title": "Bal folk",
+      "city": "Cornillac",
+      "locality": "Cornillac",
+      "region": "Auvergne-Rhône-Alpes",
+      "province": "Drôme",
+      "country": "Francia",
+      "type": "Baile",
+      "url": "https://www.infolocale.fr/evenements/evenement-cornillac-danser-bal-folk-709942242",
+      "time": "19:30",
+      "venue": "Salle des fêtes",
+      "diatonic": false
     },
     {
       "date": "2027-01-08",
@@ -1247,6 +1272,19 @@
     },
     {
       "date": "2027-01-10",
+      "end_date": "2027-01-16",
+      "city": "Sénéchas",
+      "region": "Occitanie",
+      "province": "Gard",
+      "country": "Francia",
+      "title": "Stage d’accordéon diatonique · Marie Constant",
+      "type": "Taller",
+      "diatonic": true,
+      "venue": "Compagnie Balagan · Chalap",
+      "url": "https://www.compagniebalagan.com/agenda-compagnie"
+    },
+    {
+      "date": "2027-01-10",
       "title": "Stage à Quéven",
       "city": "Quéven",
       "locality": "Quéven",
@@ -1502,19 +1540,6 @@
       "venue": "Auditori de Cas Serres",
       "time": "19:00",
       "source": "Instagram · @l_aranna / web oficial"
-    },
-    {
-      "date": "2027-01-10",
-      "end_date": "2027-01-16",
-      "city": "Sénéchas",
-      "region": "Occitanie",
-      "province": "Gard",
-      "country": "Francia",
-      "title": "Stage d’accordéon diatonique · Marie Constant",
-      "type": "Taller",
-      "diatonic": true,
-      "venue": "Compagnie Balagan · Chalap",
-      "url": "https://www.compagniebalagan.com/agenda-compagnie"
     },
     {
       "date": "2027-01-11",
@@ -3363,6 +3388,18 @@
     },
     {
       "date": "2027-02-05",
+      "end_date": "2027-02-07",
+      "city": "Gourdon",
+      "region": "Occitanie",
+      "province": "Lot",
+      "country": "Francia",
+      "title": "Le Grand Bal des Chaudoudoux",
+      "type": "Festival",
+      "diatonic": true,
+      "url": "https://www.helloasso.com/associations/prets-feu-parquet/evenements/le-grand-bal-des-chaudoudoux-2027"
+    },
+    {
+      "date": "2027-02-05",
       "title": "Rencontre musiciennins-danseureuses d'Alzen",
       "city": "Alzen",
       "locality": "Alzen",
@@ -3438,18 +3475,6 @@
       "time": "20:30",
       "venue": "Salle des Fêtes",
       "country": "Francia"
-    },
-    {
-      "date": "2027-02-05",
-      "end_date": "2027-02-07",
-      "city": "Gourdon",
-      "region": "Occitanie",
-      "province": "Lot",
-      "country": "Francia",
-      "title": "Le Grand Bal des Chaudoudoux",
-      "type": "Festival",
-      "diatonic": true,
-      "url": "https://www.helloasso.com/associations/prets-feu-parquet/evenements/le-grand-bal-des-chaudoudoux-2027"
     },
     {
       "date": "2027-02-06",
@@ -4517,6 +4542,19 @@
     },
     {
       "date": "2027-02-21",
+      "end_date": "2027-02-27",
+      "city": "Sénéchas",
+      "region": "Occitanie",
+      "province": "Gard",
+      "country": "Francia",
+      "title": "Stage d’accordéon diatonique · Valérie Aubard",
+      "type": "Taller",
+      "diatonic": true,
+      "venue": "Compagnie Balagan · Chalap",
+      "url": "https://www.compagniebalagan.com/agenda-compagnie"
+    },
+    {
+      "date": "2027-02-21",
       "title": "Rau-Rau · La Tresca i la Verdesca",
       "city": "Juneda",
       "locality": "Juneda",
@@ -4529,19 +4567,6 @@
       "time": "18:00",
       "lat": 41.549,
       "lon": 0.8252
-    },
-    {
-      "date": "2027-02-21",
-      "end_date": "2027-02-27",
-      "city": "Sénéchas",
-      "region": "Occitanie",
-      "province": "Gard",
-      "country": "Francia",
-      "title": "Stage d’accordéon diatonique · Valérie Aubard",
-      "type": "Taller",
-      "diatonic": true,
-      "venue": "Compagnie Balagan · Chalap",
-      "url": "https://www.compagniebalagan.com/agenda-compagnie"
     },
     {
       "date": "2027-02-22",
@@ -6851,6 +6876,19 @@
     },
     {
       "date": "2027-04-25",
+      "end_date": "2027-05-01",
+      "city": "Sénéchas",
+      "region": "Occitanie",
+      "province": "Gard",
+      "country": "Francia",
+      "title": "Stage d’accordéon diatonique · Amélie Denarié i François Heim",
+      "type": "Taller",
+      "diatonic": true,
+      "venue": "Compagnie Balagan · Chalap",
+      "url": "https://www.compagniebalagan.com/agenda-compagnie"
+    },
+    {
+      "date": "2027-04-25",
       "title": "Stage de chant à danser avec Guillaume Lopez",
       "city": "Miramont-de-Comminges",
       "locality": "Miramont-de-Comminges",
@@ -6875,19 +6913,6 @@
       "url": "https://www.olotcultura.cat/agenda/acte/orquestra-de-musiques-darrel-de-catalunya-omac-2/",
       "time": "18:00",
       "venue": "Teatre Principal d’Olot"
-    },
-    {
-      "date": "2027-04-25",
-      "end_date": "2027-05-01",
-      "city": "Sénéchas",
-      "region": "Occitanie",
-      "province": "Gard",
-      "country": "Francia",
-      "title": "Stage d’accordéon diatonique · Amélie Denarié i François Heim",
-      "type": "Taller",
-      "diatonic": true,
-      "venue": "Compagnie Balagan · Chalap",
-      "url": "https://www.compagniebalagan.com/agenda-compagnie"
     },
     {
       "date": "2027-04-26",
