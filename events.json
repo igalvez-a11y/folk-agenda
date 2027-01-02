@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "events": [
     {
       "date": "2026-12-31",
@@ -33,32 +33,6 @@
       "province": "Barcelona",
       "lat": 41.3778285,
       "lon": 2.1432192
-    },
-    {
-      "date": "2027-01-01",
-      "title": "Encontro de Charolas de Bordeira",
-      "city": "Bordeira",
-      "locality": "Bordeira",
-      "province": "Faro",
-      "region": "Algarve",
-      "country": "Portugal",
-      "type": "Encuentro",
-      "diatonic": false,
-      "url": "https://planetalgarve.com/2026/12/28/bordeira-volta-a-celebrar-a-tradicao-com-o-encontro-de-charolas-2027/",
-      "venue": "Centro Cultural e de Inovação de Bordeira"
-    },
-    {
-      "date": "2027-01-01",
-      "title": "Vermut musical · Paxofon",
-      "city": "Olot",
-      "locality": "Olot",
-      "region": "Cataluña",
-      "province": "Girona",
-      "type": "Concierto",
-      "diatonic": false,
-      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-paxofon/",
-      "time": "12:00",
-      "venue": "La Volianna del Parc Nou"
     },
     {
       "date": "2027-01-02",
@@ -2704,6 +2678,20 @@
       "time": "21:30",
       "venue": "Coliseu dos Recreios",
       "url": "https://coliseulisboa.com/eventos/ricardo-ribeiro/"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "Bal de Giou · Trio Saule et Balkarpatz",
+      "city": "Giou-de-Mamou",
+      "locality": "Giou-de-Mamou",
+      "region": "Auvergne-Rhône-Alpes",
+      "province": "Cantal",
+      "country": "Francia",
+      "type": "Baile",
+      "diatonic": false,
+      "time": "20:30",
+      "venue": "Salle du CREA",
+      "url": "https://amta.fr/events/bal-de-giou"
     },
     {
       "date": "2027-01-24",
