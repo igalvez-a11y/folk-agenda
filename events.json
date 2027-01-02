@@ -5245,8 +5245,7 @@
       "url": "https://calendari.femudatraca.cat/event/folkestoltes-2027-qrambla-girona",
       "end_date": "2027-03-07",
       "locality": "Salt",
-      "province": "Girona",
-      "time": "16:00"
+      "province": "Girona"
     },
     {
       "date": "2027-03-05",
@@ -8045,6 +8044,22 @@
     },
     {
       "date": "2027-07-23",
+      "title": "Nazioarteko Folklore Jaialdia Portugalete",
+      "city": "Portugalete",
+      "locality": "Portugalete",
+      "province": "Bizkaia",
+      "region": "País Vasco",
+      "lat": 43.3213,
+      "lon": -3.0172,
+      "type": "Festival",
+      "diatonic": false,
+      "url": "https://www.cioff.es/cioff-espana-eventos.html",
+      "feed": "cioff",
+      "source": "CIOFF España",
+      "end_date": "2027-07-31"
+    },
+    {
+      "date": "2027-07-23",
       "title": "Estivada · Festival de cultura occitana",
       "city": "Sébazac-Concourès",
       "locality": "Sébazac-Concourès",
@@ -8094,22 +8109,6 @@
       "url": "https://www.cioff.org/festival/portugal/4216",
       "end_date": "2027-07-30",
       "country": "Portugal"
-    },
-    {
-      "date": "2027-07-23",
-      "title": "Nazioarteko Folklore Jaialdia Portugalete",
-      "city": "Portugalete",
-      "locality": "Portugalete",
-      "province": "Bizkaia",
-      "region": "País Vasco",
-      "lat": 43.3213,
-      "lon": -3.0172,
-      "type": "Festival",
-      "diatonic": false,
-      "url": "https://www.cioff.es/cioff-espana-eventos.html",
-      "feed": "cioff",
-      "source": "CIOFF España",
-      "end_date": "2027-07-31"
     },
     {
       "date": "2027-07-25",
@@ -8394,21 +8393,6 @@
       "time": "20:00"
     },
     {
-      "country": "Francia",
-      "diatonic": false,
-      "locality": "Pau",
-      "date": "2027-08-19",
-      "end_date": "2027-08-22",
-      "city": "Pau",
-      "province": "Pyrénées-Atlantiques",
-      "region": "Nouvelle-Aquitaine",
-      "lat": 43.3219,
-      "lon": -0.3435,
-      "title": "Hestiv’Òc",
-      "type": "Festival",
-      "url": "https://www.hestivoc.com/"
-    },
-    {
       "date": "2027-08-19",
       "title": "Festival Internacional de Folklore en el Segura (Cieza)",
       "city": "Cieza",
@@ -8423,6 +8407,21 @@
       "feed": "cioff",
       "source": "CIOFF España",
       "end_date": "2027-08-22"
+    },
+    {
+      "country": "Francia",
+      "diatonic": false,
+      "locality": "Pau",
+      "date": "2027-08-19",
+      "end_date": "2027-08-22",
+      "city": "Pau",
+      "province": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "lat": 43.3219,
+      "lon": -0.3435,
+      "title": "Hestiv’Òc",
+      "type": "Festival",
+      "url": "https://www.hestivoc.com/"
     },
     {
       "date": "2027-08-26",
